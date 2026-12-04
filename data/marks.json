@@ -26,5 +26,37 @@
   "5203": {
     "status": "open",
     "note": "The reporter replied after the duplicate note with more detail."
+  },
+  "5836": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): the recorded cut runs, but four features of the design no longer rebuild, as on 0.52.0."
+  },
+  "6105": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): five features no longer rebuild, Sketch3 among them, so the recorded cut cannot be tried."
+  },
+  "7431": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): the recorded join now runs (closed body), but three features of the design no longer rebuild."
+  },
+  "8473": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): the face is found now; the kernel's check refuses the imported body. With the check off the Extrude builds."
+  },
+  "11320": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): unchanged; the check refuses the result (3 tests), and with the check off the cut is right."
+  },
+  "11652": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): the kernel's check refuses the imported body. With the check off the cut gives exactly half the volume."
+  },
+  "11675": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): 36 features of the design no longer rebuild, so the recorded cut cannot be tried."
+  },
+  "11995": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): still refused, now naming the point where a face narrows to nothing beside each picked edge."
   }
 }
