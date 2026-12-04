@@ -11,7 +11,8 @@ Per issue (only the keys that apply):
   design  true when the error is one the app raises on purpose and explains ("not supported yet", "invalid input" ...)
   empty   true for an app report with no recorded error, no steps and no attached file
   blind   true for a crash report with no replay and no backtrace
-  merged  pull requests on the default branch that GitHub says closed this issue, yet it is open
+  merged  pull requests on the default branch that GitHub says closed this issue, yet it is open. Left out when
+          the issue was reopened after the merge, or a later comment says it still happens.
 """
 import json, os, re
 
@@ -21,6 +22,10 @@ FILE = re.compile(r"user-attachments/files|\.zip\b|\.sc\b|\.solidcraft\b|\.step\
 BY_DESIGN = re.compile(r"^(?:[^:]{1,40}: )?(?:the operation failed: )?(not supported yet|invalid input|invalid parameters)\b|"
                        r"\bnot supported yet\b|\bcannot be patterned or mirrored yet\b|\bmust be a straight curve\b|"
                        r"\bis too (wide|narrow) for a modelled\b|\bonly bodies with planes\b|\bno cylindrical face there\b", re.I)
+
+
+STILL = re.compile(r"still (reproduc|fail|happen|refus|crash|broken|wrong|there|present)|not fixed|reopen", re.I)
+BOTS = {"github-actions", "tangency-repo-manager"}
 
 
 def section(body, name):
@@ -81,9 +86,13 @@ def main():
             v = version(section(body, "Environment"), title, body)
             if v:
                 f["v"] = v
-        merged = [p[0] for p in b["prs"] if p[1] == "MERGED" and p[3] == DEFAULT_BRANCH]
+        merged = [p for p in b["prs"] if p[1] == "MERGED" and p[3] == DEFAULT_BRANCH]
         if merged and not any(p[1] == "OPEN" for p in b["prs"]):
-            f["merged"] = merged
+            at = max(p[2] for p in merged)
+            undone = (b.get("reopened") or "") > at or any(
+                who not in BOTS and when > at and STILL.search(text) for who, when, text in b.get("last_comments", []))
+            if not undone:
+                f["merged"] = [p[0] for p in merged]
         if f:
             out[n] = f
     with open(os.path.join(ROOT, "data", "features.json"), "w", encoding="utf-8") as fh:

@@ -28,6 +28,21 @@ def page(after):
     raise SystemExit("gave up")
 
 
+AFTER = """query($owner:String!,$name:String!,$n:Int!){ repository(owner:$owner,name:$name){ issue(number:$n){
+ timelineItems(itemTypes:[REOPENED_EVENT],last:1){nodes{... on ReopenedEvent{createdAt}}}
+ comments(last:5){nodes{author{login} createdAt body}} } } }"""
+
+
+def after_merge(number):
+    """For an issue with a merged closing pull request: when it was last reopened, and its last comments."""
+    args = ["gh", "api", "graphql", "-f", "query=" + AFTER, "-f", "owner=" + REPO[0], "-f", "name=" + REPO[1], "-F", "n=%s" % number]
+    p = subprocess.run(args, capture_output=True, text=True, encoding="utf-8")
+    i = json.loads(p.stdout)["data"]["repository"]["issue"]
+    reopened = [e["createdAt"] for e in i["timelineItems"]["nodes"]]
+    return (reopened[0] if reopened else None,
+            [[(c["author"] or {}).get("login", "ghost"), c["createdAt"], c["body"][:600]] for c in i["comments"]["nodes"]])
+
+
 def main():
     out, after = {}, None
     while True:
@@ -42,6 +57,10 @@ def main():
             break
         after = s["pageInfo"]["endCursor"]
         time.sleep(0.5)
+    for n, b in out.items():
+        if any(p[1] == "MERGED" for p in b["prs"]):
+            b["reopened"], b["last_comments"] = after_merge(n)
+            time.sleep(0.5)
     with open(os.path.join(ROOT, "data", "bodies.json"), "w", encoding="utf-8") as f:
         json.dump({"fetched": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "issues": out}, f, ensure_ascii=False)
     print("wrote", len(out))
