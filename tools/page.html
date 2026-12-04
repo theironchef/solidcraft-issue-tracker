@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SolidCraft open issues</title>
+<style>
+.viz-root {
+  color-scheme: light;
+  --plane: #f9f9f7; --surface: #fcfcfb; --ink: #0b0b0b; --ink2: #52514e; --muted: #898781; --hair: #e1e0d9;
+  --border: rgba(11,11,11,0.10);
+  --s-open: #c3c2b7; --s-close: #2a78d6; --s-waiting: #eb6834; --s-rechecked: #1baf7a;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --plane: #0d0d0d; --surface: #1a1a19; --ink: #f0efec; --ink2: #c3c2b7; --muted: #898781; --hair: #2c2c2a;
+    --border: rgba(255,255,255,0.10);
+    --s-open: #52514e; --s-close: #3987e5; --s-waiting: #d95926; --s-rechecked: #199e70;
+  }
+}
+:root[data-theme="dark"] .viz-root {
+  color-scheme: dark;
+  --plane: #0d0d0d; --surface: #1a1a19; --ink: #f0efec; --ink2: #c3c2b7; --muted: #898781; --hair: #2c2c2a;
+  --border: rgba(255,255,255,0.10);
+  --s-open: #52514e; --s-close: #3987e5; --s-waiting: #d95926; --s-rechecked: #199e70;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body.viz-root { background: var(--plane); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 1180px; margin: 0 auto; padding: 28px 20px 64px; }
+h1 { font-size: 26px; line-height: 1.2; margin: 0 0 6px; font-weight: 650; }
+h2 { font-size: 19px; margin: 40px 0 6px; font-weight: 650; }
+p { margin: 0 0 10px; color: var(--ink2); max-width: 78ch; }
+a { color: inherit; text-decoration-color: var(--muted); text-underline-offset: 2px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 12px; }
+.chip { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--ink); font: inherit; font-size: 14px; cursor: pointer; }
+.chip[aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.chip .sw { width: 11px; height: 11px; border-radius: 2px; flex: none; }
+.chip b { font-weight: 650; font-variant-numeric: tabular-nums; }
+.chip.reset { color: var(--ink2); }
+#gridwrap { position: relative; }
+#grid { display: block; width: 100%; cursor: pointer; }
+#tip { position: absolute; pointer-events: none; z-index: 5; max-width: 360px; background: var(--surface); color: var(--ink);
+  border: 1px solid var(--border); border-radius: 8px; padding: 9px 11px; font-size: 13px; line-height: 1.4;
+  box-shadow: 0 6px 24px rgba(0,0,0,.18); display: none; }
+#tip .t { font-weight: 650; margin: 2px 0 4px; }
+#tip .m { color: var(--ink2); }
+#tip .s { margin-top: 5px; display: flex; gap: 7px; align-items: baseline; }
+#tip .s i { width: 9px; height: 9px; border-radius: 2px; flex: none; display: inline-block; transform: translateY(1px); }
+.showing { margin: 0 0 10px; font-size: 14px; color: var(--ink2); min-height: 21px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th { text-align: left; font-weight: 600; color: var(--ink2); font-size: 12.5px; padding: 8px 10px; border-bottom: 1px solid var(--hair); vertical-align: bottom; }
+td { padding: 9px 10px; border-bottom: 1px solid var(--hair); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.rank { color: var(--muted); font-variant-numeric: tabular-nums; }
+td .name { font-weight: 650; }
+td .why { color: var(--ink2); }
+td.nowrap { white-space: nowrap; }
+.btn { font: inherit; font-size: 13px; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border); background: transparent; color: var(--ink); cursor: pointer; white-space: nowrap; }
+.btn[aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.scroll { overflow-x: auto; }
+details { margin-top: 14px; }
+summary { cursor: pointer; font-weight: 650; padding: 6px 0; }
+.q { color: var(--ink2); }
+footer { margin-top: 40px; font-size: 13px; color: var(--ink2); }
+footer p { max-width: 90ch; }
+@media (max-width: 720px) { .hide-sm { display: none; } }
+</style>
+</head>
+<body class="viz-root">
+<main>
+  <h1>SolidCraft open issues</h1>
+  <p id="lede"></p>
+  <div class="chips" id="chips" role="group" aria-label="Show one status"></div>
+  <p class="showing" id="showing" aria-live="polite"></p>
+  <div class="card" id="gridwrap">
+    <canvas id="grid" role="img" aria-label="One square per open issue, oldest first. The same issues are listed in the tables below."></canvas>
+    <div id="tip"></div>
+  </div>
+
+  <h2>Groups to clear together</h2>
+  <p>Every open issue is placed in exactly one group, by the first rule it meets. The groups are listed in the order that
+  brings the count down fastest: the least work per issue first. &ldquo;Open after&rdquo; is what would remain if that group
+  and the ones above it were cleared.</p>
+  <div class="card scroll"><table id="groups"></table></div>
+
+  <h2>Look into closing</h2>
+  <p>Each of these has a recheck on a later build, by someone other than the reporter, that says the problem no longer
+  happens. The quote is that person's own sentence. Read the comment before closing.</p>
+  <div class="card scroll"><table id="t-close"></table></div>
+
+  <h2>Waiting on the reporter</h2>
+  <p>Nothing to reproduce with: no design, no script, and no answer to a request made more than 14 days ago.</p>
+  <div class="card scroll"><table id="t-waiting"></table></div>
+
+  <details><summary id="sum-rechecked"></summary>
+    <p>Rerun on a recent build, and not a clear &ldquo;fixed&rdquo;. Listed so nobody rechecks them again by accident.</p>
+    <div class="card scroll"><table id="t-rechecked"></table></div>
+  </details>
+
+  <footer>
+    <p id="foot"></p>
+    <p>The statuses are read from comments already on the issues; nothing here judges a bug itself, and nothing is posted
+    to the SolidCraft repository. The rules and the data are in this page's repository: <code>tools/classify.py</code>
+    decides the flags, <code>data/marks.json</code> overrides any of them by hand, and <code>tools/build_site.py</code> builds this page.
+    This page is not run by the SolidCraft maintainers.</p>
+  </footer>
+</main>
+<script>
+const DATA = /*DATA*/null;
+const STATUS = [
+  {key: "open", label: "Open, nothing flagged", v: "--s-open"},
+  {key: "close", label: "Look into closing", v: "--s-close"},
+  {key: "waiting", label: "Waiting on the reporter", v: "--s-waiting"},
+  {key: "rechecked", label: "Rechecked, still open", v: "--s-rechecked"},
+];
+const I = DATA.issues, N = I.length;                    // [number, title, opened, author, status, group]
+const fmt = n => n.toLocaleString("en-US");
+const url = n => "https://github.com/" + DATA.repo + "/issues/" + n;
+const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
+const css = v => getComputedStyle(document.body).getPropertyValue(v).trim();
+let filter = null;                                       // {kind: "status" | "group", value: index}
+const matches = i => !filter || (filter.kind === "status" ? i[4] === filter.value : i[5] === filter.value);
+
+document.getElementById("lede").textContent = fmt(N) + " open issues of " + DATA.repo +
+  ", oldest first. Each square is one issue: hover for its title, click to open it. Fetched " + DATA.fetched.slice(0, 16).replace("T", " ") + " UTC.";
+document.getElementById("foot").textContent = "Issue list fetched " + DATA.fetched.slice(0, 16).replace("T", " ") + " UTC from the public GitHub API.";
+
+// ---- status chips (legend and filter in one)
+const chips = document.getElementById("chips");
+const statusCount = STATUS.map((s, k) => I.filter(i => i[4] === k).length);
+function setFilter(f) {
+  filter = (f && filter && filter.kind === f.kind && filter.value === f.value) ? null : f;
+  document.querySelectorAll("[data-f]").forEach(b => b.setAttribute("aria-pressed", String(!!filter && b.dataset.f === filter.kind + ":" + filter.value)));
+  const shown = filter ? I.filter(matches).length : N;
+  document.getElementById("showing").textContent = !filter ? "" :
+    "Showing " + fmt(shown) + " of " + fmt(N) + ": " + (filter.kind === "status" ? STATUS[filter.value].label : DATA.groups[filter.value].name) + ". The rest are dimmed.";
+  draw();
+}
+STATUS.forEach((s, k) => {
+  const b = el("button", null, "chip"); b.type = "button"; b.dataset.f = "status:" + k; b.setAttribute("aria-pressed", "false");
+  const sw = el("span", null, "sw"); sw.style.background = "var(" + s.v + ")";
+  b.append(sw, el("span", s.label), el("b", fmt(statusCount[k])));
+  b.addEventListener("click", () => setFilter({kind: "status", value: k}));
+  chips.append(b);
+});
+const reset = el("button", "Show all", "chip reset"); reset.type = "button";
+reset.addEventListener("click", () => { filter = null; setFilter(null); });
+chips.append(reset);
+
+// ---- the grid
+const canvas = document.getElementById("grid"), wrap = document.getElementById("gridwrap"), tip = document.getElementById("tip");
+const CELL = 11, GAP = 2, STEP = CELL + GAP, GUTTER = 58, EVERY = 4;
+let cols = 1, hover = -1;
+const MONTH = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+const shortDate = d => MONTH[+d.slice(5, 7) - 1] + " " + (+d.slice(8, 10));
+function draw() {
+  const w = canvas.clientWidth, dpr = window.devicePixelRatio || 1;
+  cols = Math.max(1, Math.floor((w - GUTTER + GAP) / STEP));
+  const rows = Math.ceil(N / cols), h = rows * STEP - GAP;
+  canvas.style.height = h + "px";
+  canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
+  const g = canvas.getContext("2d");
+  g.setTransform(dpr, 0, 0, dpr, 0, 0); g.clearRect(0, 0, w, h);
+  const col = STATUS.map(s => css(s.v)), muted = css("--muted"), ink = css("--ink");
+  g.font = "11px system-ui, sans-serif"; g.textBaseline = "middle"; g.fillStyle = muted;
+  for (let r = 0; r < rows; r += EVERY) g.fillText(shortDate(I[r * cols][2]), 0, r * STEP + CELL / 2 + 0.5);
+  for (let k = 0; k < N; k++) {
+    const i = I[k], x = GUTTER + (k % cols) * STEP, y = Math.floor(k / cols) * STEP;
+    g.globalAlpha = matches(i) ? 1 : 0.16;
+    g.fillStyle = col[i[4]];
+    if (g.roundRect) { g.beginPath(); g.roundRect(x, y, CELL, CELL, 2); g.fill(); } else g.fillRect(x, y, CELL, CELL);
+  }
+  g.globalAlpha = 1;
+  if (hover >= 0) {
+    const x = GUTTER + (hover % cols) * STEP, y = Math.floor(hover / cols) * STEP;
+    g.strokeStyle = ink; g.lineWidth = 2; g.strokeRect(x - 1, y - 1, CELL + 2, CELL + 2);
+  }
+}
+function at(ev) {
+  const r = canvas.getBoundingClientRect(), x = ev.clientX - r.left - GUTTER + GAP / 2, y = ev.clientY - r.top + GAP / 2;
+  if (x < 0) return -1;
+  const c = Math.floor(x / STEP), k = Math.floor(y / STEP) * cols + c;
+  return c < cols && k >= 0 && k < N ? k : -1;
+}
+function showTip(k, ev) {
+  const i = I[k], note = DATA.notes[i[0]];
+  tip.replaceChildren();
+  tip.append(el("div", "#" + i[0] + " · opened " + i[2] + " by " + i[3], "m"), el("div", i[1], "t"));
+  const s = el("div", null, "s"), sw = el("i"); sw.style.background = "var(" + STATUS[i[4]].v + ")";
+  s.append(sw, el("span", STATUS[i[4]].label + (note && note[0] !== "marked by hand" ? ": " + note[0] + ", " + note[1] : note ? " (marked by hand)" : "")));
+  tip.append(s);
+  if (note && note[2]) tip.append(el("div", "“" + note[2] + "”", "m"));
+  tip.append(el("div", "Group: " + DATA.groups[i[5]].name, "m"));
+  tip.style.display = "block";
+  const wr = wrap.getBoundingClientRect(), tw = tip.offsetWidth, th = tip.offsetHeight;
+  let x = ev.clientX - wr.left + 14, y = ev.clientY - wr.top + 14;
+  if (x + tw > wr.width - 4) x = Math.max(4, ev.clientX - wr.left - tw - 14);
+  if (ev.clientY + th + 20 > window.innerHeight) y = ev.clientY - wr.top - th - 14;
+  tip.style.left = x + "px"; tip.style.top = y + "px";
+}
+canvas.addEventListener("pointermove", ev => {
+  const k = at(ev);
+  if (k !== hover) { hover = k; draw(); }
+  if (k >= 0) showTip(k, ev); else tip.style.display = "none";
+});
+canvas.addEventListener("pointerleave", () => { hover = -1; tip.style.display = "none"; draw(); });
+canvas.addEventListener("click", ev => { const k = at(ev); if (k >= 0) window.open(url(I[k][0]), "_blank", "noopener"); });
+new ResizeObserver(draw).observe(canvas);
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
+
+// ---- groups
+(function () {
+  const t = document.getElementById("groups"), head = el("tr");
+  [["", ""], ["Group", ""], ["Issues", "num"], ["Open after", "num hide-sm"], ["What clears them", ""], ["", ""]].forEach(([h, c]) => { const th = el("th", h); if (c) th.className = c; head.append(th); });
+  t.append(head);
+  let left = N, counting = true;
+  DATA.groups.forEach((g, k) => {
+    if (g.key === "rechecked") counting = false;        // from here on the groups are not for clearing
+    const tr = el("tr");
+    tr.append(el("td", String(k + 1), "rank"));
+    const a = el("td"); a.append(el("div", g.name, "name"), el("div", g.why, "why")); tr.append(a);
+    tr.append(el("td", fmt(g.count), "num"));
+    if (counting) left -= g.count;
+    tr.append(el("td", counting ? fmt(left) : "—", "num hide-sm"));
+    tr.append(el("td", g.clear));
+    const c = el("td", null, "nowrap"), b = el("button", "Show in grid", "btn"); b.type = "button"; b.dataset.f = "group:" + k; b.setAttribute("aria-pressed", "false");
+    b.addEventListener("click", () => { setFilter({kind: "group", value: k}); if (filter) wrap.scrollIntoView({behavior: "smooth", block: "start"}); });
+    c.append(b); tr.append(c); t.append(tr);
+  });
+})();
+
+// ---- the lists (the table view of the flagged squares)
+function list(id, status, cols) {
+  const t = document.getElementById(id), head = el("tr");
+  cols.forEach(c => head.append(el("th", c)));
+  t.append(head);
+  let n = 0;
+  I.forEach(i => {
+    if (i[4] !== status) return;
+    n++;
+    const note = DATA.notes[i[0]] || ["", "", ""], tr = el("tr");
+    const a = el("a", "#" + i[0]); a.href = url(i[0]); a.target = "_blank"; a.rel = "noopener";
+    const c0 = el("td", null, "nowrap"); c0.append(a); tr.append(c0);
+    tr.append(el("td", i[1]), el("td", note[0] + (note[1] ? ", " + note[1] : ""), "nowrap"), el("td", note[2], "q"));
+    t.append(tr);
+  });
+  return n;
+}
+list("t-close", 1, ["Issue", "Title", "Rechecked by", "Their words"]);
+list("t-waiting", 2, ["Issue", "Title", "Asked by", "State"]);
+document.getElementById("sum-rechecked").textContent = "Rechecked, still open (" + fmt(list("t-rechecked", 3, ["Issue", "Title", "Rechecked by", "Start of the recheck"])) + ")";
+draw();
+</script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+"""Read data/comments.json and write data/flags.json: which open issues a maintainer could look into closing.
+
+usage: python tools/classify.py
+
+Three flags, each from the comments already on the issue (nothing here judges a bug itself):
+
+  close      someone other than the reporter rechecked the report on a later build and wrote that it no longer
+             happens, with no caveat in that comment, and nobody has commented since.
+  waiting    someone asked the reporter for the design file or the steps more than 14 days ago; the reporter has
+             not answered, nobody else has commented since, and the report carries no file or script.
+  rechecked  rechecked, but the comment is not a clear "fixed" (it still fails, or only part is fixed, or the
+             wording is not one this script knows). Listed so nobody rechecks it again by accident.
+
+Issues that are assigned, `in progress`, `status:decision` or already `needs-info` are left alone.
+The rules are deliberately strict for `close`: a missed issue costs nothing, a wrong one wastes a maintainer's time.
+data/marks.json overrides any flag by hand.
+"""
+import collections, datetime, json, os, re
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BOTS = {"github-actions", "tangency-repo-manager"}
+RECHECK = re.compile(r"re-?checked|re-?tested|retest|replayed|re-?ran|i checked this|checked on (current )?`?main|"
+                     r"no longer reproduc|not reproduced", re.I)
+FIXED = re.compile(r"no longer reproduc|no longer shows? up|no longer (fails|happens|refused|crashes|occurs|appears)|"
+                   r"does(n't| not) reproduce|not reproduced|builds now|now builds|build now|now build\b|is fixed|"
+                   r"stays fixed|are fixed|was fixed|fixed (on|in|by|since)|can be closed|could be closed|safe to close|"
+                   r"nothing (is )?left|works now|now works|now succeeds|succeeds? cleanly|exited successfully|"
+                   r"runs? with no error|no errors?\b|passes now|now pass", re.I)
+CAVEAT = re.compile(r"still (refus|fail|reproduc|happen|wrong|crash|there|present|broken|give|error|show|slow|lose|lost|"
+                    r"take|open|not)|is still|are still|not fixed|leaving (this |it )?open|leave (it|this) open|partly|"
+                    r"partially|remains\b|remaining (case|problem|failure|part|issue)|one (case|part|of them) |"
+                    r"new (failure|error|problem)|now fails|no longer rebuilds|cannot be tried|can't be tried|could not|"
+                    r"couldn't|regress|unable to|not able to|but (it|the|a|one|this|that|now|on|with|when)|however|"
+                    r"except\b|not (yet )?(confirmed|verified|shown)|did not (try|test|check)|no design|stand-in|"
+                    r"of my own|what is left|unless ", re.I)
+ASK = re.compile(r"drag (the|it|a|your)|zip the|compress to zip|attach (the|your|a)|"
+                 r"(design|file|\.sc|\.solidcraft|steps?|screenshot|video|recording)[^.]{0,60}would help|"
+                 r"would help[^.]{0,80}(design|file|steps)|can you (share|send|post|attach|upload)|"
+                 r"could you (share|send|post|attach|upload)|please (share|send|post|attach|upload|paste)|"
+                 r"steps to reproduce|need(s)? (the|a|your) (design|file|steps)", re.I)
+HAS_FILE = re.compile(r"user-attachments/files|\.zip\b|\.solidcraft\b|\.sc\b|\.step\b|\.stp\b|\.json\b|gist\.github|"
+                      r'"commands"|solidcraft-cli run', re.I)
+
+
+def when(s):
+    return datetime.datetime.strptime(s[:19], "%Y-%m-%dT%H:%M:%S")
+
+
+def sentence(body, rx):
+    """The sentence of a comment that carries the verdict, as plain text.
+
+    A full prose sentence is preferred over a table row or a line that only
+    introduces output; the text is cut at a word boundary."""
+    best = ""
+    for raw in re.split(r"(?<=[.!?])\s+|\n", body):
+        if not rx.search(raw):
+            continue
+        s = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", raw)
+        s = re.sub(r"[`*>|]|#(?!\d)|(?<![A-Za-z0-9])_|_(?![A-Za-z0-9])", "", s)
+        s = re.sub(r"\s+", " ", s).strip(" -:")
+        if len(s) > 200:
+            s = s[:200].rsplit(" ", 1)[0] + "…"
+        prose = "|" not in raw and len(s.split()) >= 5 and s[:1].isalpha()
+        if prose:
+            return s[:1].upper() + s[1:]
+        best = best or s
+    return best
+
+
+def main():
+    src = json.load(open(os.path.join(ROOT, "data", "comments.json"), encoding="utf-8"))
+    fetched = max(c["createdAt"] for i in src["issues"] for c in i["comments"]["nodes"])
+    now = when(fetched)
+    flags, tally = {}, collections.Counter()
+    for i in src["issues"]:
+        rep = (i["author"] or {}).get("login", "ghost")
+        labels = [l["name"] for l in i["labels"]["nodes"]]
+        cs = [dict(who=(c["author"] or {}).get("login", "ghost"), at=c["createdAt"], body=c["body"])
+              for c in i["comments"]["nodes"]]
+        cs = [c for c in cs if c["who"] not in BOTS]
+        if i["assignees"]["nodes"] or {"in progress", "status:decision", "needs-info"} & set(labels):
+            tally["left alone (assigned, in progress, decision or needs-info)"] += 1
+            continue
+        rec = [c for c in cs if c["who"] != rep and RECHECK.search(c["body"])]
+        if rec:
+            last = rec[-1]
+            later = [c for c in cs if c["at"] > last["at"]]
+            clear = FIXED.search(last["body"]) and not CAVEAT.search(last["body"]) and not later
+            flag = "close" if clear else "rechecked"
+            flags[i["number"]] = {"s": flag, "by": last["who"], "at": last["at"][:10],
+                                  "n": len({c["who"] for c in rec}),
+                                  "q": sentence(last["body"], FIXED if clear else RECHECK)}
+            tally[flag] += 1
+            continue
+        asks = [c for c in cs if c["who"] != rep and ASK.search(c["body"])]
+        if not asks:
+            continue
+        a = asks[-1]
+        if (now - when(a["at"])).days <= 14 or any(c["at"] > a["at"] for c in cs):
+            continue
+        if HAS_FILE.search(i["body"] + " ".join(c["body"] for c in cs if c["who"] == rep)):
+            continue
+        if i["comments"]["totalCount"] > 30:
+            continue
+        flags[i["number"]] = {"s": "waiting", "by": a["who"], "at": a["at"][:10], "n": 1,
+                              "q": "asked %d days ago for the design or steps; no reply" % (now - when(a["at"])).days}
+        tally["waiting"] += 1
+    out = {"comments_up_to": fetched, "flags": {str(k): flags[k] for k in sorted(flags)}}
+    with open(os.path.join(ROOT, "data", "flags.json"), "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, indent=0)
+    print(dict(tally))
+
+
+if __name__ == "__main__":
+    main()
