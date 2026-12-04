@@ -13,6 +13,7 @@ Q = """query($q:String!,$after:String){ search(query:$q,type:ISSUE,first:40,afte
  nodes{ ... on Issue { number title createdAt updatedAt author{login} labels(first:20){nodes{name}} assignees(first:5){nodes{login}} body
  comments(last:30){totalCount nodes{author{login} createdAt body}} } } } }"""
 base = "repo:%s is:issue is:open label:bug " % R
+anyissue = "repo:%s is:issue is:open " % R
 queries = {
  "nullifyr": base + "commenter:nullifyr",
  "eldar": base + "commenter:EldarPolitkin",
@@ -23,6 +24,11 @@ queries = {
  "dude_b": base + "commenter:dudedagger42 created:2026-10-22..2026-10-31",
  "dude_c": base + "commenter:dudedagger42 created:2026-11-01..2026-11-10",
  "dude_d": base + "commenter:dudedagger42 created:2026-11-11..2026-11-20",
+ # said in a comment on any open issue, bug or not
+ "closed": anyissue + 'in:comments "can be closed"',
+ "dup": anyissue + 'in:comments "duplicate of"',
+ "works": anyissue + 'in:comments "works now"',
+ "fixedin": anyissue + 'in:comments "fixed in"',
 }
 issues = {}; counts = {}
 def call(q, after):

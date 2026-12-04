@@ -4,8 +4,13 @@ usage: python tools/classify.py
 
 Three flags, each from the comments already on the issue (nothing here judges a bug itself):
 
-  close      someone other than the reporter rechecked the report on a later build and wrote that it no longer
-             happens, with no caveat in that comment, and nobody has commented since.
+  close      one of four reasons, kept in "why":
+             recheck    someone other than the reporter rechecked the report on a later build and wrote that it no
+                        longer happens, with no caveat in that comment, and nobody has commented since.
+             reporter   the reporter's own comment, the last one on the issue, says it is fixed or works now.
+             duplicate  a comment names the issue a duplicate of another one, and nobody has disputed it.
+             said       the last comment, by someone other than the reporter, says the issue can be closed,
+                        with no condition attached.
   waiting    someone asked the reporter for the design file or the steps more than 14 days ago; the reporter has
              not answered, nobody else has commented since, and the report carries no file or script.
   rechecked  rechecked, but the comment is not a clear "fixed" (it still fails, or only part is fixed, or the
@@ -38,6 +43,11 @@ ASK = re.compile(r"drag (the|it|a|your)|zip the|compress to zip|attach (the|your
                  r"would help[^.]{0,80}(design|file|steps)|can you (share|send|post|attach|upload)|"
                  r"could you (share|send|post|attach|upload)|please (share|send|post|attach|upload|paste)|"
                  r"steps to reproduce|need(s)? (the|a|your) (design|file|steps)", re.I)
+DUPLICATE = re.compile(r"\bduplicate of #(\d+)|\bdup(?:licate)? of #(\d+)|\bsame as #(\d+)", re.I)
+NOT_DUPLICATE = re.compile(r"not a dup|isn't a dup|is not a dup|not the same|different (bug|problem|cause|issue)", re.I)
+CLOSABLE = re.compile(r"can be closed|could be closed|safe to close|suggest closing|ready to close|should be closed|"
+                      r"closable|close this (one|issue)", re.I)
+CONDITION = re.compile(r"\b(once|after|when|if|until|unless|as soon as|then this|otherwise|would|will|should it|might|whether)\b", re.I)
 HAS_FILE = re.compile(r"user-attachments/files|\.zip\b|\.solidcraft\b|\.sc\b|\.step\b|\.stp\b|\.json\b|gist\.github|"
                       r'"commands"|solidcraft-cli run', re.I)
 
@@ -53,7 +63,7 @@ def sentence(body, rx):
     introduces output; the text is cut at a word boundary."""
     best = ""
     for raw in re.split(r"(?<=[.!?])\s+|\n", body):
-        if not rx.search(raw):
+        if not rx.search(raw) or raw.lstrip().startswith(">"):      # not a line quoted from an earlier comment
             continue
         s = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", raw)
         s = re.sub(r"[`*>|]|#(?!\d)|(?<![A-Za-z0-9])_|_(?![A-Za-z0-9])", "", s)
@@ -87,11 +97,40 @@ def main():
             later = [c for c in cs if c["at"] > last["at"]]
             clear = FIXED.search(last["body"]) and not CAVEAT.search(last["body"]) and not later
             flag = "close" if clear else "rechecked"
-            flags[i["number"]] = {"s": flag, "by": last["who"], "at": last["at"][:10],
+            flags[i["number"]] = {"s": flag, "by": last["who"], "at": last["at"][:10], "why": "recheck",
                                   "n": len({c["who"] for c in rec}),
                                   "q": sentence(last["body"], FIXED if clear else RECHECK)}
             tally[flag] += 1
             continue
+        # called a duplicate of another issue, and nobody after that said it is not one
+        dup = [(c, m) for c in cs for m in [DUPLICATE.search(c["body"])] if m]
+        if dup and "not-a-duplicate" not in labels:
+            c, m = dup[-1]
+            other = next(g for g in m.groups() if g)
+            disputed = NOT_DUPLICATE.search(c["body"]) or any(NOT_DUPLICATE.search(x["body"]) for x in cs if x["at"] > c["at"])
+            said = sentence(c["body"], DUPLICATE)
+            if other != str(i["number"]) and not disputed and "?" not in said and not CONDITION.search(said):
+                flags[i["number"]] = {"s": "close", "by": c["who"], "at": c["at"][:10], "why": "duplicate", "n": 1,
+                                      "of": int(other), "q": sentence(c["body"], DUPLICATE)}
+                tally["close: duplicate"] += 1
+                continue
+        if cs:
+            last = cs[-1]
+            # the reporter has the last word, and it is that the problem is gone
+            gone = FIXED.search(last["body"]) and not CAVEAT.search(last["body"]) and not ASK.search(last["body"])
+            words = sentence(last["body"], FIXED)
+            if last["who"] == rep and gone and "?" not in words and not CONDITION.search(words):
+                flags[i["number"]] = {"s": "close", "by": last["who"], "at": last["at"][:10], "why": "reporter", "n": 1,
+                                      "q": sentence(last["body"], FIXED)}
+                tally["close: reporter"] += 1
+                continue
+            # someone else has the last word, and it is that the issue can be closed, with no condition
+            said = sentence(last["body"], CLOSABLE)
+            if last["who"] != rep and said and not CONDITION.search(said) and not CAVEAT.search(last["body"]):
+                flags[i["number"]] = {"s": "close", "by": last["who"], "at": last["at"][:10], "why": "said", "n": 1,
+                                      "q": said}
+                tally["close: said"] += 1
+                continue
         asks = [c for c in cs if c["who"] != rep and ASK.search(c["body"])]
         if not asks:
             continue

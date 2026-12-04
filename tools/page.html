@@ -66,6 +66,8 @@ td.rank { color: var(--muted); font-variant-numeric: tabular-nums; }
 td .name { font-weight: 650; }
 td .why { color: var(--ink2); }
 td.nowrap { white-space: nowrap; }
+tr.tier td { font-weight: 650; font-size: 13px; color: var(--ink2); background: var(--plane); padding: 7px 10px; }
+.more { color: var(--muted); }
 .btn { font: inherit; font-size: 13px; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--border); background: transparent; color: var(--ink); cursor: pointer; white-space: nowrap; }
 .btn[aria-pressed="true"] { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
 .scroll { overflow-x: auto; }
@@ -89,9 +91,10 @@ footer p { max-width: 90ch; }
   </div>
 
   <h2>Groups to clear together</h2>
-  <p>Every open issue is placed in exactly one group, by the first rule it meets. The groups are listed in the order that
-  brings the count down fastest: the least work per issue first. &ldquo;Open after&rdquo; is what would remain if that group
-  and the ones above it were cleared.</p>
+  <p>Every open issue is placed in exactly one group, by the first rule it meets. The groups are listed easiest first:
+  the ones where the work is already done, then the ones a single decision clears, then the ones that take one pass per
+  cluster, then the ones that go one at a time. &ldquo;Open after&rdquo; is what would remain if that group and the ones
+  above it were cleared.</p>
   <div class="card scroll"><table id="groups"></table></div>
 
   <h2>Pull requests ready to merge</h2>
@@ -105,13 +108,20 @@ footer p { max-width: 90ch; }
   </details>
 
   <h2>Look into closing</h2>
-  <p>Each of these has a recheck on a later build, by someone other than the reporter, that says the problem no longer
-  happens. The quote is that person's own sentence. Read the comment before closing.</p>
+  <p>Each of these already has its answer on GitHub: a recheck on a later build by someone other than the reporter, the
+  reporter's own word that it works now, a comment naming it a duplicate or saying it can be closed, or a merged pull
+  request that closes it. The quote is that person's own sentence. Read the comment before closing.</p>
   <div class="card scroll"><table id="t-close"></table></div>
 
   <h2>Waiting on the reporter</h2>
   <p>Nothing to reproduce with: no design, no script, and no answer to a request made more than 14 days ago.</p>
   <div class="card scroll"><table id="t-waiting"></table></div>
+
+  <h2>Reports with the same recorded error</h2>
+  <p>The app records the command error with each report it files. These are the messages that three or more open reports
+  share once names and numbers are taken out, whatever group each report is in. An &ldquo;explained refusal&rdquo; is a limit
+  the app states on purpose (not supported yet, invalid input); a &ldquo;failure&rdquo; is an error it did not expect.</p>
+  <div class="card scroll"><table id="t-errors"></table></div>
 
   <details><summary id="sum-rechecked"></summary>
     <p>Rerun on a recent build, and not a clear &ldquo;fixed&rdquo;. Listed so nobody rechecks them again by accident.</p>
@@ -230,7 +240,8 @@ function showTip(k, ev) {
   tip.replaceChildren();
   tip.append(el("div", "#" + i[0] + " · opened " + i[2] + " by " + i[3], "m"), el("div", i[1], "t"));
   const s = el("div", null, "s"), sw = el("i"); sw.style.background = "var(" + STATUS[i[4]].v + ")";
-  s.append(sw, el("span", STATUS[i[4]].label + (note && note[0] !== "marked by hand" ? ": " + note[0] + ", " + note[1] : note ? " (marked by hand)" : "")));
+  s.append(sw, el("span", STATUS[i[4]].label + (!note ? "" : note[0] === "marked by hand" ? " (marked by hand)" :
+    ": " + [note[3], note[0], note[1]].filter(Boolean).join(", "))));
   tip.append(s);
   if (note && note[2]) tip.append(el("div", "“" + note[2] + "”", "m"));
   (DATA.issue_prs[i[0]] || []).slice(0, 3).forEach(([n, kind]) => {
@@ -260,9 +271,10 @@ matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
   const t = document.getElementById("groups"), head = el("tr");
   [["", ""], ["Group", ""], ["Issues", "num"], ["Open after", "num hide-sm"], ["What clears them", ""], ["", ""]].forEach(([h, c]) => { const th = el("th", h); if (c) th.className = c; head.append(th); });
   t.append(head);
-  let left = N, counting = true;
+  let left = N, counting = true, tier = null;
   DATA.groups.forEach((g, k) => {
     counting = g.down;                                  // the last groups are not for clearing
+    if (g.tier !== tier) { tier = g.tier; const h = el("tr", null, "tier"), c = el("td", tier); c.colSpan = 6; h.append(c); t.append(h); }
     const tr = el("tr");
     tr.append(el("td", String(k + 1), "rank"));
     const a = el("td"); a.append(el("div", g.name, "name"), el("div", g.why, "why")); tr.append(a);
@@ -288,7 +300,9 @@ function list(id, status, cols) {
     const note = DATA.notes[i[0]] || ["", "", ""], tr = el("tr");
     const a = el("a", "#" + i[0]); a.href = url(i[0]); a.target = "_blank"; a.rel = "noopener";
     const c0 = el("td", null, "nowrap"); c0.append(a); tr.append(c0);
-    tr.append(el("td", i[1]), el("td", note[0] + (note[1] ? ", " + note[1] : ""), "nowrap"), el("td", note[2], "q"));
+    tr.append(el("td", i[1]));
+    if (cols.length === 5) tr.append(el("td", note[3] || "", "nowrap"));
+    tr.append(el("td", note[0] + (note[0] && note[1] ? ", " : "") + (note[1] || ""), "nowrap"), el("td", note[2], "q"));
     t.append(tr);
   });
   return n;
@@ -332,7 +346,19 @@ function list(id, status, cols) {
   });
   document.getElementById("sum-prs").textContent = "Issues with an open pull request (" + fmt(n) + ")";
 })();
-list("t-close", 1, ["Issue", "Title", "Rechecked by", "Their words"]);
+list("t-close", 1, ["Issue", "Title", "Why", "Who", "Their words"]);
+(function () {
+  const t = document.getElementById("t-errors"), head = el("tr");
+  [["Reports", "num"], ["Recorded error", ""], ["Kind", ""], ["Issues", ""]].forEach(([h, c]) => { const th = el("th", h); if (c) th.className = c; head.append(th); });
+  t.append(head);
+  DATA.errors.forEach(([msg, design, nums]) => {
+    const tr = el("tr"), c = el("td");
+    nums.slice(0, 14).forEach((n, k) => { if (k) c.append(" "); c.append(link("#" + n, url(n))); });
+    if (nums.length > 14) c.append(el("span", " and " + (nums.length - 14) + " more", "more"));
+    tr.append(el("td", fmt(nums.length), "num"), el("td", msg), el("td", design ? "explained refusal" : "failure", "nowrap"), c);
+    t.append(tr);
+  });
+})();
 list("t-waiting", 2, ["Issue", "Title", "Asked by", "State"]);
 document.getElementById("sum-rechecked").textContent = "Rechecked, still open (" + fmt(list("t-rechecked", 3, ["Issue", "Title", "Rechecked by", "Start of the recheck"])) + ")";
 draw();
