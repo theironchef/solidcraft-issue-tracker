@@ -47,8 +47,9 @@ SolidCraft repository. It only reads public issues, comments and pull requests.
 3. **One pass per cluster.** Explained refusals (one known limit, reported many
    times); the same error message on three or more reports; other modelling
    bugs from before the new kernel; other "operation failed" reports.
-4. **One at a time.** Fixes waiting for review; stale claims; reports titled
-   only "unexpected result"; other old bugs; quiet issues; unanswered issues.
+4. **One at a time.** Fixes waiting for review; stale claims; issues a
+   maintainer reopened as runnable; reports titled only "unexpected result";
+   other old bugs; quiet issues; unanswered issues.
 5. **Not for clearing.** Rechecked and still failing; draft pull requests;
    active claims; the maintainers' own items; everything else.
 
@@ -56,6 +57,19 @@ An issue goes to the first rule it meets. The rules, their order, the texts and
 the dates are at the top of `tools/build_site.py` (`GROUPS` and `group_of`).
 0.40 matters because it is the first release on the new kernel
 ([#11351](https://github.com/tangency-labs/solidcraft/pull/11351)).
+
+## Issues a maintainer reopened
+
+`tools/reopened.py` records, for every open issue that was closed before, who
+closed it, who reopened it and what the person who reopened it wrote that day.
+A maintainer's reopening outranks any earlier comment:
+
+- A "look into closing" or "waiting" flag older than the reopening is dropped.
+- Where the maintainer's reason is that the steps are enough, that a design is
+  attached, or that it needs a closer look, the issue goes to "Reopened by a
+  maintainer: can be rerun as it is" until someone posts a newer rerun.
+- Where the reason is that it is a feature request, it counts with the feature
+  requests.
 
 ## Statuses
 
@@ -96,6 +110,7 @@ python tools/prs.py         # open pull requests and their issues -> data/prs.js
 python tools/bodies.py      # issue text                          -> data/bodies.json   (not committed)
 python tools/features.py    # facts read from the issue text      -> data/features.json
 python tools/comments.py    # comments on rechecked, triaged and "can be closed" issues -> data/comments.json (not committed)
+python tools/reopened.py    # who closed and reopened each issue  -> data/reopened.json
 python tools/classify.py    # flags from the comments             -> data/flags.json
 python tools/build_site.py  # the page                            -> docs/index.html
 ```
@@ -130,6 +145,8 @@ otherwise.
 
 ## Limits
 
+- For a report filed before 0.40, any comment by someone else that ran it on
+  0.40 or later counts as a recheck, so those reports are not listed as untouched.
 - The flags are pattern matches on comment text. "Look into closing" means
   *read the comment*, not *close without reading*.
 - Only comments on issues that mention a recheck, a triage, a duplicate or a

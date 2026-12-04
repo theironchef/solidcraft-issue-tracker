@@ -1,0 +1,5969 @@
+{
+"fetched": "2026-12-04T20:25:19Z",
+"issues": {
+"206": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:50:13Z"
+],
+"why": "Reopening: I filed this one myself, so it isn't waiting on a design from a reporter.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:24:23Z",
+"NOT_PLANNED"
+]
+},
+"344": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:50:22Z"
+],
+"why": "Reopening: I filed this one myself, so it isn't waiting on a design from a reporter.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:24:37Z",
+"NOT_PLANNED"
+]
+},
+"346": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:50:26Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:24:50Z",
+"NOT_PLANNED"
+]
+},
+"358": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:50:30Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:25:04Z",
+"NOT_PLANNED"
+]
+},
+"415": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:50:34Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:25:17Z",
+"NOT_PLANNED"
+]
+},
+"992": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:50:38Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:10:02Z",
+"NOT_PLANNED"
+]
+},
+"1200": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:50:41Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:28:54Z",
+"NOT_PLANNED"
+]
+},
+"1293": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:50:46Z"
+],
+"why": "Reopening: I filed this one myself, so it isn't waiting on a design from a reporter.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:29:33Z",
+"NOT_PLANNED"
+]
+},
+"1325": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:50:49Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:29:46Z",
+"NOT_PLANNED"
+]
+},
+"1409": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:50:53Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:29:58Z",
+"NOT_PLANNED"
+]
+},
+"1451": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:50:57Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T09:07:46Z",
+"NOT_PLANNED"
+]
+},
+"1468": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:51:02Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:30:25Z",
+"NOT_PLANNED"
+]
+},
+"1493": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:51:06Z"
+],
+"why": "Reopening: I filed this one myself, so it isn't waiting on a design from a reporter.",
+"closed": [
+"dudedagger42",
+"2026-11-28T09:08:56Z",
+"NOT_PLANNED"
+]
+},
+"1511": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:51:09Z"
+],
+"why": "Reopening: there's an open PR working on this (#24121), so it should stay open until that lands or closes.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:30:37Z",
+"NOT_PLANNED"
+]
+},
+"1531": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:51:13Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:31:05Z",
+"NOT_PLANNED"
+]
+},
+"1886": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:51:17Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:09:09Z",
+"NOT_PLANNED"
+]
+},
+"1887": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:51:21Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T09:11:01Z",
+"NOT_PLANNED"
+]
+},
+"1965": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:51:26Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:32:46Z",
+"NOT_PLANNED"
+]
+},
+"2418": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:51:30Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:33:46Z",
+"NOT_PLANNED"
+]
+},
+"2432": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:51:34Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:34:10Z",
+"NOT_PLANNED"
+]
+},
+"2436": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:51:39Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T08:18:31Z",
+"NOT_PLANNED"
+]
+},
+"2499": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:51:43Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T08:23:28Z",
+"NOT_PLANNED"
+]
+},
+"2576": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:51:46Z"
+],
+"why": "Reopening: this one needs a closer look before it's closed as not reproducible.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:36:45Z",
+"NOT_PLANNED"
+]
+},
+"2673": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:51:51Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T08:23:44Z",
+"NOT_PLANNED"
+]
+},
+"2797": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:51:55Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:38:03Z",
+"NOT_PLANNED"
+]
+},
+"2816": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:51:59Z"
+],
+"why": "Reopening: there's an open PR working on this (#23015), so it should stay open until that lands or closes.",
+"closed": [
+"dudedagger42",
+"2026-11-28T08:21:54Z",
+"NOT_PLANNED"
+]
+},
+"2939": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:52:04Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:39:44Z",
+"NOT_PLANNED"
+]
+},
+"2965": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:52:08Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:39:57Z",
+"NOT_PLANNED"
+]
+},
+"3058": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:52:12Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T08:22:01Z",
+"NOT_PLANNED"
+]
+},
+"3075": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:52:16Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:41:26Z",
+"NOT_PLANNED"
+]
+},
+"3105": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:52:19Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:41:51Z",
+"NOT_PLANNED"
+]
+},
+"3108": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:52:23Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T08:22:04Z",
+"NOT_PLANNED"
+]
+},
+"3110": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:52:28Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:42:04Z",
+"NOT_PLANNED"
+]
+},
+"3126": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:52:31Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:42:18Z",
+"NOT_PLANNED"
+]
+},
+"3183": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:52:35Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T08:26:17Z",
+"NOT_PLANNED"
+]
+},
+"3276": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:52:39Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:43:49Z",
+"NOT_PLANNED"
+]
+},
+"3279": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:52:42Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:44:02Z",
+"NOT_PLANNED"
+]
+},
+"3283": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:52:46Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:44:15Z",
+"NOT_PLANNED"
+]
+},
+"3300": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:52:50Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:44:28Z",
+"NOT_PLANNED"
+]
+},
+"3342": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:52:53Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:44:54Z",
+"NOT_PLANNED"
+]
+},
+"3345": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:52:58Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T08:26:27Z",
+"NOT_PLANNED"
+]
+},
+"3403": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:53:01Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:45:45Z",
+"NOT_PLANNED"
+]
+},
+"3411": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:53:05Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:46:10Z",
+"NOT_PLANNED"
+]
+},
+"3418": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:53:09Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T08:23:36Z",
+"NOT_PLANNED"
+]
+},
+"3426": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:53:12Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:46:22Z",
+"NOT_PLANNED"
+]
+},
+"3445": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:53:20Z"
+],
+"why": "Reopening: there's an open PR working on this (#21916), so it should stay open until that lands or closes.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:46:35Z",
+"NOT_PLANNED"
+]
+},
+"3450": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:53:24Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:47:00Z",
+"NOT_PLANNED"
+]
+},
+"3528": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:53:29Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:48:01Z",
+"NOT_PLANNED"
+]
+},
+"3578": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:53:34Z"
+],
+"why": "Reopening: this is tracked work filed by the team, not a report waiting on a reporter's design.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:48:14Z",
+"NOT_PLANNED"
+]
+},
+"3632": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:53:38Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:49:04Z",
+"NOT_PLANNED"
+]
+},
+"3650": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:53:42Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:49:17Z",
+"NOT_PLANNED"
+]
+},
+"3674": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:53:46Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T08:25:14Z",
+"NOT_PLANNED"
+]
+},
+"3703": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:53:49Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:50:21Z",
+"NOT_PLANNED"
+]
+},
+"3721": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:53:53Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:50:33Z",
+"NOT_PLANNED"
+]
+},
+"3747": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:53:57Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:51:11Z",
+"NOT_PLANNED"
+]
+},
+"3763": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:54:01Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:51:24Z",
+"NOT_PLANNED"
+]
+},
+"3785": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:54:06Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:51:48Z",
+"NOT_PLANNED"
+]
+},
+"3843": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:54:10Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:52:50Z",
+"NOT_PLANNED"
+]
+},
+"3853": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:54:14Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T08:30:59Z",
+"NOT_PLANNED"
+]
+},
+"3904": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:54:18Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:53:02Z",
+"NOT_PLANNED"
+]
+},
+"3911": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:54:23Z"
+],
+"why": "Reopening: this one needs a closer look before it's closed as not reproducible.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:53:15Z",
+"NOT_PLANNED"
+]
+},
+"4027": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:54:27Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-29T20:02:46Z",
+"NOT_PLANNED"
+]
+},
+"4029": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:54:31Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:53:52Z",
+"NOT_PLANNED"
+]
+},
+"4046": {
+"reopened": [
+"ks-genie",
+"2026-10-21T05:19:05Z"
+],
+"why": "",
+"closed": [
+"ks-genie",
+"2026-10-21T05:18:57Z",
+"COMPLETED"
+]
+},
+"4087": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:54:35Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:54:28Z",
+"NOT_PLANNED"
+]
+},
+"4111": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:54:43Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:54:55Z",
+"NOT_PLANNED"
+]
+},
+"4281": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:54:47Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:57:05Z",
+"NOT_PLANNED"
+]
+},
+"4305": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:54:51Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:57:41Z",
+"NOT_PLANNED"
+]
+},
+"4313": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:54:56Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:58:06Z",
+"NOT_PLANNED"
+]
+},
+"4336": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:55:00Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:58:19Z",
+"NOT_PLANNED"
+]
+},
+"4347": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:55:04Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:58:32Z",
+"NOT_PLANNED"
+]
+},
+"4377": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:55:08Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:58:45Z",
+"NOT_PLANNED"
+]
+},
+"4448": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:55:12Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T15:59:46Z",
+"NOT_PLANNED"
+]
+},
+"4465": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:55:16Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:00:25Z",
+"NOT_PLANNED"
+]
+},
+"13867": {
+"reopened": [
+"neproger",
+"2026-11-22T21:13:57Z"
+],
+"why": "## Proposal: Unified Analytical Miter Model Based on Signed Curvature I would like to propose an extension to the current AOIM mathematical model. The main idea is to represent straight lines and circular arcs using a single geometric formu",
+"closed": [
+"neproger",
+"2026-11-22T21:13:15Z",
+"COMPLETED"
+]
+},
+"4503": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:55:20Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:01:29Z",
+"NOT_PLANNED"
+]
+},
+"4537": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:55:24Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:02:07Z",
+"NOT_PLANNED"
+]
+},
+"4567": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:55:29Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:02:19Z",
+"NOT_PLANNED"
+]
+},
+"4572": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:55:32Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:02:45Z",
+"NOT_PLANNED"
+]
+},
+"4577": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:55:36Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:03:10Z",
+"NOT_PLANNED"
+]
+},
+"4586": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:55:40Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T08:28:42Z",
+"NOT_PLANNED"
+]
+},
+"4619": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:55:44Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:03:35Z",
+"NOT_PLANNED"
+]
+},
+"4672": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:55:47Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:03:48Z",
+"NOT_PLANNED"
+]
+},
+"4708": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:55:51Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-28T08:29:50Z",
+"NOT_PLANNED"
+]
+},
+"4723": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:55:55Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:04:00Z",
+"NOT_PLANNED"
+]
+},
+"4727": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:55:59Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:04:13Z",
+"NOT_PLANNED"
+]
+},
+"4736": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:56:03Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:04:50Z",
+"NOT_PLANNED"
+]
+},
+"4772": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:56:11Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-28T08:30:01Z",
+"NOT_PLANNED"
+]
+},
+"4775": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:56:17Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:05:16Z",
+"NOT_PLANNED"
+]
+},
+"4799": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:56:21Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:05:40Z",
+"NOT_PLANNED"
+]
+},
+"4829": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:56:25Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:05:52Z",
+"NOT_PLANNED"
+]
+},
+"4852": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:56:29Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:06:05Z",
+"NOT_PLANNED"
+]
+},
+"4859": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:56:33Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:06:30Z",
+"NOT_PLANNED"
+]
+},
+"4865": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:56:37Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:06:42Z",
+"NOT_PLANNED"
+]
+},
+"4885": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:56:41Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:06:55Z",
+"NOT_PLANNED"
+]
+},
+"4886": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:56:44Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:07:08Z",
+"NOT_PLANNED"
+]
+},
+"4900": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:56:48Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T08:30:13Z",
+"NOT_PLANNED"
+]
+},
+"4911": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:56:52Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:07:31Z",
+"NOT_PLANNED"
+]
+},
+"4937": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:56:55Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:07:44Z",
+"NOT_PLANNED"
+]
+},
+"4986": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:56:59Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:07:58Z",
+"NOT_PLANNED"
+]
+},
+"5035": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:57:04Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:27:26Z",
+"NOT_PLANNED"
+]
+},
+"5044": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:57:08Z"
+],
+"why": "Reopening: this one needs a closer look before it's closed as not reproducible.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:08:23Z",
+"NOT_PLANNED"
+]
+},
+"5050": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:57:11Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:30:40Z",
+"NOT_PLANNED"
+]
+},
+"5054": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:57:15Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:08:36Z",
+"NOT_PLANNED"
+]
+},
+"5076": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:57:19Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:09:14Z",
+"NOT_PLANNED"
+]
+},
+"5096": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:57:23Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:31:32Z",
+"NOT_PLANNED"
+]
+},
+"5157": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:57:27Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:09:53Z",
+"NOT_PLANNED"
+]
+},
+"5182": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:57:31Z"
+],
+"why": "Reopening: there's an open PR working on this (#17292), so it should stay open until that lands or closes.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:33:00Z",
+"NOT_PLANNED"
+]
+},
+"5195": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:57:34Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:10:06Z",
+"NOT_PLANNED"
+]
+},
+"5199": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:57:39Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:28:19Z",
+"NOT_PLANNED"
+]
+},
+"5211": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:57:43Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T07:59:17Z",
+"NOT_PLANNED"
+]
+},
+"5216": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:57:47Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:39:45Z",
+"NOT_PLANNED"
+]
+},
+"5282": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:57:50Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:11:24Z",
+"NOT_PLANNED"
+]
+},
+"5283": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:57:54Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:11:39Z",
+"NOT_PLANNED"
+]
+},
+"5313": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:57:58Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:11:52Z",
+"NOT_PLANNED"
+]
+},
+"5392": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:58:02Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:12:28Z",
+"NOT_PLANNED"
+]
+},
+"5412": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:58:06Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:40:23Z",
+"NOT_PLANNED"
+]
+},
+"5462": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:58:10Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:13:32Z",
+"NOT_PLANNED"
+]
+},
+"5504": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:58:14Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:14:00Z",
+"NOT_PLANNED"
+]
+},
+"5510": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:58:18Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:14:12Z",
+"NOT_PLANNED"
+]
+},
+"5525": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:58:21Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:14:38Z",
+"NOT_PLANNED"
+]
+},
+"5600": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:58:25Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:40:49Z",
+"NOT_PLANNED"
+]
+},
+"5602": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:58:29Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:16:07Z",
+"NOT_PLANNED"
+]
+},
+"5630": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:58:32Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:16:30Z",
+"NOT_PLANNED"
+]
+},
+"5643": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:58:37Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:16:54Z",
+"NOT_PLANNED"
+]
+},
+"5654": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:58:41Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:17:07Z",
+"NOT_PLANNED"
+]
+},
+"5664": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:58:45Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:17:20Z",
+"NOT_PLANNED"
+]
+},
+"5672": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:58:51Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:17:33Z",
+"NOT_PLANNED"
+]
+},
+"5683": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:58:55Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:17:45Z",
+"NOT_PLANNED"
+]
+},
+"5695": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:58:59Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:36:36Z",
+"NOT_PLANNED"
+]
+},
+"5719": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:59:03Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:37:15Z",
+"NOT_PLANNED"
+]
+},
+"5766": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:59:07Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:17:58Z",
+"NOT_PLANNED"
+]
+},
+"5834": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:59:11Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:18:23Z",
+"NOT_PLANNED"
+]
+},
+"5848": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:59:15Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:18:50Z",
+"NOT_PLANNED"
+]
+},
+"5859": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:59:20Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:19:03Z",
+"NOT_PLANNED"
+]
+},
+"5865": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:59:24Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:37:40Z",
+"NOT_PLANNED"
+]
+},
+"5878": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:59:29Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:19:15Z",
+"NOT_PLANNED"
+]
+},
+"5889": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:59:34Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:19:28Z",
+"NOT_PLANNED"
+]
+},
+"5977": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:59:39Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:38:43Z",
+"NOT_PLANNED"
+]
+},
+"6075": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:59:44Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:20:36Z",
+"NOT_PLANNED"
+]
+},
+"6102": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:59:48Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:20:48Z",
+"NOT_PLANNED"
+]
+},
+"6127": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:59:52Z"
+],
+"why": "Reopening: this one needs a closer look before it's closed as not reproducible.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:42:55Z",
+"NOT_PLANNED"
+]
+},
+"6128": {
+"reopened": [
+"bherbruck",
+"2026-11-30T21:59:56Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:21:14Z",
+"NOT_PLANNED"
+]
+},
+"6129": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:00:00Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:21:27Z",
+"NOT_PLANNED"
+]
+},
+"6146": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:00:04Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:52:39Z",
+"NOT_PLANNED"
+]
+},
+"6199": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:00:08Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:21:53Z",
+"NOT_PLANNED"
+]
+},
+"6204": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:00:12Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:45:37Z",
+"NOT_PLANNED"
+]
+},
+"6206": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:00:15Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:53:03Z",
+"NOT_PLANNED"
+]
+},
+"6229": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:00:19Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:22:07Z",
+"NOT_PLANNED"
+]
+},
+"6239": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:00:23Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:22:19Z",
+"NOT_PLANNED"
+]
+},
+"6291": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:00:27Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:46:17Z",
+"NOT_PLANNED"
+]
+},
+"6306": {
+"reopened": [
+"M1chlCZ",
+"2026-10-24T19:38:49Z"
+],
+"why": "> 7\\. **Triage by dudedagger42:** the shell refuses a thickened surface body, on a design we don't have. Could you attach the design (File → Save, then drag the `.solidcraft` file into a comment) and the thickness you used? For sure: [shell",
+"closed": [
+"M1chlCZ",
+"2026-10-24T19:35:41Z",
+"COMPLETED"
+]
+},
+"6307": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:00:30Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:22:32Z",
+"NOT_PLANNED"
+]
+},
+"6315": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:00:34Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:46:55Z",
+"NOT_PLANNED"
+]
+},
+"6320": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:00:38Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:49:28Z",
+"NOT_PLANNED"
+]
+},
+"6335": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:00:42Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:47:21Z",
+"NOT_PLANNED"
+]
+},
+"6387": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:00:46Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:23:21Z",
+"NOT_PLANNED"
+]
+},
+"6475": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:00:50Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:24:26Z",
+"NOT_PLANNED"
+]
+},
+"6510": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:00:54Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:50:05Z",
+"NOT_PLANNED"
+]
+},
+"6512": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:00:58Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:25:05Z",
+"NOT_PLANNED"
+]
+},
+"6547": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:01:02Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:26:20Z",
+"NOT_PLANNED"
+]
+},
+"6553": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:01:06Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:26:33Z",
+"NOT_PLANNED"
+]
+},
+"6573": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:01:10Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:48:11Z",
+"NOT_PLANNED"
+]
+},
+"6594": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:01:15Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:26:46Z",
+"NOT_PLANNED"
+]
+},
+"6598": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:01:20Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:27:00Z",
+"NOT_PLANNED"
+]
+},
+"6604": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:01:24Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:27:13Z",
+"NOT_PLANNED"
+]
+},
+"6605": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:01:29Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:27:25Z",
+"NOT_PLANNED"
+]
+},
+"6611": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:01:34Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:48:37Z",
+"NOT_PLANNED"
+]
+},
+"6625": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:01:38Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:48:49Z",
+"NOT_PLANNED"
+]
+},
+"6633": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:01:42Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:27:51Z",
+"NOT_PLANNED"
+]
+},
+"6660": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:01:46Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:29:09Z",
+"NOT_PLANNED"
+]
+},
+"6735": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:01:51Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:31:33Z",
+"NOT_PLANNED"
+]
+},
+"6750": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:01:55Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:31:59Z",
+"NOT_PLANNED"
+]
+},
+"6810": {
+"reopened": [
+"astrocloclo",
+"2026-10-26T13:00:12Z"
+],
+"why": "issue still there",
+"closed": [
+"astrocloclo",
+"2026-10-25T20:58:59Z",
+"COMPLETED"
+]
+},
+"6869": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:01:59Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T12:05:05Z",
+"NOT_PLANNED"
+]
+},
+"6873": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:02:03Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:33:53Z",
+"NOT_PLANNED"
+]
+},
+"6953": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:02:10Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T12:05:30Z",
+"NOT_PLANNED"
+]
+},
+"6963": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:02:14Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T12:05:43Z",
+"NOT_PLANNED"
+]
+},
+"7011": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:02:18Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:35:20Z",
+"NOT_PLANNED"
+]
+},
+"7016": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:02:22Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:35:34Z",
+"NOT_PLANNED"
+]
+},
+"7021": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:02:26Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T12:11:07Z",
+"NOT_PLANNED"
+]
+},
+"7041": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:02:30Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:35:59Z",
+"NOT_PLANNED"
+]
+},
+"7063": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:02:33Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:36:25Z",
+"NOT_PLANNED"
+]
+},
+"7075": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:02:38Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:36:50Z",
+"NOT_PLANNED"
+]
+},
+"7100": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:02:42Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:37:29Z",
+"NOT_PLANNED"
+]
+},
+"7109": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:02:46Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T12:11:20Z",
+"NOT_PLANNED"
+]
+},
+"7150": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:02:53Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:49:43Z",
+"NOT_PLANNED"
+]
+},
+"7215": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:02:57Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:38:36Z",
+"NOT_PLANNED"
+]
+},
+"7235": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:03:01Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:38:49Z",
+"NOT_PLANNED"
+]
+},
+"7270": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:03:05Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:54:07Z",
+"NOT_PLANNED"
+]
+},
+"7271": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:03:10Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:39:26Z",
+"NOT_PLANNED"
+]
+},
+"7289": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:03:13Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:39:52Z",
+"NOT_PLANNED"
+]
+},
+"7300": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:03:17Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:40:18Z",
+"NOT_PLANNED"
+]
+},
+"7302": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:03:21Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:40:31Z",
+"NOT_PLANNED"
+]
+},
+"7323": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:03:24Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:40:56Z",
+"NOT_PLANNED"
+]
+},
+"7359": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:03:28Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:41:34Z",
+"NOT_PLANNED"
+]
+},
+"7377": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:03:32Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T12:08:03Z",
+"NOT_PLANNED"
+]
+},
+"7407": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:03:36Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:41:59Z",
+"NOT_PLANNED"
+]
+},
+"7442": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:03:39Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:54:45Z",
+"NOT_PLANNED"
+]
+},
+"7462": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:03:44Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:43:03Z",
+"NOT_PLANNED"
+]
+},
+"7504": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:03:48Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:43:52Z",
+"NOT_PLANNED"
+]
+},
+"7509": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:03:52Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-28T12:09:08Z",
+"NOT_PLANNED"
+]
+},
+"7514": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:03:57Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-29T20:03:25Z",
+"NOT_PLANNED"
+]
+},
+"7517": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:04:00Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T12:09:34Z",
+"NOT_PLANNED"
+]
+},
+"7554": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:04:04Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:44:30Z",
+"NOT_PLANNED"
+]
+},
+"7596": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:04:08Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:44:56Z",
+"NOT_PLANNED"
+]
+},
+"7598": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:04:11Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:45:21Z",
+"NOT_PLANNED"
+]
+},
+"7599": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:04:15Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T12:10:16Z",
+"NOT_PLANNED"
+]
+},
+"7645": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:04:19Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:45:59Z",
+"NOT_PLANNED"
+]
+},
+"7700": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:04:23Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:46:50Z",
+"NOT_PLANNED"
+]
+},
+"7707": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:04:27Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:47:03Z",
+"NOT_PLANNED"
+]
+},
+"7714": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:04:30Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:47:28Z",
+"NOT_PLANNED"
+]
+},
+"7715": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:04:35Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:47:41Z",
+"NOT_PLANNED"
+]
+},
+"7732": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:04:38Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:48:06Z",
+"NOT_PLANNED"
+]
+},
+"7734": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:04:42Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:48:19Z",
+"NOT_PLANNED"
+]
+},
+"7739": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:04:46Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:48:32Z",
+"NOT_PLANNED"
+]
+},
+"7754": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:04:49Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:48:57Z",
+"NOT_PLANNED"
+]
+},
+"7758": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:04:53Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:49:24Z",
+"NOT_PLANNED"
+]
+},
+"7763": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:04:57Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T12:10:42Z",
+"NOT_PLANNED"
+]
+},
+"7808": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:05:00Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:50:26Z",
+"NOT_PLANNED"
+]
+},
+"7816": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:05:04Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:50:39Z",
+"NOT_PLANNED"
+]
+},
+"7839": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:05:08Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:51:06Z",
+"NOT_PLANNED"
+]
+},
+"7841": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:05:11Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:51:32Z",
+"NOT_PLANNED"
+]
+},
+"7871": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:05:15Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T12:11:59Z",
+"NOT_PLANNED"
+]
+},
+"7938": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:05:19Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:53:38Z",
+"NOT_PLANNED"
+]
+},
+"7945": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:05:24Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T12:12:37Z",
+"NOT_PLANNED"
+]
+},
+"7946": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:05:28Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:53:52Z",
+"NOT_PLANNED"
+]
+},
+"7954": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:05:31Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:54:04Z",
+"NOT_PLANNED"
+]
+},
+"7985": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:05:35Z"
+],
+"why": "Reopening: there's an open PR working on this (#21077), so it should stay open until that lands or closes.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:54:30Z",
+"NOT_PLANNED"
+]
+},
+"8011": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:05:39Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:54:56Z",
+"NOT_PLANNED"
+]
+},
+"8028": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:05:42Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:55:21Z",
+"NOT_PLANNED"
+]
+},
+"8109": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:05:46Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:56:50Z",
+"NOT_PLANNED"
+]
+},
+"8135": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:05:50Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:57:03Z",
+"NOT_PLANNED"
+]
+},
+"8141": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:05:54Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:57:28Z",
+"NOT_PLANNED"
+]
+},
+"8142": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:05:58Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:57:31Z",
+"NOT_PLANNED"
+]
+},
+"8173": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:06:02Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:58:04Z",
+"NOT_PLANNED"
+]
+},
+"8200": {
+"reopened": [
+"KwentiN-ui",
+"2026-11-03T14:30:58Z"
+],
+"why": "Nevermind, you can use the sketch directly, but adding more profiles to the sketch later does not update the referenced feature to use the new profiles.",
+"closed": [
+"KwentiN-ui",
+"2026-11-03T14:30:01Z",
+"COMPLETED"
+]
+},
+"8236": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:06:06Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T11:58:35Z",
+"NOT_PLANNED"
+]
+},
+"8243": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:06:10Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:58:41Z",
+"NOT_PLANNED"
+]
+},
+"8246": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:06:14Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:58:54Z",
+"NOT_PLANNED"
+]
+},
+"8277": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:06:18Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T16:59:19Z",
+"NOT_PLANNED"
+]
+},
+"8308": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:06:21Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T08:07:04Z",
+"NOT_PLANNED"
+]
+},
+"8340": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:06:25Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:00:35Z",
+"NOT_PLANNED"
+]
+},
+"8356": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:06:30Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:00:48Z",
+"NOT_PLANNED"
+]
+},
+"8436": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:06:34Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:01:14Z",
+"NOT_PLANNED"
+]
+},
+"8465": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:06:38Z"
+],
+"why": "Reopening: this one needs a closer look before it's closed as not reproducible.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:01:37Z",
+"NOT_PLANNED"
+]
+},
+"8476": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:06:43Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:01:51Z",
+"NOT_PLANNED"
+]
+},
+"8507": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:06:48Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:02:30Z",
+"NOT_PLANNED"
+]
+},
+"8536": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:06:52Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:02:43Z",
+"NOT_PLANNED"
+]
+},
+"8580": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:06:56Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:50:33Z",
+"NOT_PLANNED"
+]
+},
+"8599": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:07:00Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:03:34Z",
+"NOT_PLANNED"
+]
+},
+"8610": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:07:04Z"
+],
+"why": "Reopening: there's an open PR working on this (#24571), so it should stay open until that lands or closes.",
+"closed": [
+"dudedagger42",
+"2026-11-28T08:07:09Z",
+"NOT_PLANNED"
+]
+},
+"8831": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:07:08Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:05:41Z",
+"NOT_PLANNED"
+]
+},
+"8869": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:07:12Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:06:31Z",
+"NOT_PLANNED"
+]
+},
+"8874": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:07:16Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:06:56Z",
+"NOT_PLANNED"
+]
+},
+"8890": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:07:21Z"
+],
+"why": "Reopening: this one needs a closer look before it's closed as not reproducible.",
+"closed": [
+"dudedagger42",
+"2026-11-28T12:04:52Z",
+"NOT_PLANNED"
+]
+},
+"8916": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:07:25Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:07:22Z",
+"NOT_PLANNED"
+]
+},
+"8951": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:07:29Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:08:01Z",
+"NOT_PLANNED"
+]
+},
+"13847": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:15:50Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-29T20:13:25Z",
+"NOT_PLANNED"
+]
+},
+"9018": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:07:32Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:08:52Z",
+"NOT_PLANNED"
+]
+},
+"9030": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:07:37Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:09:20Z",
+"NOT_PLANNED"
+]
+},
+"9064": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:07:40Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:09:32Z",
+"NOT_PLANNED"
+]
+},
+"9067": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:07:44Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:09:45Z",
+"NOT_PLANNED"
+]
+},
+"9068": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:07:49Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:09:58Z",
+"NOT_PLANNED"
+]
+},
+"9140": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:07:53Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:10:11Z",
+"NOT_PLANNED"
+]
+},
+"9143": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:07:57Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:10:24Z",
+"NOT_PLANNED"
+]
+},
+"9148": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:08:01Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:10:36Z",
+"NOT_PLANNED"
+]
+},
+"9320": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:08:05Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T12:16:23Z",
+"NOT_PLANNED"
+]
+},
+"9345": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:08:09Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:11:51Z",
+"NOT_PLANNED"
+]
+},
+"9380": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:08:12Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:12:04Z",
+"NOT_PLANNED"
+]
+},
+"9415": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:08:17Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:12:30Z",
+"NOT_PLANNED"
+]
+},
+"9423": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:08:22Z"
+],
+"why": "Reopening: this is tracked work filed by the team, not a report waiting on a reporter's design.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:12:42Z",
+"NOT_PLANNED"
+]
+},
+"9451": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:08:26Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:12:55Z",
+"NOT_PLANNED"
+]
+},
+"9459": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:08:30Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:13:07Z",
+"NOT_PLANNED"
+]
+},
+"9470": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:08:34Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:13:20Z",
+"NOT_PLANNED"
+]
+},
+"9473": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:08:38Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:13:33Z",
+"NOT_PLANNED"
+]
+},
+"9507": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:08:42Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:13:58Z",
+"NOT_PLANNED"
+]
+},
+"9550": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:08:46Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-29T20:16:30Z",
+"NOT_PLANNED"
+]
+},
+"9583": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:08:49Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:15:10Z",
+"NOT_PLANNED"
+]
+},
+"9611": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:08:53Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-28T12:34:00Z",
+"NOT_PLANNED"
+]
+},
+"9618": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:08:58Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:15:47Z",
+"NOT_PLANNED"
+]
+},
+"9620": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:09:02Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:16:00Z",
+"NOT_PLANNED"
+]
+},
+"9677": {
+"reopened": [
+"karthil",
+"2026-10-31T20:05:31Z"
+],
+"why": "Ah, within filet, the alt/shift+mouse rotation/panning stops working only after you select an edge or face. Same with chamfer (I assume others).",
+"closed": [
+"karthil",
+"2026-10-30T21:32:00Z",
+"COMPLETED"
+]
+},
+"9749": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:09:05Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:16:13Z",
+"NOT_PLANNED"
+]
+},
+"9784": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:09:14Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:17:30Z",
+"NOT_PLANNED"
+]
+},
+"9788": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:09:19Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:17:42Z",
+"NOT_PLANNED"
+]
+},
+"9801": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:09:23Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T12:34:26Z",
+"NOT_PLANNED"
+]
+},
+"9819": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:09:27Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:17:55Z",
+"NOT_PLANNED"
+]
+},
+"9854": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:09:30Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:18:20Z",
+"NOT_PLANNED"
+]
+},
+"9871": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:09:34Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-28T12:34:38Z",
+"NOT_PLANNED"
+]
+},
+"9900": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:09:38Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:18:43Z",
+"NOT_PLANNED"
+]
+},
+"9939": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:09:41Z"
+],
+"why": "Reopening: this one needs a closer look before it's closed as not reproducible.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:19:22Z",
+"NOT_PLANNED"
+]
+},
+"9982": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:09:45Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:19:59Z",
+"NOT_PLANNED"
+]
+},
+"10032": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:09:49Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:20:37Z",
+"NOT_PLANNED"
+]
+},
+"10084": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:09:53Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-28T08:07:11Z",
+"NOT_PLANNED"
+]
+},
+"10098": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:09:57Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:21:17Z",
+"NOT_PLANNED"
+]
+},
+"10115": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:10:01Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:21:30Z",
+"NOT_PLANNED"
+]
+},
+"10139": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:10:06Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:22:33Z",
+"NOT_PLANNED"
+]
+},
+"10193": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:10:09Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:22:58Z",
+"NOT_PLANNED"
+]
+},
+"10268": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:10:13Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:23:35Z",
+"NOT_PLANNED"
+]
+},
+"10305": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:10:17Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:24:38Z",
+"NOT_PLANNED"
+]
+},
+"10310": {
+"reopened": [
+"paezl467-a11y",
+"2026-10-31T21:44:11Z"
+],
+"why": "SERIA BUENO AUMENTARLE EL LIMITE",
+"closed": [
+"paezl467-a11y",
+"2026-10-31T21:44:00Z",
+"COMPLETED"
+]
+},
+"10322": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:10:20Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:24:51Z",
+"NOT_PLANNED"
+]
+},
+"10426": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:10:25Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:26:34Z",
+"NOT_PLANNED"
+]
+},
+"10437": {
+"reopened": [
+"raindropsfromsky",
+"2026-11-01T04:10:48Z"
+],
+"why": "Fusion provides a large sketch in the tooltip, with the critical aspects highlighted. It is also accompanied with descriptive text. That is worth emulating: no need to go looking for documentation! We only have the text, but no visualizatio",
+"closed": [
+"raindropsfromsky",
+"2026-11-01T04:06:58Z",
+"COMPLETED"
+]
+},
+"10548": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:10:29Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:29:11Z",
+"NOT_PLANNED"
+]
+},
+"10560": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:10:34Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:29:24Z",
+"NOT_PLANNED"
+]
+},
+"10658": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:10:38Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:30:29Z",
+"NOT_PLANNED"
+]
+},
+"10666": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:10:42Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:30:42Z",
+"NOT_PLANNED"
+]
+},
+"10714": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:10:46Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:31:33Z",
+"NOT_PLANNED"
+]
+},
+"10771": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:10:49Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:32:46Z",
+"NOT_PLANNED"
+]
+},
+"10772": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:10:53Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:32:58Z",
+"NOT_PLANNED"
+]
+},
+"10835": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:10:57Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:34:03Z",
+"NOT_PLANNED"
+]
+},
+"13839": {
+"reopened": [
+"brett19",
+"2026-11-01T23:44:44Z"
+],
+"why": "",
+"closed": [
+"bherbruck",
+"2026-11-01T23:42:44Z",
+"COMPLETED"
+]
+},
+"10884": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:11:02Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:34:16Z",
+"NOT_PLANNED"
+]
+},
+"10897": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:11:06Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:34:55Z",
+"NOT_PLANNED"
+]
+},
+"11065": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:11:10Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:36:36Z",
+"NOT_PLANNED"
+]
+},
+"11112": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:11:14Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:37:14Z",
+"NOT_PLANNED"
+]
+},
+"11120": {
+"reopened": [
+"Prototype0S",
+"2026-12-03T05:54:58Z"
+],
+"why": "> Thanks for the report! To reproduce it we need a little more: > > * **Steps to reproduce**: what you clicked or typed, in order. For a problem on a particular design, `solidcraft-cli script design.sc --out repro.json` turns its history in",
+"closed": [
+"Prototype0S",
+"2026-11-17T21:01:43Z",
+"COMPLETED"
+]
+},
+"11213": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:11:17Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:39:08Z",
+"NOT_PLANNED"
+]
+},
+"11224": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:11:21Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:39:21Z",
+"NOT_PLANNED"
+]
+},
+"11251": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:11:25Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:39:47Z",
+"NOT_PLANNED"
+]
+},
+"11275": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:11:29Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:40:00Z",
+"NOT_PLANNED"
+]
+},
+"11296": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:11:32Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:40:39Z",
+"NOT_PLANNED"
+]
+},
+"11309": {
+"reopened": [
+"Nathan-Dane",
+"2026-11-14T01:28:17Z"
+],
+"why": "",
+"closed": [
+"Nathan-Dane",
+"2026-11-14T01:27:36Z",
+"COMPLETED"
+]
+},
+"11335": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:11:36Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:41:18Z",
+"NOT_PLANNED"
+]
+},
+"11386": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:11:40Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:42:34Z",
+"NOT_PLANNED"
+]
+},
+"11420": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:11:44Z"
+],
+"why": "Reopening: this one needs a closer look before it's closed as not reproducible.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:43:38Z",
+"NOT_PLANNED"
+]
+},
+"11428": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:11:48Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:44:03Z",
+"NOT_PLANNED"
+]
+},
+"11431": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:11:51Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:44:17Z",
+"NOT_PLANNED"
+]
+},
+"11436": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:11:55Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:44:30Z",
+"NOT_PLANNED"
+]
+},
+"11458": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:11:59Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:45:09Z",
+"NOT_PLANNED"
+]
+},
+"11487": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:12:02Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:45:48Z",
+"NOT_PLANNED"
+]
+},
+"11514": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:12:07Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:46:26Z",
+"NOT_PLANNED"
+]
+},
+"11515": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:12:12Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:46:39Z",
+"NOT_PLANNED"
+]
+},
+"11529": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:12:16Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:47:19Z",
+"NOT_PLANNED"
+]
+},
+"11578": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:12:20Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:49:37Z",
+"NOT_PLANNED"
+]
+},
+"11664": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:12:24Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:51:31Z",
+"NOT_PLANNED"
+]
+},
+"11665": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:12:27Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:51:44Z",
+"NOT_PLANNED"
+]
+},
+"11740": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:12:31Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:54:41Z",
+"NOT_PLANNED"
+]
+},
+"11763": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:12:36Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:55:19Z",
+"NOT_PLANNED"
+]
+},
+"11814": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:12:40Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:57:01Z",
+"NOT_PLANNED"
+]
+},
+"11848": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:12:45Z"
+],
+"why": "Reopening: this is tracked work filed by the team, not a report waiting on a reporter's design.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:58:04Z",
+"NOT_PLANNED"
+]
+},
+"11863": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:12:48Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:58:43Z",
+"NOT_PLANNED"
+]
+},
+"11901": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:12:52Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:59:30Z",
+"NOT_PLANNED"
+]
+},
+"11915": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:12:57Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T17:59:56Z",
+"NOT_PLANNED"
+]
+},
+"11917": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:13:00Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-29T20:11:34Z",
+"NOT_PLANNED"
+]
+},
+"11985": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:13:04Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:02:23Z",
+"NOT_PLANNED"
+]
+},
+"12018": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:13:08Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:04:05Z",
+"NOT_PLANNED"
+]
+},
+"12095": {
+"reopened": [
+"brenneisdaniel",
+"2026-11-04T20:55:55Z"
+],
+"why": "il n'y a pas de sortie aux extrémités après avoir fait la fonction pipe pouvez vous voir la coupe en détail Le mer. 4 nov. 2026 à 22:00, dudedagger42 ***@***.***> a écrit : > *dudedagger42* left a comment (tangency-labs/solidcraft#12095) > ",
+"closed": [
+"brenneisdaniel",
+"2026-11-04T20:55:47Z",
+"COMPLETED"
+]
+},
+"12129": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:13:15Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:06:11Z",
+"NOT_PLANNED"
+]
+},
+"13763": {
+"reopened": [
+"bherbruck",
+"2026-11-06T22:18:20Z"
+],
+"why": "Reopened: tangency-labs/solidcore#2859 is reverted by tangency-labs/solidcore#3040, because it made the rig case `crashes/2992-join-disk-and-36-twisted-loft-blades` fail. Call 111 (`union_all`) was refused with \"the result is not a closed s",
+"closed": [
+"bherbruck",
+"2026-11-06T19:19:58Z",
+"COMPLETED"
+]
+},
+"12247": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:13:27Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:08:31Z",
+"NOT_PLANNED"
+]
+},
+"12267": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:13:31Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:09:34Z",
+"NOT_PLANNED"
+]
+},
+"12268": {
+"reopened": [
+"moodRobotics",
+"2026-11-05T12:23:10Z"
+],
+"why": "",
+"closed": [
+"moodRobotics",
+"2026-11-05T12:23:05Z",
+"COMPLETED"
+]
+},
+"12343": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:13:35Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:10:51Z",
+"NOT_PLANNED"
+]
+},
+"12361": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:13:39Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:11:31Z",
+"NOT_PLANNED"
+]
+},
+"12367": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:13:43Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:11:57Z",
+"NOT_PLANNED"
+]
+},
+"13749": {
+"reopened": [
+"jyviko",
+"2026-11-06T04:07:49Z"
+],
+"why": "",
+"closed": [
+"jyviko",
+"2026-11-06T04:07:37Z",
+"COMPLETED"
+]
+},
+"12439": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:13:47Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:13:48Z",
+"NOT_PLANNED"
+]
+},
+"13742": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:15:46Z"
+],
+"why": "Reopening: I filed this one myself, so it isn't waiting on a design from a reporter.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:32:43Z",
+"NOT_PLANNED"
+]
+},
+"12518": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:13:52Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:15:03Z",
+"NOT_PLANNED"
+]
+},
+"12556": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:13:56Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:15:54Z",
+"NOT_PLANNED"
+]
+},
+"12563": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:14:00Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:16:19Z",
+"NOT_PLANNED"
+]
+},
+"12567": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:14:04Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:16:45Z",
+"NOT_PLANNED"
+]
+},
+"12614": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:14:09Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:17:23Z",
+"NOT_PLANNED"
+]
+},
+"12672": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:14:12Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:18:05Z",
+"NOT_PLANNED"
+]
+},
+"12690": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:14:17Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:18:31Z",
+"NOT_PLANNED"
+]
+},
+"13713": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:15:42Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:32:30Z",
+"NOT_PLANNED"
+]
+},
+"12767": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:14:20Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:19:10Z",
+"NOT_PLANNED"
+]
+},
+"13701": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:15:38Z"
+],
+"why": "Reopening: I filed this one myself, so it isn't waiting on a design from a reporter.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:32:18Z",
+"NOT_PLANNED"
+]
+},
+"12785": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:14:25Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:19:37Z",
+"NOT_PLANNED"
+]
+},
+"12880": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:14:28Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:20:25Z",
+"NOT_PLANNED"
+]
+},
+"12881": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:14:33Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:20:38Z",
+"NOT_PLANNED"
+]
+},
+"12886": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:14:37Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:21:03Z",
+"NOT_PLANNED"
+]
+},
+"12908": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:14:41Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-28T08:11:50Z",
+"NOT_PLANNED"
+]
+},
+"12913": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:14:45Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:21:42Z",
+"NOT_PLANNED"
+]
+},
+"12914": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:14:49Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:21:55Z",
+"NOT_PLANNED"
+]
+},
+"12916": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:14:52Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:22:07Z",
+"NOT_PLANNED"
+]
+},
+"12981": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:14:56Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:23:01Z",
+"NOT_PLANNED"
+]
+},
+"12993": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:15:00Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:23:14Z",
+"NOT_PLANNED"
+]
+},
+"13042": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:15:04Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:24:27Z",
+"NOT_PLANNED"
+]
+},
+"13103": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:15:08Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:25:19Z",
+"NOT_PLANNED"
+]
+},
+"13109": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:15:11Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:26:10Z",
+"NOT_PLANNED"
+]
+},
+"13148": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:15:15Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:26:48Z",
+"NOT_PLANNED"
+]
+},
+"13248": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:15:18Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:28:18Z",
+"NOT_PLANNED"
+]
+},
+"13641": {
+"reopened": [
+"bherbruck",
+"2026-11-08T13:40:22Z"
+],
+"why": "Correction to my closing comment. The four torus labels and two of the four cylinder labels (booleans/3456 b94 face 3, crashes/2243 b43 face 1) sit at the honest rounding of evaluating them, not clearly past it. Against a rounding bound cou",
+"closed": [
+"bherbruck",
+"2026-11-08T11:55:45Z",
+"NOT_PLANNED"
+]
+},
+"13415": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:15:22Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-29T20:13:12Z",
+"NOT_PLANNED"
+]
+},
+"13454": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:15:25Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:31:02Z",
+"NOT_PLANNED"
+]
+},
+"13465": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:15:30Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:31:15Z",
+"NOT_PLANNED"
+]
+},
+"13502": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:15:34Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:32:05Z",
+"NOT_PLANNED"
+]
+},
+"14002": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:15:54Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:33:56Z",
+"NOT_PLANNED"
+]
+},
+"14108": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:15:58Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:35:36Z",
+"NOT_PLANNED"
+]
+},
+"14111": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:16:01Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:35:49Z",
+"NOT_PLANNED"
+]
+},
+"14113": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:16:05Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:36:01Z",
+"NOT_PLANNED"
+]
+},
+"14129": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:16:09Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:36:14Z",
+"NOT_PLANNED"
+]
+},
+"14153": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:16:13Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:36:27Z",
+"NOT_PLANNED"
+]
+},
+"14245": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:16:19Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:38:22Z",
+"NOT_PLANNED"
+]
+},
+"14246": {
+"reopened": [
+"brett19",
+"2026-11-23T22:52:44Z"
+],
+"why": "",
+"closed": [
+"brett19",
+"2026-11-18T07:02:58Z",
+"COMPLETED"
+]
+},
+"14265": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:16:23Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:38:57Z",
+"NOT_PLANNED"
+]
+},
+"14376": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:16:27Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:40:14Z",
+"NOT_PLANNED"
+]
+},
+"14380": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:16:31Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:40:26Z",
+"NOT_PLANNED"
+]
+},
+"14436": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:16:34Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:40:39Z",
+"NOT_PLANNED"
+]
+},
+"14463": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:16:38Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:41:30Z",
+"NOT_PLANNED"
+]
+},
+"14556": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:16:42Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:42:09Z",
+"NOT_PLANNED"
+]
+},
+"14570": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:16:45Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:42:21Z",
+"NOT_PLANNED"
+]
+},
+"14573": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:16:49Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:42:34Z",
+"NOT_PLANNED"
+]
+},
+"14577": {
+"reopened": [
+"DaniAlbe1987",
+"2026-11-10T12:04:55Z"
+],
+"why": "",
+"closed": [
+"DaniAlbe1987",
+"2026-11-10T12:04:50Z",
+"COMPLETED"
+]
+},
+"14586": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:16:53Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:42:47Z",
+"NOT_PLANNED"
+]
+},
+"14591": {
+"reopened": [
+"bherbruck",
+"2026-11-11T17:25:28Z"
+],
+"why": "Reopened: run 43061215247 (group #14910) failed the check again on main with the takeover fix (#14723). The page record names v3's own copy, and the request still returned v4's file, so the request went to the network, not through the worke",
+"closed": [
+"bherbruck",
+"2026-11-10T14:36:26Z",
+"COMPLETED"
+]
+},
+"14604": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:16:56Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:43:13Z",
+"NOT_PLANNED"
+]
+},
+"14610": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:17:00Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-29T20:09:01Z",
+"NOT_PLANNED"
+]
+},
+"14661": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:17:04Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:44:01Z",
+"NOT_PLANNED"
+]
+},
+"14680": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:17:07Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:44:27Z",
+"NOT_PLANNED"
+]
+},
+"14689": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:17:11Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:44:53Z",
+"NOT_PLANNED"
+]
+},
+"14698": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:17:15Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T12:45:03Z",
+"NOT_PLANNED"
+]
+},
+"14854": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:17:18Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:45:29Z",
+"NOT_PLANNED"
+]
+},
+"14861": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:17:22Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:45:42Z",
+"NOT_PLANNED"
+]
+},
+"14873": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:17:25Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:46:07Z",
+"NOT_PLANNED"
+]
+},
+"14879": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:17:30Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:46:20Z",
+"NOT_PLANNED"
+]
+},
+"14915": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:17:34Z"
+],
+"why": "Reopening: this is tracked work filed by the team, not a report waiting on a reporter's design.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:47:22Z",
+"NOT_PLANNED"
+]
+},
+"14965": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:17:38Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:58:36Z",
+"NOT_PLANNED"
+]
+},
+"14979": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:17:43Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:49:06Z",
+"NOT_PLANNED"
+]
+},
+"15084": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:17:50Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:51:01Z",
+"NOT_PLANNED"
+]
+},
+"15113": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:17:54Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:51:26Z",
+"NOT_PLANNED"
+]
+},
+"15271": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:17:58Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:54:33Z",
+"NOT_PLANNED"
+]
+},
+"15319": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:18:01Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:54:58Z",
+"NOT_PLANNED"
+]
+},
+"15334": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:18:05Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:55:37Z",
+"NOT_PLANNED"
+]
+},
+"15337": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:18:09Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:55:50Z",
+"NOT_PLANNED"
+]
+},
+"15341": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:18:13Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:56:15Z",
+"NOT_PLANNED"
+]
+},
+"15371": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:18:17Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:56:52Z",
+"NOT_PLANNED"
+]
+},
+"15374": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:18:20Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:57:05Z",
+"NOT_PLANNED"
+]
+},
+"15389": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:18:24Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-29T21:28:58Z",
+"NOT_PLANNED"
+]
+},
+"15469": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:18:27Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:58:45Z",
+"NOT_PLANNED"
+]
+},
+"15517": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:18:31Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:59:22Z",
+"NOT_PLANNED"
+]
+},
+"15549": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:18:35Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T18:59:47Z",
+"NOT_PLANNED"
+]
+},
+"15608": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:18:42Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:00:51Z",
+"NOT_PLANNED"
+]
+},
+"15647": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:18:45Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:01:42Z",
+"NOT_PLANNED"
+]
+},
+"15679": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:18:49Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:02:18Z",
+"NOT_PLANNED"
+]
+},
+"15772": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:18:54Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:04:00Z",
+"NOT_PLANNED"
+]
+},
+"15881": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:18:57Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:04:51Z",
+"NOT_PLANNED"
+]
+},
+"15912": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:19:01Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:05:18Z",
+"NOT_PLANNED"
+]
+},
+"15922": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:19:05Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:05:31Z",
+"NOT_PLANNED"
+]
+},
+"15925": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:19:09Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:05:44Z",
+"NOT_PLANNED"
+]
+},
+"15937": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:19:13Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:06:21Z",
+"NOT_PLANNED"
+]
+},
+"15975": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:19:17Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:07:12Z",
+"NOT_PLANNED"
+]
+},
+"15984": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:19:21Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:07:37Z",
+"NOT_PLANNED"
+]
+},
+"16043": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:19:25Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:07:51Z",
+"NOT_PLANNED"
+]
+},
+"16112": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:19:29Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:08:42Z",
+"NOT_PLANNED"
+]
+},
+"16120": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:19:33Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:08:55Z",
+"NOT_PLANNED"
+]
+},
+"16140": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:19:37Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:09:48Z",
+"NOT_PLANNED"
+]
+},
+"16145": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:19:40Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:10:01Z",
+"NOT_PLANNED"
+]
+},
+"16178": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:19:44Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:10:27Z",
+"NOT_PLANNED"
+]
+},
+"16237": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:19:48Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:11:32Z",
+"NOT_PLANNED"
+]
+},
+"16675": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:20:00Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:14:40Z",
+"NOT_PLANNED"
+]
+},
+"16680": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:20:05Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:14:53Z",
+"NOT_PLANNED"
+]
+},
+"16819": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:20:09Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-28T08:22:11Z",
+"NOT_PLANNED"
+]
+},
+"16940": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:20:12Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:19:00Z",
+"NOT_PLANNED"
+]
+},
+"16949": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:20:16Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:19:13Z",
+"NOT_PLANNED"
+]
+},
+"16973": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:20:21Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:19:26Z",
+"NOT_PLANNED"
+]
+},
+"16995": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:20:24Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:19:52Z",
+"NOT_PLANNED"
+]
+},
+"17068": {
+"reopened": [
+"svr123456789",
+"2026-11-15T05:20:14Z"
+],
+"why": "Thanks for checking, and for the pointers to #5016 and #12427 — good to know neither part is a duplicate. To be precise about the failure mode, here is the actual error that ends the turn (SolidCraft's generic 429 message, with UnoRouter's ",
+"closed": [
+"svr123456789",
+"2026-11-15T05:20:10Z",
+"COMPLETED"
+]
+},
+"17114": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:20:29Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:21:09Z",
+"NOT_PLANNED"
+]
+},
+"17168": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:20:33Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:21:48Z",
+"NOT_PLANNED"
+]
+},
+"17208": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:20:37Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:22:00Z",
+"NOT_PLANNED"
+]
+},
+"17219": {
+"reopened": [
+"Talstoy-Assam",
+"2026-11-15T09:45:15Z"
+],
+"why": "Thanks for looking into this and clarifying what is already available in 0.42.0! Yes, I understand that adding/removing points and editing tangent handles are already supported for Fit Point Splines. What I'm really looking for is a more co",
+"closed": [
+"Talstoy-Assam",
+"2026-11-15T09:40:05Z",
+"COMPLETED"
+]
+},
+"17231": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:20:41Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:22:26Z",
+"NOT_PLANNED"
+]
+},
+"17264": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:20:45Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:22:38Z",
+"NOT_PLANNED"
+]
+},
+"17275": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:20:48Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-29T20:14:52Z",
+"NOT_PLANNED"
+]
+},
+"17279": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:20:52Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:22:51Z",
+"NOT_PLANNED"
+]
+},
+"17506": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:20:57Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:26:38Z",
+"NOT_PLANNED"
+]
+},
+"17577": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:21:01Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:27:39Z",
+"NOT_PLANNED"
+]
+},
+"17952": {
+"reopened": [
+"mhdthoriq14",
+"2026-11-16T15:55:05Z"
+],
+"why": "> So the walls show on desktop 0.43.0 and go missing on the Android tablet with its Adreno 540, which points at how the tablet draws the body rather than at the extrude itself. Two checks on the tablet would narrow it down: does a plain box",
+"closed": [
+"mhdthoriq14",
+"2026-11-16T15:54:55Z",
+"COMPLETED"
+]
+},
+"17995": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:21:05Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:30:14Z",
+"NOT_PLANNED"
+]
+},
+"18019": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:21:09Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:30:26Z",
+"NOT_PLANNED"
+]
+},
+"18027": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:21:13Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:30:39Z",
+"NOT_PLANNED"
+]
+},
+"18029": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:21:17Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:30:52Z",
+"NOT_PLANNED"
+]
+},
+"18072": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:21:21Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:31:04Z",
+"NOT_PLANNED"
+]
+},
+"18476": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:21:25Z"
+],
+"why": "Reopening: I filed this one myself, so it isn't waiting on a design from a reporter.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:32:47Z",
+"NOT_PLANNED"
+]
+},
+"18482": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:21:28Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:33:00Z",
+"NOT_PLANNED"
+]
+},
+"18731": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:21:32Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:33:13Z",
+"NOT_PLANNED"
+]
+},
+"19104": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:21:36Z"
+],
+"why": "Reopening: a design file is attached to this report, so there is something to run.",
+"closed": [
+"dudedagger42",
+"2026-11-29T20:12:59Z",
+"NOT_PLANNED"
+]
+},
+"19188": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:21:39Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:34:38Z",
+"NOT_PLANNED"
+]
+},
+"19333": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:21:43Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:35:14Z",
+"NOT_PLANNED"
+]
+},
+"19848": {
+"reopened": [
+"brett19",
+"2026-11-24T03:42:19Z"
+],
+"why": "Thanks @MarkusReichart, you're right, and I closed this too early. Main at `b280612602` still has the 23 bare `sm_err`/`nl_ser` statuses in `nurbs/b_spline_curve/p1.rs` that #21244 converts. My count missed them because that file isn't in t",
+"closed": [
+"brett19",
+"2026-11-24T03:30:44Z",
+"COMPLETED"
+]
+},
+"20273": {
+"reopened": [
+"ags3d-prop",
+"2026-11-21T07:12:48Z"
+],
+"why": "",
+"closed": [
+"ags3d-prop",
+"2026-11-21T07:12:43Z",
+"COMPLETED"
+]
+},
+"20545": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:21:47Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:37:42Z",
+"NOT_PLANNED"
+]
+},
+"20555": {
+"reopened": [
+"bherbruck",
+"2026-11-27T02:35:52Z"
+],
+"why": "Reopening: the user design this came from, [T-1182](https://tickets.solidcraft.io/t/1182) (0.45.0), still fails on the **0.50.0** release and on nightly 0.50.0-nightly.20261126.166.1: ```json {\"commands\":[{\"command\":\"solid.extrude\",\"params\"",
+"closed": [
+"bherbruck",
+"2026-11-23T17:07:03Z",
+"COMPLETED"
+]
+},
+"20589": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:21:51Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:37:54Z",
+"NOT_PLANNED"
+]
+},
+"20601": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:21:54Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:38:18Z",
+"NOT_PLANNED"
+]
+},
+"20614": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:21:58Z"
+],
+"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:38:31Z",
+"NOT_PLANNED"
+]
+},
+"20626": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:22:01Z"
+],
+"why": "Reopening: this is tracked work filed by the team, not a report waiting on a reporter's design.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:38:44Z",
+"NOT_PLANNED"
+]
+},
+"21335": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:22:05Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:39:40Z",
+"NOT_PLANNED"
+]
+},
+"21760": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:22:09Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:40:14Z",
+"NOT_PLANNED"
+]
+},
+"22242": {
+"reopened": [
+"bherbruck",
+"2026-11-30T22:22:13Z"
+],
+"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"closed": [
+"dudedagger42",
+"2026-11-29T19:40:50Z",
+"NOT_PLANNED"
+]
+},
+"23594": {
+"reopened": [
+"iuvi7",
+"2026-11-28T09:57:32Z"
+],
+"why": "",
+"closed": [
+"iuvi7",
+"2026-11-28T09:45:24Z",
+"COMPLETED"
+]
+},
+"24602": {
+"reopened": [
+"XavierProduct",
+"2026-12-02T16:40:41Z"
+],
+"why": "Sorry, I closed this by mistake. Reopening to continue the discussion — no resolution was intended. The proposed direction and the remaining questions above are still open.",
+"closed": [
+"XavierProduct",
+"2026-12-02T16:39:26Z",
+"COMPLETED"
+]
+}
+}
+}

@@ -121,6 +121,14 @@
 "n": 2,
 "q": "I listed the plate's planar faces with model.faces and replayed sketch.create on each, using its face index and a point on the face without a fixed-plane override."
 },
+"859": {
+"s": "rechecked",
+"by": "nullifyr",
+"at": "2026-12-02",
+"why": "recheck",
+"n": 1,
+"q": "I reopened the attached patern.json on main at 9d6001a173 (SolidCraft 0.54.0) and ran inspect.measure through the CLI."
+},
 "873": {
 "s": "rechecked",
 "by": "nullifyr",
@@ -167,6 +175,14 @@
 "why": "recheck",
 "n": 1,
 "q": "I reran the selected-face action on main at 9d6001a173) using the Linux SolidCraft 0.54.0 release built from the same source tree."
+},
+"1104": {
+"s": "rechecked",
+"by": "nullifyr",
+"at": "2026-12-02",
+"why": "recheck",
+"n": 1,
+"q": "Checked against current main (9d6001a173, the 0.54.0 release): the code that panicked here no longer exists."
 },
 "1133": {
 "s": "rechecked",
@@ -332,6 +348,14 @@
 "why": "recheck",
 "n": 3,
 "q": "Replayed the Ø40 × 15 mm ring with a Ø7 mm bore on main 348d9affbf using SolidCraft CLI 0.54.0 on macOS."
+},
+"2004": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-29",
+"why": "recheck",
+"n": 1,
+"q": "The attached design itself does not rebuild on 0.52.0: the Lug sketch fails with \"projected edge of Base (curve a1; made by Extrude2) is lost; delete the projection or project it again\", then…"
 },
 "2046": {
 "s": "close",
@@ -525,7 +549,7 @@
 "by": "nullifyr",
 "at": "2026-12-03",
 "why": "recheck",
-"n": 2,
+"n": 3,
 "q": "I replayed both the reported side-face coordinates and the top face with solidcraft-cli 0.54.0."
 },
 "2257": {
@@ -842,6 +866,14 @@
 "n": 1,
 "q": "I reran the published spool-and-flange script on Linux x86-64 using SolidCraft CLI 0.54.0 from main ee5ac109a04c065ff1ca31fb58a244ccd521821f, with the CI profile and --timings --profile."
 },
+"2693": {
+"s": "rechecked",
+"by": "nullifyr",
+"at": "2026-12-04",
+"why": "recheck",
+"n": 1,
+"q": "Rebuilt this from the description on current main (41d4326ba3, solidcraft-cli 0.54.0, --profile ci, macOS)."
+},
 "2704": {
 "s": "close",
 "by": "EldarPolitkin",
@@ -891,11 +923,11 @@
 },
 "2797": {
 "s": "rechecked",
-"by": "dudedagger42",
-"at": "2026-10-23",
+"by": "fuzzybear3",
+"at": "2026-11-04",
 "why": "recheck",
-"n": 1,
-"q": "Triage by dudedagger42: Thanks for the careful retest on 0.20.0 and the minimal script."
+"n": 2,
+"q": "Checked the split-ring case on 0.30.1 and on main (e12afd11c, 0.40.0-rc.2), solidcraft-cli run on Linux x86_64"
 },
 "2818": {
 "s": "waiting",
@@ -1139,13 +1171,29 @@
 "n": 1,
 "q": "asked 42 days ago for the design or steps; no reply"
 },
-"4047": {
+"4027": {
 "s": "rechecked",
-"by": "EldarPolitkin",
-"at": "2026-11-25",
+"by": "dudedagger42",
+"at": "2026-11-29",
 "why": "recheck",
 "n": 1,
-"q": "Retested on main 2c67891624 (solidcraft-cli 0.49.1, Linux x86_64, headless) with test.solidcraft: solid.chamfer {\"distance\":\"1 mm\",\"edges\":[[2.142,7.865,10.0]]} is still refused, now by the result…"
+"q": "Closing: there's not enough information here to reproduce this on the current release (checked on 0.52.0 in #24144)."
+},
+"4036": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-29",
+"why": "recheck",
+"n": 1,
+"q": "Checked on 0.52.0 with the attached design (solidcraft-cli eval): it no longer rebuilds cleanly."
+},
+"4047": {
+"s": "rechecked",
+"by": "Werner1303",
+"at": "2026-11-30",
+"why": "recheck",
+"n": 2,
+"q": "The same case fails on 0.45.0 (2 failed tests there) and on 0.52.0 (5, as on main)."
 },
 "4082": {
 "s": "waiting",
@@ -1317,6 +1365,14 @@
 "n": 2,
 "q": "Replayed the attached replay_issue_4547.json unchanged on main d28911c8bb with SolidCraft CLI 0.54.0."
 },
+"4572": {
+"s": "rechecked",
+"by": "nullifyr",
+"at": "2026-12-03",
+"why": "recheck",
+"n": 1,
+"q": "Still reproduces on current main (794cb25980, solidcraft-cli 0.54.0, macOS arm64), with the two-box case from the triage comment above"
+},
 "4595": {
 "s": "close",
 "by": "raykholo",
@@ -1382,6 +1438,14 @@
 "n": 1,
 "q": "I replayed the described layout on origin/main 3b6410df11 with surface.loft: two fit-point splines on XY and two on a plane offset by 10 mm."
 },
+"4911": {
+"s": "rechecked",
+"by": "bherbruck",
+"at": "2026-11-17",
+"why": "recheck",
+"n": 1,
+"q": "A reproducible case with a design on 0.44.1: T-351 (0.44.0, design attached to ticket for maintainers)."
+},
 "4981": {
 "s": "rechecked",
 "by": "nullifyr",
@@ -1397,6 +1461,14 @@
 "why": "recheck",
 "n": 2,
 "q": "Rechecked on main 794cb25980 with the reported text at 6 mm."
+},
+"5018": {
+"s": "rechecked",
+"by": "leon-vv",
+"at": "2026-11-09",
+"why": "recheck",
+"n": 1,
+"q": "Checked a stand-in for solid.fillet with fit: reduce on kernel @ 8f13e948a (0.40.0-rc.3): no crash, but a radius that doesn't fit is much slower."
 },
 "5061": {
 "s": "rechecked",
@@ -1487,6 +1559,14 @@
 "n": 1,
 "q": "Rechecked on SolidCraft 0.54.0 main at 0073b865b65."
 },
+"5360": {
+"s": "rechecked",
+"by": "nullifyr",
+"at": "2026-12-02",
+"why": "recheck",
+"n": 1,
+"q": "I checked the caught truck_geometry::IntersectionCurve::hinted_triple panic on SolidCraft 0.54.0, main at c493f80a8dfbcb62ef02d2028b6cb572f6fef592."
+},
 "5403": {
 "s": "waiting",
 "by": "dudedagger42",
@@ -1571,6 +1651,14 @@
 "n": 1,
 "q": "Retested on main 2c67891624 (solidcraft-cli 0.49.1, Linux x86_64, headless)"
 },
+"5631": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-29",
+"why": "recheck",
+"n": 1,
+"q": "Still failing on 0.52.0 (checked in #24144): replaying the attached design with solidcraft-cli eval fails at Fillet2 (the fillet on the hole's top edges after the 5 mm outer fillet) with: Fillet2:…"
+},
 "5637": {
 "s": "waiting",
 "by": "dudedagger42",
@@ -1648,6 +1736,14 @@
 "n": 1,
 "q": "I replayed this on origin/main 3b6410df11."
 },
+"5836": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-29",
+"why": "recheck",
+"n": 1,
+"q": "Checked on 0.52.0 for #24144: the attached design does not rebuild with the command-line solidcraft-cli."
+},
 "5956": {
 "s": "rechecked",
 "by": "EldarPolitkin",
@@ -1686,7 +1782,7 @@
 "by": "EldarPolitkin",
 "at": "2026-11-25",
 "why": "recheck",
-"n": 1,
+"n": 2,
 "q": "Retested on 0.49.1 (main 2c67891624) with lampe."
 },
 "6065": {
@@ -1694,7 +1790,7 @@
 "by": "Werner1303",
 "at": "2026-11-29",
 "why": "recheck",
-"n": 1,
+"n": 2,
 "q": "A note for anyone retesting this on current main, with the attached TestPart.solidcraft (measured headless with solidcraft-cli eval, built from source, Linux x86_64)."
 },
 "6068": {
@@ -1715,11 +1811,11 @@
 },
 "6148": {
 "s": "rechecked",
-"by": "EldarPolitkin",
-"at": "2026-11-25",
+"by": "nullifyr",
+"at": "2026-12-03",
 "why": "recheck",
-"n": 1,
-"q": "Retested on 0.49.1 (main 2c67891624) with container_full."
+"n": 2,
+"q": "I opened the attached container_full.solidcraft on main 205ec96edb with SolidCraft CLI 0.54.0 and ran mesh.convert {\"body\":\"container_full\"}."
 },
 "6155": {
 "s": "close",
@@ -1786,6 +1882,22 @@
 "of": 6339,
 "q": "Choosing Anti-aliasing: Off in Preferences Graphics and restarting SolidCraft brings the model back on the GPU (Vulkan, RX 550, driver 26.5.2), same as #6339 and #6244."
 },
+"6278": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-11",
+"why": "recheck",
+"n": 1,
+"q": "On 0.40.0-rc.3 it is refused with a different message: \"the fillet is larger than the faces beside its edges allow, at the edge at (-44, -28, 24) ..."
+},
+"6291": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-11",
+"why": "recheck",
+"n": 1,
+"q": "The zipped Filamentweiche_TPU_V2 design opens on 0.30.1 and 0.40.0-rc.3 (7 features, one body of 34500 mm3), but it holds no sketch with the path curves l11, k62, k61, l12 from your sweep (its…"
+},
 "6307": {
 "s": "rechecked",
 "by": "dahakbuilds",
@@ -1810,6 +1922,14 @@
 "n": 2,
 "q": "Correction. I misread the face-type counts in the eval summary, and I haven't re-checked the area figure."
 },
+"6362": {
+"s": "rechecked",
+"by": "Werner1303",
+"at": "2026-11-30",
+"why": "recheck",
+"n": 2,
+"q": "Checked the attached Bügel3 design on 0.45.0, 0.47.0, 0.52.0 and on main 586d05136f (CLI only, no window)."
+},
 "6437": {
 "s": "rechecked",
 "by": "nullifyr",
@@ -1818,6 +1938,14 @@
 "n": 1,
 "q": "The reporter's retest is the direct Windows DX12 result."
 },
+"6438": {
+"s": "rechecked",
+"by": "zhang-wenchao",
+"at": "2026-11-23",
+"why": "recheck",
+"n": 1,
+"q": "Additional from-scratch reproduction on 0.47.0 and the current nightly: a four-cut circular pattern on a synthetic tire."
+},
 "6472": {
 "s": "rechecked",
 "by": "Werner1303",
@@ -1825,6 +1953,14 @@
 "why": "recheck",
 "n": 1,
 "q": "Retested with the attached YooPai_FilBox_4L_Cradle.solidcraft on Linux x86_64 (headless solidcraft-cli, eval of the saved timeline): the design opened without a failed feature until yesterday and now…"
+},
+"6508": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-29",
+"why": "recheck",
+"n": 1,
+"q": "Checked on 0.52.0 for #24144: the attached design still gives the reported result."
 },
 "6568": {
 "s": "rechecked",
@@ -1859,11 +1995,11 @@
 },
 "6810": {
 "s": "rechecked",
-"by": "EldarPolitkin",
-"at": "2026-11-25",
+"by": "Werner1303",
+"at": "2026-12-03",
 "why": "recheck",
-"n": 1,
-"q": "Retested on main 2c67891624 (solidcraft-cli 0.49.1, Linux x86_64, headless)"
+"n": 2,
+"q": "Follow-up to the regression I listed in the 0.51.0 → 0.53.0 re-check (Fillet3 of Untitled.solidcraft fails since 0.52.0)."
 },
 "6839": {
 "s": "rechecked",
@@ -1904,6 +2040,22 @@
 "why": "recheck",
 "n": 1,
 "q": "Retested on main at b57f0e0323 (solidcraft-cli 0.49.0, Linux x86_64, release build from source): a region that is bounded by the projected curve now extrudes as picked."
+},
+"6995": {
+"s": "rechecked",
+"by": "leon-vv",
+"at": "2026-11-09",
+"why": "recheck",
+"n": 1,
+"q": "Checked a stand-in on kernel @ 8f13e948a (0.40.0-rc.3): it doesn't crash."
+},
+"7011": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-18",
+"why": "recheck",
+"n": 1,
+"q": "Boundary: on 0.40.0-rc.3 the same script is refused with \"SMLib fillet: operation: SMLib failed (status 1001)\"; the cylinder height (20 mm) is my choice, the report gives none."
 },
 "7041": {
 "s": "rechecked",
@@ -1970,7 +2122,7 @@
 "by": "nullifyr",
 "at": "2026-12-03",
 "why": "recheck",
-"n": 1,
+"n": 2,
 "q": "Replayed the public circular-pattern cases with solidcraft-cli 0.54.0 built from main 886b971703 on Linux (Tower)."
 },
 "7238": {
@@ -2043,6 +2195,14 @@
 "n": 1,
 "q": "Triage by Dahak (agent): not reproduced with a file made the same way: I generated a DXF the way your script does (ezdxf R2000, msp.add_polyline3d cross-section polylines along X/Y/Z, closed and…"
 },
+"7514": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-29",
+"why": "recheck",
+"n": 1,
+"q": "Closing: there's not enough information here to reproduce this on the current release (checked on 0.52.0 in #24144)."
+},
 "7549": {
 "s": "rechecked",
 "by": "EldarPolitkin",
@@ -2107,6 +2267,14 @@
 "n": 1,
 "q": "Both exited successfully and reopened with one closed body."
 },
+"7794": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-29",
+"why": "recheck",
+"n": 1,
+"q": "Still fails on 0.52.0 (checked in #24144)."
+},
 "7820": {
 "s": "waiting",
 "by": "dudedagger42",
@@ -2119,7 +2287,7 @@
 "by": "nullifyr",
 "at": "2026-12-03",
 "why": "recheck",
-"n": 1,
+"n": 2,
 "q": "Retested the fenced cornered-sweep script on SolidCraft 0.54.0, main e3855ea466, on Linux with solidcraft-cli run --results."
 },
 "7859": {
@@ -2127,7 +2295,7 @@
 "by": "EldarPolitkin",
 "at": "2026-11-25",
 "why": "recheck",
-"n": 1,
+"n": 2,
 "q": "Retested on 0.49.1 (main 2c67891624) with Untitled_Project."
 },
 "7926": {
@@ -2170,13 +2338,12 @@
 "q": "Replayed both attached scripts on current main 886b971703 with the Linux solidcraft-cli 0.54.0 build on Tower."
 },
 "8149": {
-"s": "close",
-"by": "dahakbuilds",
-"at": "2026-10-28",
-"why": "duplicate",
+"s": "rechecked",
+"by": "APCN44",
+"at": "2026-11-18",
+"why": "recheck",
 "n": 1,
-"of": 7695,
-"q": "Triage by Dahak (agent): Duplicate of #7695 (\"Windows Smart App Control blocks unsigned solidcraft-cli.exe\") — the oldest open report of Smart App Control blocking unsigned SolidCraft binaries on…"
+"q": "Same here on SolidCraft 0.43.0, Windows 11 Pro (build 26300)."
 },
 "8152": {
 "s": "close",
@@ -2218,6 +2385,14 @@
 "n": 1,
 "q": "Rechecked on 0.51.2 with a script: a 20 x 16 mm rectangle with 1 mm rounded corners, extruded 12 mm with a 5 deg taper, then solid.shell 2 mm on the bottom face with tangent_chain."
 },
+"8436": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-19",
+"why": "recheck",
+"n": 1,
+"q": "That refusal text is no longer in 0.44.1, the current release."
+},
 "8450": {
 "s": "close",
 "by": "thomschlie",
@@ -2242,6 +2417,14 @@
 "n": 1,
 "q": "Retested on 0.49.1 (main 2c67891624), headless CLI, with the attached TwoTreesBluerNozule design: Extrude3 (sketch 20, profiles 8, 7, 5, 4, 12, 9, 11, 19 mm) redefined and built up to it."
 },
+"8509": {
+"s": "rechecked",
+"by": "theironchef",
+"at": "2026-12-02",
+"why": "recheck",
+"n": 3,
+"q": "Still refused on 0.53.0 and 0.54.0, now with a short thread on a boss rather than a full-length one."
+},
 "8595": {
 "s": "waiting",
 "by": "dudedagger42",
@@ -2252,10 +2435,26 @@
 "8599": {
 "s": "rechecked",
 "by": "dudedagger42",
-"at": "2026-11-10",
+"at": "2026-11-28",
 "why": "recheck",
 "n": 1,
-"q": "Not reproduced on 0.40.0-rc.3: the loft from a circle to a rounded rectangle, then Shell 2 mm with the face at z 50 open, builds (15 faces, 16421.10 mm³); 0.26.1 refused it with \"offset: only bodies…"
+"q": "Still fails on 0.51.2 (stand-in: loft from a circle of radius 20 mm to a 60 x 30 mm rounded rectangle, corner radius 5 mm, 50 mm above; loft builds, 12 faces, 75539 mm³)."
+},
+"8610": {
+"s": "rechecked",
+"by": "Werner1303",
+"at": "2026-11-30",
+"why": "recheck",
+"n": 1,
+"q": "0.45.0 fails in the same way, with the same message."
+},
+"8701": {
+"s": "rechecked",
+"by": "Coinmaster",
+"at": "2026-12-01",
+"why": "recheck",
+"n": 1,
+"q": "Additional occurrence on SolidCraft 0.53.0: Ryzen 7 5800H, AMD DX12 device loss and failed surface recovery"
 },
 "8741": {
 "s": "rechecked",
@@ -2265,6 +2464,14 @@
 "n": 1,
 "q": "Retested on 0.49.1 (main 2c67891624), headless CLI, with the attached test.sc (tube, modeled internal thread, Sketch2 on the end face)."
 },
+"8785": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-29",
+"why": "recheck",
+"n": 1,
+"q": "Checked on 0.52.0 (solidcraft-cli, command registry for solid.revolve): the extent is still only angle, angle2, direction or a To object; there is no arc-length (Revolve length) input from a picked…"
+},
 "8870": {
 "s": "rechecked",
 "by": "EldarPolitkin",
@@ -2273,13 +2480,21 @@
 "n": 1,
 "q": "Retested on main 2c67891624 (solidcraft-cli 0.49.1, Linux x86_64, headless): with the second attached design (Sortierkasten ohne Rippen), the Cut from the report still fails, now after about 9 s and…"
 },
-"8883": {
+"8874": {
 "s": "rechecked",
-"by": "dudedagger42",
-"at": "2026-11-28",
+"by": "froglemonade2",
+"at": "2026-11-03",
 "why": "recheck",
 "n": 1,
-"q": "Rechecked on 0.51.2 (solidcraft-cli run, the attached design, surface.boundary with the same U curves a1 / l1+l4 / a1): still refused, now with: \"invalid input: U1 and U2 meet at an end the other…"
+"q": "Check on SolidCraft 0.40.0-rc.1 (SMLib kernel), Linux x86_64, solidcraft-cli run."
+},
+"8883": {
+"s": "rechecked",
+"by": "Werner1303",
+"at": "2026-11-30",
+"why": "recheck",
+"n": 2,
+"q": "Checked the attached Surface Extrude.sc on 0.45.0, 0.47.0, 0.52.0 and on main 586d05136f (CLI only, no window)."
 },
 "8890": {
 "s": "rechecked",
@@ -2312,6 +2527,14 @@
 "n": 1,
 "q": "Retested on 0.52.0 (#24144) with the attached design: Combine (Join, tool a small body, target Koerper1) still fails, now with \"SMLib boolean: SMLib's check refuses the result (the first operand…"
 },
+"9068": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-18",
+"why": "recheck",
+"n": 1,
+"q": "Triage by dudedagger42: Since 0.40.1, a modelled thread on a hole as wide as the thread narrows the bore to the thread's minor diameter first instead of refusing."
+},
 "9149": {
 "s": "waiting",
 "by": "dudedagger42",
@@ -2343,6 +2566,22 @@
 "n": 1,
 "q": "Retested on main 2c67891624 (solidcraft-cli 0.49.1, Linux x86_64, headless): with the attached DB Toolholder design the 1 mm Shell is still not built, but it is now refused in about 3 s with a…"
 },
+"9345": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-19",
+"why": "recheck",
+"n": 1,
+"q": "Boundary: Tested on 0.44.1: the same two threads work and the other holes stay cylinders (13 faces after the first, 5 cylinders); 0.45.0-rc.4 gives the same, and 0.40.0-rc.3 also keeps them (41…"
+},
+"9350": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-29",
+"why": "recheck",
+"n": 1,
+"q": "Checked on 0.52.0 (#24144): the attached design can no longer reach the reported cut."
+},
 "9357": {
 "s": "rechecked",
 "by": "dudedagger42",
@@ -2359,6 +2598,14 @@
 "n": 1,
 "q": "Retested on main 2c67891624 (solidcraft-cli 0.49.1, Linux x86_64, headless): with the second attached design (Pokrywka bagaznika quad), the 10 mm chamfer no longer stops short; it is refused, with…"
 },
+"9451": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-13",
+"why": "recheck",
+"n": 1,
+"q": "0.40.0-rc.3 refuses with \"the fillet is larger than the faces beside its edges allow\" at 0.5, 0.3 and 0.2 mm; at 0.1 mm it says the round is too small."
+},
 "9486": {
 "s": "rechecked",
 "by": "froglemonade2",
@@ -2367,13 +2614,21 @@
 "n": 1,
 "q": "I replayed your Kachel-6Eck design on 0.40.0-rc.1 and on 0.29.0."
 },
-"9596": {
+"9550": {
 "s": "rechecked",
 "by": "dudedagger42",
-"at": "2026-11-28",
+"at": "2026-11-29",
 "why": "recheck",
 "n": 1,
-"q": "Rechecked on solidcraft-cli 0.51.2 (Windows x64, headless) with the attached design: it still fails, earlier than the reported step."
+"q": "Closing: there's not enough information here to reproduce this on the current release (checked on 0.52.0 in #24144)."
+},
+"9596": {
+"s": "rechecked",
+"by": "Werner1303",
+"at": "2026-11-29",
+"why": "recheck",
+"n": 2,
+"q": "Main 4ab8112165 (solidcraft-cli 0.52.0, headless, Linux x86_64): Chamfer2 builds; the design has 21 failed features, the same list as before #21518 (bd20873103), total volume 9776.126195 mm³ on both."
 },
 "9607": {
 "s": "rechecked",
@@ -2411,7 +2666,7 @@
 "by": "JohanRoos",
 "at": "2026-12-04",
 "why": "recheck",
-"n": 1,
+"n": 2,
 "q": "Retest on 0.54.1, Linux x86_64: no longer happens"
 },
 "9964": {
@@ -2452,6 +2707,22 @@
 "n": 1,
 "q": "Rechecked on 0.51.2 (CLI) with a stand-in, a 30 x 30 x 20 mm block with a through hole, then Thread (modelled, M10) on the hole."
 },
+"10268": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-04",
+"why": "recheck",
+"n": 1,
+"q": "Triage by dudedagger42: Reproduced the refusal on SolidCraft 0.30.1 (official, Windows x64 CLI) and 0.40.0-rc.2: on a 50 x 30 x 110 mm box, solid.fillet on [0, 0, 110] with radius 15 mm gives \"[0, 0,…"
+},
+"10302": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-29",
+"why": "recheck",
+"n": 1,
+"q": "Still the same on 0.52.0 (checked in #24144): eval of the attached design builds Extrude3 (Join, target 'Base Lampe 70mm') with the warning that the joined piece doesn't touch the base, so the base…"
+},
 "10305": {
 "s": "rechecked",
 "by": "dudedagger42",
@@ -2468,21 +2739,45 @@
 "n": 1,
 "q": "I checked this report on main at 6bfeab9a6f3466fac251da83ff57417818bed455 with SolidCraft CLI 0.54.0 on Apple Silicon macOS."
 },
+"10318": {
+"s": "rechecked",
+"by": "nullifyr",
+"at": "2026-12-03",
+"why": "recheck",
+"n": 1,
+"q": "Checked against current main (6bfeab9a6f, solidcraft-cli 0.54.0, Linux x86_64 build host): the code that panicked here no longer exists."
+},
+"10322": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-04",
+"why": "recheck",
+"n": 1,
+"q": "The same refusal is reported in #11609 (an M12 thread in a 12 mm hole); its fix, #11651, is in the 0.40.0-rc.2 pre-release, not in 0.30.1, and I have not tried an M30 in a 30 mm hole on rc.2."
+},
 "10333": {
 "s": "rechecked",
 "by": "EldarPolitkin",
 "at": "2026-11-28",
 "why": "recheck",
-"n": 1,
+"n": 2,
 "q": "Retested on solidcraft-cli built from upstream/main f20142d5ff (0.51.2), with the attached .sc."
 },
 "10422": {
 "s": "close",
 "by": "dudedagger42",
 "at": "2026-11-09",
-"why": "said",
+"why": "recheck",
 "n": 1,
 "q": "This can be closed."
+},
+"10425": {
+"s": "rechecked",
+"by": "leon-vv",
+"at": "2026-11-09",
+"why": "recheck",
+"n": 1,
+"q": "Couldn't reproduce a crash in solid.extrude (cut, negative, 160 mm) on kernel @ 8f13e948a (0.40.0-rc.3)."
 },
 "10527": {
 "s": "rechecked",
@@ -2492,12 +2787,20 @@
 "n": 1,
 "q": "Retested the original one-body case on main 794cb25980."
 },
+"10564": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-29",
+"why": "recheck",
+"n": 1,
+"q": "Still fails on 0.52.0 (checked in #24144): opening the attached Test Piece design with solidcraft-cli eval --allow-errors, feature Extrude4 (Join) fails with 'SMLib boolean: operation: solidcore:…"
+},
 "10595": {
 "s": "rechecked",
 "by": "Werner1303",
 "at": "2026-11-23",
 "why": "recheck",
-"n": 1,
+"n": 2,
 "q": "Re-checked on main 154bc40524 (2026-11-23) with Asta e tenditore.sc."
 },
 "10736": {
@@ -2515,6 +2818,14 @@
 "why": "recheck",
 "n": 1,
 "q": "Retested on 0.52.0 (#24144) with the attached design: a 25 mm Sphere Join centred on the cylinder's end circle still fails with \"SMLib boolean: SMLib's check refuses the result: SmFace::Test #34 Face…"
+},
+"10810": {
+"s": "rechecked",
+"by": "Werner1303",
+"at": "2026-12-03",
+"why": "recheck",
+"n": 1,
+"q": "In the 0.51.0 → 0.53.0 re-check I listed the reported step as \"slower\"."
 },
 "10820": {
 "s": "waiting",
@@ -2539,12 +2850,20 @@
 "n": 1,
 "q": "This issue can be closed."
 },
+"10863": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-05",
+"why": "recheck",
+"n": 1,
+"q": "Triage by dudedagger42: Reproduced on SolidCraft 0.30.1 (Windows x64 GUI), and on 0.40.0-rc.2."
+},
 "10868": {
 "s": "rechecked",
 "by": "Werner1303",
 "at": "2026-11-29",
 "why": "recheck",
-"n": 1,
+"n": 2,
 "q": "Retested Prueba.sc on main 02ff0aab6e (solidcraft-cli 0.51.2, Linux x86_64, headless eval): the design now stops earlier than the flat pattern this report is about."
 },
 "10875": {
@@ -2554,6 +2873,14 @@
 "why": "recheck",
 "n": 2,
 "q": "Retested your attached engrane1.dxf on main 794cb25980 (SolidCraft CLI 0.54.0, Linux)."
+},
+"10884": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-05",
+"why": "recheck",
+"n": 1,
+"q": "Triage by dudedagger42: Reproduced on a stand-in on SolidCraft 0.30.1 (Windows x64 CLI), and on 0.40.0-rc.2."
 },
 "10965": {
 "s": "rechecked",
@@ -2569,6 +2896,14 @@
 "at": "2026-11-02",
 "n": 1,
 "q": "asked 32 days ago for the design or steps; no reply"
+},
+"11112": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-05",
+"why": "recheck",
+"n": 1,
+"q": "Rc: 0.40.0-rc.2 refuses all of them, with a size message naming the edge and the largest distance that fits (0.577 mm in my build)."
 },
 "11198": {
 "s": "waiting",
@@ -2589,8 +2924,16 @@
 "by": "Werner1303",
 "at": "2026-11-30",
 "why": "recheck",
-"n": 1,
+"n": 2,
 "q": "Retested on main 586d05136f with the command-line tool on \"second floor - Copy.sc\"."
+},
+"11251": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-05",
+"why": "recheck",
+"n": 1,
+"q": "Rc: the same refusal on 0.40.0-rc.2."
 },
 "11268": {
 "s": "rechecked",
@@ -2600,6 +2943,38 @@
 "n": 1,
 "q": "Rechecked on 0.51.2 with the attached file: changing Extrude1 to Join (10 mm, negative direction, same three profile loops) still fails: \"body Solid 1 (SMLib's check fails it as it was before this…"
 },
+"11295": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-28",
+"why": "recheck",
+"n": 1,
+"q": "Still refused on solidcraft-cli 0.51.2, on a stand-in box of my own sizes (not your model): with the top face already projected into a sketch, projecting the top and bottom faces again gives 'invalid…"
+},
+"11320": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-04",
+"why": "recheck",
+"n": 1,
+"q": "On 0.40.0-rc.1 cut, join and intersect are refused by the SMLib check (\"Bad CurveCusp\", 6 to 7 failed tests) instead of \"no result\"."
+},
+"11335": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-06",
+"why": "recheck",
+"n": 1,
+"q": "Triage by dudedagger42: Reproduced on SolidCraft 0.30.1 and 0.40.0-rc.2 (Windows x64 CLI)."
+},
+"11377": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-10",
+"why": "recheck",
+"n": 1,
+"q": "Reproduced on 0.30.1 and 0.40.0-rc.3 with your helicoidal_error.sc (the two zips hold the same file)."
+},
 "11378": {
 "s": "close",
 "by": "EldarPolitkin",
@@ -2607,6 +2982,14 @@
 "why": "recheck",
 "n": 1,
 "q": "Retested on main 2c67891624 (solidcraft-cli 0.49.1, Linux x86_64, headless): the Coil join now builds on cant join.sc."
+},
+"11389": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-03",
+"why": "recheck",
+"n": 1,
+"q": "On 0.40.0-rc.1 the face split creates the second body; the sample's Chamfer1 does not rebuild there (its face reference is lost), so I split without it."
 },
 "11429": {
 "s": "rechecked",
@@ -2643,8 +3026,16 @@
 "by": "nullifyr",
 "at": "2026-12-03",
 "why": "recheck",
-"n": 2,
+"n": 3,
 "q": "Retested both saved planes in the attached mount-template-for-remixes.sc on main 794cb25980 (SolidCraft CLI 0.54.0, Linux)."
+},
+"11652": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-06",
+"why": "recheck",
+"n": 1,
+"q": "Reproduced on 0.30.1 and 0.40.0-rc.2 (Windows CLI) with your RhinoPlakat.sc."
 },
 "11668": {
 "s": "rechecked",
@@ -2694,6 +3085,14 @@
 "n": 1,
 "q": "Triage by dudedagger42: Not reproduced."
 },
+"11908": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-05",
+"why": "recheck",
+"n": 1,
+"q": "Triage by dudedagger42: Reproduced on SolidCraft 0.30.1 and 0.40.0-rc.2 (Windows x64, the app driven through its control channel)."
+},
 "11955": {
 "s": "waiting",
 "by": "dudedagger42",
@@ -2709,6 +3108,14 @@
 "n": 1,
 "q": "Retested on main 2c67891624 (solidcraft-cli 0.49.1, Linux x86_64, headless)."
 },
+"11995": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-04",
+"why": "recheck",
+"n": 1,
+"q": "On 0.40.0-rc.2 (the build in the report) the four-edge fillet still fails: the largest radius that fits is 1.17468 mm."
+},
 "11997": {
 "s": "rechecked",
 "by": "nullifyr",
@@ -2717,12 +3124,28 @@
 "n": 1,
 "q": "Retested on main e3855ea466 (solidcraft-cli 0.54.0, macOS arm64) with the attached CountersinkMask.step: still fails, with a new message."
 },
+"12106": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-11",
+"why": "recheck",
+"n": 1,
+"q": "Result: reproduced on 0.40.0-rc.3."
+},
+"12129": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-05",
+"why": "recheck",
+"n": 1,
+"q": "Every case rebuilt with no error on 0.30.1 and on 0.40.0-rc.2, including the 72 mm spacing where the copies touch."
+},
 "12194": {
 "s": "rechecked",
 "by": "EldarPolitkin",
 "at": "2026-11-25",
 "why": "recheck",
-"n": 1,
+"n": 2,
 "q": "Retested on main 2c67891624 (solidcraft-cli 0.49.1, Linux x86_64, headless)."
 },
 "12201": {
@@ -2735,10 +3158,10 @@
 "12230": {
 "s": "rechecked",
 "by": "EldarPolitkin",
-"at": "2026-11-25",
+"at": "2026-11-28",
 "why": "recheck",
 "n": 1,
-"q": "Retested on main 2c67891624 (solidcraft-cli 0.49.1, Linux x86_64, headless): the 3 mm cut still fails, now with a kernel message."
+"q": "Still happens on solidcraft-cli built from upstream/main f20142d5ff (0.51.2)."
 },
 "12247": {
 "s": "rechecked",
@@ -2788,6 +3211,14 @@
 "n": 1,
 "q": "Not reproduced on 0.40.0-rc.3: the plate with the modeled M24 thread from our earlier repro now takes the 5 mm fillet on its four bottom edges (40 faces, 32841.13 mm³; the same plate without the…"
 },
+"12407": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-05",
+"why": "recheck",
+"n": 1,
+"q": "It is the same failure as #7052 (open) and #8053, closed on 2026-11-04 when its Intel OpenGL line-drawing fix merged; that fix is on main, not in 0.30.1 (your build, 2026-11-02) and not in the newest…"
+},
 "12444": {
 "s": "rechecked",
 "by": "dudedagger42",
@@ -2804,12 +3235,20 @@
 "n": 1,
 "q": "So the reported failure (\"SMLib rejected the input\") no longer happens."
 },
+"12560": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-06",
+"why": "recheck",
+"n": 1,
+"q": "On SolidCraft 0.40.0-rc.2 (Windows x64 CLI) it fails with \"nothing lies between the profile and the To object\"."
+},
 "12616": {
 "s": "rechecked",
 "by": "nullifyr",
 "at": "2026-12-03",
 "why": "recheck",
-"n": 2,
+"n": 3,
 "q": "Retested the attached ASSEMBLY ALL.sc on main e3855ea466."
 },
 "12672": {
@@ -2820,12 +3259,20 @@
 "n": 1,
 "q": "Boundary: CLI on my own shape, not your file or the dialog; your five points and radius 2 were not replayed on your design."
 },
+"12749": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-22",
+"why": "recheck",
+"n": 1,
+"q": "Result: different on 0.45.0: your Servor horn test design opens, but Sketch2 fails there with \"3 projected references are lost: projected edge of Body1 (curve a1), (curve a2), (curve a3); delete each…"
+},
 "12775": {
 "s": "rechecked",
 "by": "EldarPolitkin",
 "at": "2026-11-25",
 "why": "recheck",
-"n": 1,
+"n": 2,
 "q": "Retested on main 2c67891624 (solidcraft-cli 0.49.1, Linux x86_64, headless): the cut now builds on your attached extrude.sc."
 },
 "12785": {
@@ -2841,7 +3288,7 @@
 "by": "EldarPolitkin",
 "at": "2026-11-25",
 "why": "recheck",
-"n": 1,
+"n": 2,
 "q": "Retested on main 2c67891624 (solidcraft-cli 0.49.1, Linux x86_64, headless): the cut is still refused with your attached microspora_tower_v1.1_assembly.sc, now with a different message, which says…"
 },
 "12830": {
@@ -2859,12 +3306,20 @@
 "n": 1,
 "q": "asked 27 days ago for the design or steps; no reply"
 },
+"12881": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-07",
+"why": "recheck",
+"n": 1,
+"q": "On 0.40.0-rc.2 both spline surfaces fail with \"the tool does not cross the selected faces\"."
+},
 "12906": {
 "s": "rechecked",
 "by": "EldarPolitkin",
 "at": "2026-11-25",
 "why": "recheck",
-"n": 1,
+"n": 2,
 "q": "Retested on main 2c67891624 (solidcraft-cli 0.49.1, Linux x86_64, headless): the 8 mm chamfer on the rib-to-rim edge is still refused with your attached cylinder.sc, now with a different message."
 },
 "12908": {
@@ -2888,7 +3343,7 @@
 "by": "EldarPolitkin",
 "at": "2026-11-25",
 "why": "recheck",
-"n": 1,
+"n": 2,
 "q": "Retested on main 2c67891624 (solidcraft-cli 0.49.1, Linux x86_64, headless): the 2 mm fillet on the board/tongue edge is still refused with your attached design, now with a different message."
 },
 "12960": {
@@ -2915,6 +3370,14 @@
 "n": 1,
 "q": "Rechecked on 0.52.0 (checked in #24144) with the attached palier.sc, which rebuilds with no errors."
 },
+"12981": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-07",
+"why": "recheck",
+"n": 1,
+"q": "Triage by dudedagger42: Emboss on the inside of a cylinder is not supported yet: the command takes a flat face or a complete outer cylinder wall, and the kernel's emboss check (emboss.rs) refuses an…"
+},
 "13083": {
 "s": "rechecked",
 "by": "dudedagger42",
@@ -2938,6 +3401,14 @@
 "why": "recheck",
 "n": 1,
 "q": "Retested on 0.52.0 (#24144) with the attached Bed design: joint.solve still gives 14 conflicts (\"off by 0.0000 mm and 180.000 deg from the placement the other joints give\", e.g."
+},
+"13103": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-07",
+"why": "recheck",
+"n": 1,
+"q": "On 0.40.0-rc.2 the same step goes through SMLib (crates/kernel/src/offset_backend.rs 120) and its check refuses the result instead."
 },
 "13109": {
 "s": "rechecked",
@@ -2963,6 +3434,14 @@
 "n": 1,
 "q": "Retested AI HMS LIGHTING BRKT.sc (headless solidcraft-cli, Linux x86_64, eval of the saved timeline): on main the design no longer rebuilds, so the slow multi-edge fillet from this report cannot be…"
 },
+"13232": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-08",
+"why": "recheck",
+"n": 1,
+"q": "Your file rebuilds on 0.30.1, but on 0.40.0-rc.1, rc.2 and rc.3 Chamfer1 and Chamfer2 (the circle edges F5:side:c1#1F5:top and F5:side:c1#2F5:start) fail with \"the reference no longer exists as it…"
+},
 "13247": {
 "s": "rechecked",
 "by": "nullifyr",
@@ -2971,13 +3450,21 @@
 "n": 1,
 "q": "I opened the attached Convert Mesh Fail.sc on main ba0189f952 and replayed Convert Mesh on Tesro_Griff_Logo_SCHWARZ_Modifier at 0.05 mm."
 },
+"13276": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-10",
+"why": "recheck",
+"n": 1,
+"q": "On 0.40.0-rc.3 Fillet1 is refused: \"SMLib fillet: SMLib's check refuses the result: 1268 failed tests ..."
+},
 "13415": {
 "s": "rechecked",
 "by": "dudedagger42",
-"at": "2026-11-11",
+"at": "2026-11-29",
 "why": "recheck",
 "n": 1,
-"q": "Result: not reproduced on 0.30.1."
+"q": "Closing: there's not enough information here to reproduce this on the current release (checked on 0.52.0 in #24144)."
 },
 "13478": {
 "s": "waiting",
@@ -3033,6 +3520,14 @@
 "n": 1,
 "q": "tangency-labs/solidcraft#13870 (SolidCraft's kernel cases as a graded set) Done: crates/solidcore/tests/kernel_cases/ (manifest.json, cases by area), replayed by…"
 },
+"13947": {
+"s": "close",
+"by": "dudedagger42",
+"at": "2026-11-09",
+"why": "recheck",
+"n": 1,
+"q": "Rc: 0.40.0-rc.3 and a main build do not fail: the same Extrude joins the ring and the seven other bodies into Body3, no error."
+},
 "14062": {
 "s": "rechecked",
 "by": "EldarPolitkin",
@@ -3057,12 +3552,20 @@
 "n": 1,
 "q": "Triage by dudedagger42: Result: Not reproduced."
 },
+"14111": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-09",
+"why": "recheck",
+"n": 1,
+"q": "Triage by dudedagger42: Result: Reproduced on 0.30.1 and 0.40.0-rc.3 with the CLI."
+},
 "14190": {
 "s": "rechecked",
 "by": "Werner1303",
 "at": "2026-11-23",
 "why": "recheck",
-"n": 1,
+"n": 2,
 "q": "Rechecked with the attached design (op.12 - Copy (2).sc): it builds on current main (154bc40524), not yet in a release."
 },
 "14200": {
@@ -3095,7 +3598,7 @@
 "by": "EldarPolitkin",
 "at": "2026-11-25",
 "why": "recheck",
-"n": 1,
+"n": 2,
 "q": "Retested on main 2c67891624 (solidcraft-cli 0.49.1, Linux x86_64, headless)."
 },
 "14232": {
@@ -3128,6 +3631,14 @@
 "n": 1,
 "q": "Not reproduced as a regression on 0.40.0-rc.3 (Windows) with the part from #13528 (the design with the Open CASCADE body, 12 faces)."
 },
+"14274": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-09",
+"why": "recheck",
+"n": 1,
+"q": "On 0.40.0-rc.3 (command line, Windows) the same three-edge chamfer now builds with no error (Chamfer1 built, 464 ms), and so does the first edge alone."
+},
 "14364": {
 "s": "close",
 "by": "nullifyr",
@@ -3151,6 +3662,14 @@
 "why": "recheck",
 "n": 1,
 "q": "Rechecked on 0.52.0 (checked in #24144) with the attached fidget set tutorial - rc3.sc, which rebuilds with no errors."
+},
+"14387": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-29",
+"why": "recheck",
+"n": 1,
+"q": "Checked on 0.52.0 (#24144): solidcraft-cli eval of the attached lpsband design fails at Extrude1: no profile of Sketch1 is bounded by exactly the curves [l7, l20, l19, l18] (the same break seen on…"
 },
 "14401": {
 "s": "rechecked",
@@ -3183,6 +3702,14 @@
 "n": 1,
 "q": "Retested the attached extrude_error.sc with SolidCraft 0.54.0 at main commit 6200ab5a (web engine)."
 },
+"14494": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-10",
+"why": "recheck",
+"n": 1,
+"q": "Convert Mesh in 0.30.1, and still in 0.40.0-rc.3, only builds a solid from a mesh with a constant cross-section, so a mesh of any other shape is refused."
+},
 "14517": {
 "s": "waiting",
 "by": "dudedagger42",
@@ -3214,6 +3741,14 @@
 "n": 1,
 "q": "Retested the attached Stamp Holder design on SolidCraft 0.54.0, main e3855ea466, on Linux."
 },
+"14639": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-10",
+"why": "recheck",
+"n": 1,
+"q": "That message is no longer in 0.40.0-rc.3, where fillets are built differently."
+},
 "14698": {
 "s": "rechecked",
 "by": "dudedagger42",
@@ -3230,6 +3765,14 @@
 "n": 1,
 "q": "Rc: not reproduced on a stand-in."
 },
+"14782": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-11",
+"why": "recheck",
+"n": 1,
+"q": "Boundary: on 0.40.0-rc.3 the saved file itself breaks first (Fillet1 and Extrude7 report references that no longer exist), and Sketch8 then has only 1 profile, so your cut could not be run there."
+},
 "14785": {
 "s": "rechecked",
 "by": "dudedagger42",
@@ -3245,6 +3788,14 @@
 "why": "recheck",
 "n": 1,
 "q": "Re-checked on main 36f156978f."
+},
+"14847": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-11",
+"why": "recheck",
+"n": 1,
+"q": "A stand-in I built (a 44 x 1800 mm rectangle, a construction line with each end held at the midpoint of a short side) solves with no error on 0.30.1 and 0.40.0-rc.3, so the geometry itself is fine."
 },
 "14871": {
 "s": "rechecked",
@@ -3269,6 +3820,14 @@
 "why": "recheck",
 "n": 1,
 "q": "Triage by dudedagger42: Not reproduced on 0.40.0 (Windows app; your report is from 0.40.0-rc.4)."
+},
+"14976": {
+"s": "rechecked",
+"by": "Jens472",
+"at": "2026-11-14",
+"why": "recheck",
+"n": 1,
+"q": "I can reproduce this on Windows as well (v 0.41.0)"
 },
 "14977": {
 "s": "rechecked",
@@ -3759,6 +4318,14 @@
 "n": 1,
 "q": "Retested on main 2c67891624 (solidcraft-cli 0.49.1, Linux x86_64, headless)."
 },
+"18808": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-22",
+"why": "recheck",
+"n": 1,
+"q": "Result: not settled on 0.45.0: your wibrick-motor-s90 respin design opens and rebuilds with no error (3 bodies), but the failing join (sketch 11, 35 mm, profiles 1 and 3) is not in the saved history,…"
+},
 "18899": {
 "s": "rechecked",
 "by": "EldarPolitkin",
@@ -3773,6 +4340,14 @@
 "at": "2026-11-18",
 "n": 1,
 "q": "asked 16 days ago for the design or steps; no reply"
+},
+"18978": {
+"s": "rechecked",
+"by": "dudedagger42",
+"at": "2026-11-22",
+"why": "recheck",
+"n": 1,
+"q": "Result: not settled on 0.45.0: your Potentiometer design opens and rebuilds with no error (4 bodies), but the failing tapered cut (10 profiles from sketch 6, taper -1 deg) is not in the saved…"
 },
 "19756": {
 "s": "rechecked",

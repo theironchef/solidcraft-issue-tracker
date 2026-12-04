@@ -84,6 +84,9 @@ GROUPS = [
     ("claim_stale", "each", "Claimed, but quiet for 14 days or more",
      "Assigned or labelled in progress, with no update in the last 14 days.",
      "Ask once on each; release the claim or finish the work. This frees them for someone else."),
+    ("reopened_run", "each", "Reopened by a maintainer: can be rerun as it is",
+     "A triager closed these as not reproducible, and a maintainer reopened each one with a reason: the steps in the description are enough to try it, a design is attached, or it needs a closer look. Nobody has posted a rerun since.",
+     "Rerun each one on the current release from its steps or its design and post the result. Closing for a missing design was tried on these and reversed."),
     ("unexpected", "each", "Reports titled only “unexpected result”",
      "The app's report template with nothing in the title to say what went wrong.",
      "Ask once for the steps and the design, then needs-info."),
@@ -114,11 +117,12 @@ def day(s):
     return datetime.datetime.strptime(s[:19], "%Y-%m-%dT%H:%M:%S")
 
 
-def group_of(i, status, now, fix=None, f=None, why=None, shared=False):
+def group_of(i, status, now, fix=None, f=None, why=None, shared=False, ro=None):
     """The first rule the issue meets.
 
     fix: the state of the furthest-along open pull request that closes the issue, or None.
-    f: the issue's entry in data/features.json; why: the reason of a close flag; shared: its error message is a cluster."""
+    f: the issue's entry in data/features.json; why: the reason of a close flag; shared: its error message is a cluster.
+    ro: "run" or "feature" when a maintainer reopened the issue for that reason and nothing newer has been posted."""
     labels, title, f = set(i["l"]), i["t"], f or {}
     if fix:
         return "pr_" + fix
@@ -130,10 +134,14 @@ def group_of(i, status, now, fix=None, f=None, why=None, shared=False):
         return "needs_info"
     if status == "waiting":
         return "waiting"
+    if ro == "run":
+        return "reopened_run"
     if status == "rechecked":
         return "rechecked"
     if i["a"] in MAINTAINERS:
         return "maint"
+    if ro == "feature":
+        return "enhancement"
     if i["as"] or "in progress" in labels:
         return "claim_stale" if (now - day(i["u"])).days >= 14 else "claim_active"
     old_build = f.get("v") is not None and f["v"] < NEW_KERNEL_VERSION
@@ -180,6 +188,7 @@ def main():
     flags = load("flags.json", {"flags": {}})["flags"]
     marks = load("marks.json", {})
     feats = load("features.json", {"features": {}})["features"]
+    reopened = load("reopened.json", {"issues": {}})["issues"]
     pr_src = load("prs.json", {"fetched": "", "prs": []})
     now = day(src["fetched"])
     keys = [g[0] for g in GROUPS]
@@ -207,12 +216,24 @@ def main():
         if n in marks:
             status, why = marks[n].get("status", status), None
             note = ["marked by hand", "", marks[n].get("note", ""), ""]
+        # a maintainer's reopening outranks whatever a comment said before it
+        ro, back = None, reopened.get(n)
+        if back and back["reopened"][0] in MAINTAINERS and n not in marks:
+            when, said = back["reopened"][1][:10], back.get("why", "")
+            stale = not f or f["at"] <= when
+            if stale and (status in ("close", "waiting") or (f and f["q"].startswith("Closing:"))):
+                status, why, note = "open", None, None
+            if stale:
+                ro = ("feature" if "feature request" in said else
+                      "run" if re.search(r"steps in the description|design file is attached|closer look", said) else None)
+            if ro == "run":
+                note = [back["reopened"][0], when, said, "reopened by a maintainer"]
         mine = sorted(links.get(i["n"], []), key=lambda l: (l[3], l[0], l[1]))
         closing = [l for l in mine if l[3] == 0]
         fix = min(closing)[2] if closing else None
         pr_mark = 2 if fix == "ready" else 1 if mine else 0
         err = feat.get("err")
-        g = group_of(i, status, now, fix, feat, why, bool(err) and shared[err] >= CLUSTER)
+        g = group_of(i, status, now, fix, feat, why, bool(err) and shared[err] >= CLUSTER, ro)
         counts[g] += 1
         if g == "op_new":
             ops[i["t"].split(":")[0].title()] += 1
@@ -226,7 +247,7 @@ def main():
         if mine:
             issue_prs[n] = [[l[1], l[3]] for l in mine]
         rows.append([i["n"], i["t"][:140], i["c"][:10], i["a"], STATUS.index(status), keys.index(g), pr_mark])
-        if note and status != "open":
+        if note and (status != "open" or g == "reopened_run"):
             notes[n] = note
 
     tier_name = {k: name for k, name, _ in TIERS}

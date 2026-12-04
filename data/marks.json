@@ -58,5 +58,21 @@
   "11995": {
     "status": "rechecked",
     "note": "Rerun on 0.54.1 (2026-12-04): still refused, now naming the point where a face narrows to nothing beside each picked edge."
+  },
+  "13947": {
+    "status": "close",
+    "note": "Rerun on 0.54.1 (2026-12-04): the design rebuilds cleanly and the recorded join gives one closed body; 0.40.0-rc.3 already did."
+  },
+  "8736": {
+    "status": "close",
+    "note": "The reporter found it works on 0.47.0 and asked for a confirmation; rerun on 0.54.1 (2026-12-04), the recorded shell completes."
+  },
+  "14782": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): the recorded cut now runs; Fillet1 of the saved file no longer rebuilds."
+  },
+  "11196": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): the recorded cut now runs in both files; Chamfer1 of each no longer rebuilds."
   }
 }
