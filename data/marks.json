@@ -74,5 +74,89 @@
   "11196": {
     "status": "rechecked",
     "note": "Rerun on 0.54.1 (2026-12-04): the recorded cut now runs in both files; Chamfer1 of each no longer rebuilds."
+  },
+  "6278": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): two features of the design no longer rebuild; the recorded fillet is refused with a message that gives the largest radius that fits."
+  },
+  "6291": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): the attached design rebuilds, but it has no sketch 4, so the recorded sweep cannot be tried on it."
+  },
+  "7514": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): the three attached designs rebuild, but none has a body Body2, so the recorded split cannot be tried."
+  },
+  "7794": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): the attached design rebuilds; the recorded draft finds no face at its point."
+  },
+  "7870": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): 11 features of the design no longer rebuild, so the recorded emboss cannot be tried."
+  },
+  "9050": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): two features no longer rebuild (Sketch3 lost the cap it sits on); the report recorded no command."
+  },
+  "9350": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): Sketch1 no longer rebuilds and the design has no sketch 6, so the recorded cut cannot be tried."
+  },
+  "9871": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): the attached design rebuilds; the recorded cut finds no face of Body2 at its point."
+  },
+  "10564": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): six features no longer rebuild and Body2 is missing, so the recorded combine cannot be tried."
+  },
+  "11292": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): the recorded cut now runs, but five features of the design no longer rebuild."
+  },
+  "11377": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): the attached design rebuilds; the recorded offset still reports no face at its point, as in the report."
+  },
+  "12560": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): the attached design rebuilds, but it has no feature 7 to redefine."
+  },
+  "12749": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): Sketch2 lost three projected references, and the recorded redefine fails on that."
+  },
+  "14274": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): the recorded chamfer runs, as on 0.40.0-rc.3, but three features of the design no longer rebuild."
+  },
+  "18978": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): the attached design rebuilds; the recorded extrude lists 10 profiles and Sketch2 has 1."
+  },
+  "4027": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): Chamfer1 no longer rebuilds; the recorded fillet finds no edge at its point (the nearest is 19 mm away)."
+  },
+  "10084": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): both attached designs lose features (23 and 5), and neither has sketch 38, so the recorded extrude cannot be tried."
+  },
+  "13415": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): both attached designs lose features (4 and 5); the recorded redefine fails because the face it sits on no longer exists."
+  },
+  "19104": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): two features fail on an unknown body, and the design has no feature 12 to redefine."
+  },
+  "11917": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): Fillet1 of the attached design no longer rebuilds; the report recorded no command."
+  },
+  "14965": {
+    "status": "rechecked",
+    "note": "Rerun on 0.54.1 (2026-12-04): Sketch7 of the attached design no longer rebuilds (unknown anchored body); the report recorded no command."
   }
 }
