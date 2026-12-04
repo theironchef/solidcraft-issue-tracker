@@ -41,6 +41,12 @@ a { color: inherit; text-decoration-color: var(--muted); text-underline-offset: 
 .chip .sw { width: 11px; height: 11px; border-radius: 2px; flex: none; }
 .chip b { font-weight: 650; font-variant-numeric: tabular-nums; }
 .chip.reset { color: var(--ink2); }
+.chip .sw.pr { background: var(--s-open) radial-gradient(circle, var(--ink) 0 2.1px, transparent 2.6px); }
+.chip .sw.ready { box-shadow: inset 0 0 0 1.5px var(--ink); }
+.chips .sep { width: 1px; align-self: stretch; background: var(--hair); margin: 0 2px; }
+.pr { display: block; }
+.pr + .pr { margin-top: 4px; }
+.st { color: var(--ink2); }
 #gridwrap { position: relative; }
 #grid { display: block; width: 100%; cursor: pointer; }
 #tip { position: absolute; pointer-events: none; z-index: 5; max-width: 360px; background: var(--surface); color: var(--ink);
@@ -75,7 +81,7 @@ footer p { max-width: 90ch; }
 <main>
   <h1>SolidCraft open issues</h1>
   <p id="lede"></p>
-  <div class="chips" id="chips" role="group" aria-label="Show one status"></div>
+  <div class="chips" id="chips" role="group" aria-label="Show one status, or the issues with a pull request"></div>
   <p class="showing" id="showing" aria-live="polite"></p>
   <div class="card" id="gridwrap">
     <canvas id="grid" role="img" aria-label="One square per open issue, oldest first. The same issues are listed in the tables below."></canvas>
@@ -87,6 +93,16 @@ footer p { max-width: 90ch; }
   brings the count down fastest: the least work per issue first. &ldquo;Open after&rdquo; is what would remain if that group
   and the ones above it were cleared.</p>
   <div class="card scroll"><table id="groups"></table></div>
+
+  <h2>Pull requests ready to merge</h2>
+  <p id="ready-lede"></p>
+  <div class="card scroll"><table id="t-ready"></table></div>
+
+  <details><summary id="sum-prs"></summary>
+    <p>Every open issue that an open pull request names. &ldquo;Closes&rdquo; means merging the pull request closes the
+    issue; &ldquo;refers to&rdquo; means it is part of the work and the issue stays open.</p>
+    <div class="card scroll"><table id="t-prs"></table></div>
+  </details>
 
   <h2>Look into closing</h2>
   <p>Each of these has a recheck on a later build, by someone other than the reporter, that says the problem no longer
@@ -104,8 +120,8 @@ footer p { max-width: 90ch; }
 
   <footer>
     <p id="foot"></p>
-    <p>The statuses are read from comments already on the issues; nothing here judges a bug itself, and nothing is posted
-    to the SolidCraft repository. The rules and the data are in this page's repository: <code>tools/classify.py</code>
+    <p>The statuses are read from comments already on the issues, and the pull request marks from the open pull requests
+    and their labels; nothing here judges a bug itself, and nothing is posted to the SolidCraft repository. The rules and the data are in this page's repository: <code>tools/classify.py</code>
     decides the flags, <code>data/marks.json</code> overrides any of them by hand, and <code>tools/build_site.py</code> builds this page.
     This page is not run by the SolidCraft maintainers.</p>
   </footer>
@@ -118,17 +134,28 @@ const STATUS = [
   {key: "waiting", label: "Waiting on the reporter", v: "--s-waiting"},
   {key: "rechecked", label: "Rechecked, still open", v: "--s-rechecked"},
 ];
-const I = DATA.issues, N = I.length;                    // [number, title, opened, author, status, group]
+const PRMARK = [null,
+  {label: "Has an open pull request", cls: "pr"},
+  {label: "Fix ready to merge", cls: "pr ready"},
+];
+const PRSTATE = {ready: "ready to merge", review: "in review", draft: "draft"};
+const CHECKS = {success: "checks pass", failure: "checks fail", pending: "checks running", error: "checks fail", expected: "checks running", "": "no checks run"};
+const checks = c => CHECKS[c] || "checks " + c;
+const I = DATA.issues, N = I.length;                    // [number, title, opened, author, status, group, pr mark]
+const pull = n => "https://github.com/" + DATA.repo + "/pull/" + n;
+const link = (text, href) => { const a = el("a", text); a.href = href; a.target = "_blank"; a.rel = "noopener"; return a; };
 const fmt = n => n.toLocaleString("en-US");
 const url = n => "https://github.com/" + DATA.repo + "/issues/" + n;
 const el = (tag, text, cls) => { const e = document.createElement(tag); if (text != null) e.textContent = text; if (cls) e.className = cls; return e; };
 const css = v => getComputedStyle(document.body).getPropertyValue(v).trim();
-let filter = null;                                       // {kind: "status" | "group", value: index}
-const matches = i => !filter || (filter.kind === "status" ? i[4] === filter.value : i[5] === filter.value);
+let filter = null;                                       // {kind: "status" | "group" | "pr", value: index}
+const matches = i => !filter || (filter.kind === "status" ? i[4] === filter.value : filter.kind === "group" ? i[5] === filter.value : i[6] >= filter.value);
+const filterName = f => f.kind === "status" ? STATUS[f.value].label : f.kind === "group" ? DATA.groups[f.value].name : PRMARK[f.value].label;
 
 document.getElementById("lede").textContent = fmt(N) + " open issues of " + DATA.repo +
-  ", oldest first. Each square is one issue: hover for its title, click to open it. Fetched " + DATA.fetched.slice(0, 16).replace("T", " ") + " UTC.";
-document.getElementById("foot").textContent = "Issue list fetched " + DATA.fetched.slice(0, 16).replace("T", " ") + " UTC from the public GitHub API.";
+  ", oldest first. Each square is one issue: hover for its title, click to open it. A dot marks an issue with an open pull request; a dot in a frame, one whose fix is ready to merge. Fetched " + DATA.fetched.slice(0, 16).replace("T", " ") + " UTC.";
+document.getElementById("foot").textContent = "Issue list fetched " + DATA.fetched.slice(0, 16).replace("T", " ") + " UTC" +
+  (DATA.prs_fetched ? ", pull requests " + DATA.prs_fetched.slice(0, 16).replace("T", " ") + " UTC," : "") + " from the public GitHub API.";
 
 // ---- status chips (legend and filter in one)
 const chips = document.getElementById("chips");
@@ -138,7 +165,7 @@ function setFilter(f) {
   document.querySelectorAll("[data-f]").forEach(b => b.setAttribute("aria-pressed", String(!!filter && b.dataset.f === filter.kind + ":" + filter.value)));
   const shown = filter ? I.filter(matches).length : N;
   document.getElementById("showing").textContent = !filter ? "" :
-    "Showing " + fmt(shown) + " of " + fmt(N) + ": " + (filter.kind === "status" ? STATUS[filter.value].label : DATA.groups[filter.value].name) + ". The rest are dimmed.";
+    "Showing " + fmt(shown) + " of " + fmt(N) + ": " + filterName(filter) + ". The rest are dimmed.";
   draw();
 }
 STATUS.forEach((s, k) => {
@@ -146,6 +173,13 @@ STATUS.forEach((s, k) => {
   const sw = el("span", null, "sw"); sw.style.background = "var(" + s.v + ")";
   b.append(sw, el("span", s.label), el("b", fmt(statusCount[k])));
   b.addEventListener("click", () => setFilter({kind: "status", value: k}));
+  chips.append(b);
+});
+chips.append(el("span", null, "sep"));
+[1, 2].forEach(k => {
+  const b = el("button", null, "chip"); b.type = "button"; b.dataset.f = "pr:" + k; b.setAttribute("aria-pressed", "false");
+  b.append(el("span", null, "sw " + PRMARK[k].cls), el("span", PRMARK[k].label), el("b", fmt(I.filter(i => i[6] >= k).length)));
+  b.addEventListener("click", () => setFilter({kind: "pr", value: k}));
   chips.append(b);
 });
 const reset = el("button", "Show all", "chip reset"); reset.type = "button";
@@ -174,6 +208,10 @@ function draw() {
     g.globalAlpha = matches(i) ? 1 : 0.16;
     g.fillStyle = col[i[4]];
     if (g.roundRect) { g.beginPath(); g.roundRect(x, y, CELL, CELL, 2); g.fill(); } else g.fillRect(x, y, CELL, CELL);
+    if (i[6]) {                                          // a dot: has a pull request; a frame as well: its fix is ready to merge
+      g.fillStyle = ink; g.beginPath(); g.arc(x + CELL / 2, y + CELL / 2, 2.1, 0, 6.2832); g.fill();
+      if (i[6] === 2) { g.strokeStyle = ink; g.lineWidth = 1.5; g.strokeRect(x + 0.75, y + 0.75, CELL - 1.5, CELL - 1.5); }
+    }
   }
   g.globalAlpha = 1;
   if (hover >= 0) {
@@ -195,6 +233,10 @@ function showTip(k, ev) {
   s.append(sw, el("span", STATUS[i[4]].label + (note && note[0] !== "marked by hand" ? ": " + note[0] + ", " + note[1] : note ? " (marked by hand)" : "")));
   tip.append(s);
   if (note && note[2]) tip.append(el("div", "“" + note[2] + "”", "m"));
+  (DATA.issue_prs[i[0]] || []).slice(0, 3).forEach(([n, kind]) => {
+    const p = DATA.pulls[n];
+    tip.append(el("div", "Pull request #" + n + " " + (kind ? "refers to" : "closes") + " it: " + PRSTATE[p[2]] + ", " + checks(p[3]), "m"));
+  });
   tip.append(el("div", "Group: " + DATA.groups[i[5]].name, "m"));
   tip.style.display = "block";
   const wr = wrap.getBoundingClientRect(), tw = tip.offsetWidth, th = tip.offsetHeight;
@@ -220,7 +262,7 @@ matchMedia("(prefers-color-scheme: dark)").addEventListener("change", draw);
   t.append(head);
   let left = N, counting = true;
   DATA.groups.forEach((g, k) => {
-    if (g.key === "rechecked") counting = false;        // from here on the groups are not for clearing
+    counting = g.down;                                  // the last groups are not for clearing
     const tr = el("tr");
     tr.append(el("td", String(k + 1), "rank"));
     const a = el("td"); a.append(el("div", g.name, "name"), el("div", g.why, "why")); tr.append(a);
@@ -251,6 +293,45 @@ function list(id, status, cols) {
   });
   return n;
 }
+(function () {
+  const title = {}; I.forEach(i => { title[i[0]] = i[1]; });
+  const ready = Object.keys(DATA.pulls).filter(n => DATA.pulls[n][2] === "ready");
+  const st = DATA.pr_states;
+  document.getElementById("ready-lede").textContent = fmt(st.ready + st.review + st.draft) + " pull requests are open: " + fmt(st.ready) +
+    " carry the ready to merge label, " + fmt(st.review) + " are in review and " + fmt(st.draft) + " are drafts. These are the " + fmt(st.ready) +
+    " labelled ready to merge, with the open issues each one closes.";
+  const t = document.getElementById("t-ready"), head = el("tr");
+  ["Pull request", "Title", "Author", "Checks", "Closes"].forEach(c => head.append(el("th", c)));
+  t.append(head);
+  ready.forEach(n => {
+    const p = DATA.pulls[n], tr = el("tr"), c0 = el("td", null, "nowrap"), c4 = el("td");
+    c0.append(link("#" + n, pull(n)));
+    const open = p[5].filter(k => title[k] != null);
+    if (!open.length) c4.append(el("span", "no open issue", "st"));
+    open.forEach(k => { const d = el("span", null, "pr"); d.append(link("#" + k, url(k)), el("span", " " + title[k], "st")); c4.append(d); });
+    tr.append(c0, el("td", p[0]), el("td", p[1], "nowrap"), el("td", checks(p[3]).replace("checks ", ""), "nowrap"), c4);
+    t.append(tr);
+  });
+  const t2 = document.getElementById("t-prs"), head2 = el("tr");
+  ["Issue", "Title", "Pull requests"].forEach(c => head2.append(el("th", c)));
+  t2.append(head2);
+  let n = 0;
+  I.forEach(i => {
+    const mine = DATA.issue_prs[i[0]];
+    if (!mine) return;
+    n++;
+    const tr = el("tr"), c0 = el("td", null, "nowrap"), c2 = el("td");
+    c0.append(link("#" + i[0], url(i[0])));
+    mine.forEach(([k, kind]) => {
+      const p = DATA.pulls[k], d = el("span", null, "pr");
+      d.append(link("#" + k, pull(k)), el("span", " " + (kind ? "refers to it" : "closes it") + " · " + PRSTATE[p[2]] + " · " + checks(p[3]) + " · " + p[1], "st"));
+      c2.append(d);
+    });
+    tr.append(c0, el("td", i[1]), c2);
+    t2.append(tr);
+  });
+  document.getElementById("sum-prs").textContent = "Issues with an open pull request (" + fmt(n) + ")";
+})();
 list("t-close", 1, ["Issue", "Title", "Rechecked by", "Their words"]);
 list("t-waiting", 2, ["Issue", "Title", "Asked by", "State"]);
 document.getElementById("sum-rechecked").textContent = "Rechecked, still open (" + fmt(list("t-rechecked", 3, ["Issue", "Title", "Rechecked by", "Start of the recheck"])) + ")";
