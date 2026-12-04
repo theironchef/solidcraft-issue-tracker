@@ -1602,15 +1602,6 @@
 "n": 1,
 "q": "Triage by dudedagger42: not reproduced on 0.20.0 (command line)."
 },
-"5683": {
-"s": "close",
-"by": "raphaleandrodasilva-pixel",
-"at": "2026-10-23",
-"why": "duplicate",
-"n": 1,
-"of": 2432,
-"q": ""
-},
 "5686": {
 "s": "waiting",
 "by": "dudedagger42",
@@ -3019,12 +3010,12 @@
 "q": "I replayed the four named seeds individually on SolidCraft main 30cb37341da7f449eaa1e6c42f7ba6585467d1c7 on z790."
 },
 "13818": {
-"s": "close",
+"s": "rechecked",
 "by": "khanahmad4527",
 "at": "2026-11-03",
 "why": "recheck",
 "n": 1,
-"q": "So neither part of this can be fixed in solidcore."
+"q": "Likely reasons a section with no visible hole has one (not reproduced, because the design isn't attached)"
 },
 "13839": {
 "s": "rechecked",
@@ -3272,7 +3263,7 @@
 "q": "Triage by dudedagger42: Not reproduced on 0.40.0 (Windows app; your report is from 0.40.0-rc.3)."
 },
 "14917": {
-"s": "close",
+"s": "rechecked",
 "by": "dudedagger42",
 "at": "2026-11-12",
 "why": "recheck",

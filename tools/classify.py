@@ -37,7 +37,8 @@ CAVEAT = re.compile(r"still (refus|fail|reproduc|happen|wrong|crash|there|presen
                     r"new (failure|error|problem)|now fails|no longer rebuilds|cannot be tried|can't be tried|could not|"
                     r"couldn't|regress|unable to|not able to|but (it|the|a|one|this|that|now|on|with|when)|however|"
                     r"except\b|not (yet )?(confirmed|verified|shown)|did not (try|test|check)|no design|stand-in|"
-                    r"of my own|what is left|unless ", re.I)
+                    r"of my own|what is left|unless |can be fixed in|cannot be fixed|can't be fixed|refiled|"
+                    r"would be better", re.I)
 ASK = re.compile(r"drag (the|it|a|your)|zip the|compress to zip|attach (the|your|a)|"
                  r"(design|file|\.sc|\.solidcraft|steps?|screenshot|video|recording)[^.]{0,60}would help|"
                  r"would help[^.]{0,80}(design|file|steps)|can you (share|send|post|attach|upload)|"
@@ -95,7 +96,9 @@ def main():
         if rec:
             last = rec[-1]
             later = [c for c in cs if c["at"] > last["at"]]
-            clear = FIXED.search(last["body"]) and not CAVEAT.search(last["body"]) and not later
+            # a recheck that asks the reporter a question and for the design is not a verdict
+            clear = (FIXED.search(last["body"]) and not CAVEAT.search(last["body"]) and not later
+                     and not (ASK.search(last["body"]) and "?" in last["body"]))
             flag = "close" if clear else "rechecked"
             flags[i["number"]] = {"s": flag, "by": last["who"], "at": last["at"][:10], "why": "recheck",
                                   "n": len({c["who"] for c in rec}),
@@ -103,7 +106,8 @@ def main():
             tally[flag] += 1
             continue
         # called a duplicate of another issue, and nobody after that said it is not one
-        dup = [(c, m) for c in cs for m in [DUPLICATE.search(c["body"])] if m]
+        unquoted = lambda body: "\n".join(l for l in body.splitlines() if not l.lstrip().startswith(">"))
+        dup = [(c, m) for c in cs for m in [DUPLICATE.search(unquoted(c["body"]))] if m]
         if dup and "not-a-duplicate" not in labels:
             c, m = dup[-1]
             other = next(g for g in m.groups() if g)
