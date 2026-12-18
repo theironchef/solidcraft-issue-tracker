@@ -1,5 +1,5 @@
 {
-"fetched": "2026-12-04T20:25:19Z",
+"fetched": "2026-12-18T12:10:19Z",
 "issues": {
 "206": {
 "reopened": [
@@ -265,16 +265,16 @@
 "NOT_PLANNED"
 ]
 },
-"2576": {
+"2657": {
 "reopened": [
-"bherbruck",
-"2026-11-30T21:51:46Z"
+"dudedagger42",
+"2026-12-16T15:31:31Z"
 ],
-"why": "Reopening: this one needs a closer look before it's closed as not reproducible.",
+"why": "Reopened. The reported Join builds on 0.66.0, but the attached design itself does not rebuild cleanly: Chamfer1, Fillet1 and Chamfer4 fail with \"the reference no longer exists as it was picked\" on 0.66.0 and 0.53.0. They come before that st",
 "closed": [
 "dudedagger42",
-"2026-11-29T15:36:45Z",
-"NOT_PLANNED"
+"2026-12-16T12:44:42Z",
+"COMPLETED"
 ]
 },
 "2673": {
@@ -335,6 +335,18 @@
 "dudedagger42",
 "2026-11-29T15:39:57Z",
 "NOT_PLANNED"
+]
+},
+"3026": {
+"reopened": [
+"dudedagger42",
+"2026-12-16T15:32:03Z"
+],
+"why": "Reopened. The reported Combine builds on 0.66.0, but the attached design itself does not rebuild cleanly: Fillet1 and Fillet2 fail with \"the reference no longer exists as it was picked\", and Remove1 with \"unknown body `Body1`\" on 0.66.0 and",
+"closed": [
+"dudedagger42",
+"2026-12-16T12:44:57Z",
+"COMPLETED"
 ]
 },
 "3058": {
@@ -721,18 +733,6 @@
 "NOT_PLANNED"
 ]
 },
-"3911": {
-"reopened": [
-"bherbruck",
-"2026-11-30T21:54:23Z"
-],
-"why": "Reopening: this one needs a closer look before it's closed as not reproducible.",
-"closed": [
-"dudedagger42",
-"2026-11-29T15:53:15Z",
-"NOT_PLANNED"
-]
-},
 "4027": {
 "reopened": [
 "bherbruck",
@@ -754,30 +754,6 @@
 "closed": [
 "dudedagger42",
 "2026-11-29T15:53:52Z",
-"NOT_PLANNED"
-]
-},
-"4046": {
-"reopened": [
-"ks-genie",
-"2026-10-21T05:19:05Z"
-],
-"why": "",
-"closed": [
-"ks-genie",
-"2026-10-21T05:18:57Z",
-"COMPLETED"
-]
-},
-"4087": {
-"reopened": [
-"bherbruck",
-"2026-11-30T21:54:35Z"
-],
-"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T15:54:28Z",
 "NOT_PLANNED"
 ]
 },
@@ -826,18 +802,6 @@
 "closed": [
 "dudedagger42",
 "2026-11-29T15:58:06Z",
-"NOT_PLANNED"
-]
-},
-"4336": {
-"reopened": [
-"bherbruck",
-"2026-11-30T21:55:00Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T15:58:19Z",
 "NOT_PLANNED"
 ]
 },
@@ -985,30 +949,6 @@
 "NOT_PLANNED"
 ]
 },
-"4672": {
-"reopened": [
-"bherbruck",
-"2026-11-30T21:55:47Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T16:03:48Z",
-"NOT_PLANNED"
-]
-},
-"4708": {
-"reopened": [
-"bherbruck",
-"2026-11-30T21:55:51Z"
-],
-"why": "Reopening: a design file is attached to this report, so there is something to run.",
-"closed": [
-"dudedagger42",
-"2026-11-28T08:29:50Z",
-"NOT_PLANNED"
-]
-},
 "4723": {
 "reopened": [
 "bherbruck",
@@ -1030,30 +970,6 @@
 "closed": [
 "dudedagger42",
 "2026-11-29T16:04:13Z",
-"NOT_PLANNED"
-]
-},
-"4736": {
-"reopened": [
-"bherbruck",
-"2026-11-30T21:56:03Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T16:04:50Z",
-"NOT_PLANNED"
-]
-},
-"4772": {
-"reopened": [
-"bherbruck",
-"2026-11-30T21:56:11Z"
-],
-"why": "Reopening: a design file is attached to this report, so there is something to run.",
-"closed": [
-"dudedagger42",
-"2026-11-28T08:30:01Z",
 "NOT_PLANNED"
 ]
 },
@@ -1249,16 +1165,16 @@
 "NOT_PLANNED"
 ]
 },
-"5076": {
+"5061": {
 "reopened": [
-"bherbruck",
-"2026-11-30T21:57:19Z"
+"dudedagger42",
+"2026-12-16T15:32:36Z"
 ],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"why": "Reopened. The reported fillet builds on 0.66.0, but the attached design itself does not rebuild cleanly: Chamfer1 and Fillet2 fail with \"the reference no longer exists as it was picked\" on 0.66.0 and 0.53.0. They come before that step, so i",
 "closed": [
 "dudedagger42",
-"2026-11-29T16:09:14Z",
-"NOT_PLANNED"
+"2026-12-16T13:22:14Z",
+"COMPLETED"
 ]
 },
 "5096": {
@@ -1453,28 +1369,16 @@
 "NOT_PLANNED"
 ]
 },
-"5600": {
+"5553": {
 "reopened": [
-"bherbruck",
-"2026-11-30T21:58:25Z"
+"dudedagger42",
+"2026-12-16T15:33:09Z"
 ],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
+"why": "Reopened. The reported loft builds on 0.66.0 in under a second, but the attached design itself does not rebuild cleanly: seven features (Axis1, Axis2, Plane1, Sketch4, Extrude4, CircularPattern1 and Fillet1) fail, starting with \"the referen",
 "closed": [
 "dudedagger42",
-"2026-11-28T11:40:49Z",
-"NOT_PLANNED"
-]
-},
-"5602": {
-"reopened": [
-"bherbruck",
-"2026-11-30T21:58:29Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T16:16:07Z",
-"NOT_PLANNED"
+"2026-12-16T14:00:30Z",
+"COMPLETED"
 ]
 },
 "5630": {
@@ -1535,6 +1439,18 @@
 "dudedagger42",
 "2026-11-29T16:17:33Z",
 "NOT_PLANNED"
+]
+},
+"5675": {
+"reopened": [
+"dudedagger42",
+"2026-12-16T15:33:42Z"
+],
+"why": "Reopened. The attached design rebuilds as saved on 0.66.0 without a warning, but rolled on to the end of its history six features still fail: Combine5, Sketch13, Combine2, Sketch14 and two surface features.",
+"closed": [
+"dudedagger42",
+"2026-12-16T14:02:14Z",
+"COMPLETED"
 ]
 },
 "5683": {
@@ -1645,18 +1561,6 @@
 "NOT_PLANNED"
 ]
 },
-"5889": {
-"reopened": [
-"bherbruck",
-"2026-11-30T21:59:34Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T16:19:28Z",
-"NOT_PLANNED"
-]
-},
 "5977": {
 "reopened": [
 "bherbruck",
@@ -1667,6 +1571,18 @@
 "dudedagger42",
 "2026-11-28T11:38:43Z",
 "NOT_PLANNED"
+]
+},
+"6065": {
+"reopened": [
+"dudedagger42",
+"2026-12-16T15:38:00Z"
+],
+"why": "Reopened. The attached designs cut on 0.66.0, but the general case still fails: a sweep cut is refused (\"SMLib's result is not a closed solid\") when an edge of the profile lies exactly on the axis of the bend. Tested with a rectangle 8 x 30",
+"closed": [
+"dudedagger42",
+"2026-12-16T14:50:09Z",
+"COMPLETED"
 ]
 },
 "6075": {
@@ -2149,30 +2065,6 @@
 "NOT_PLANNED"
 ]
 },
-"7016": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:02:22Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T16:35:34Z",
-"NOT_PLANNED"
-]
-},
-"7021": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:02:26Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-28T12:11:07Z",
-"NOT_PLANNED"
-]
-},
 "7041": {
 "reopened": [
 "bherbruck",
@@ -2194,18 +2086,6 @@
 "closed": [
 "dudedagger42",
 "2026-11-29T16:36:25Z",
-"NOT_PLANNED"
-]
-},
-"7075": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:02:38Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T16:36:50Z",
 "NOT_PLANNED"
 ]
 },
@@ -2425,18 +2305,6 @@
 "NOT_PLANNED"
 ]
 },
-"7514": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:03:57Z"
-],
-"why": "Reopening: a design file is attached to this report, so there is something to run.",
-"closed": [
-"dudedagger42",
-"2026-11-29T20:03:25Z",
-"NOT_PLANNED"
-]
-},
 "7517": {
 "reopened": [
 "bherbruck",
@@ -2542,18 +2410,6 @@
 "closed": [
 "dudedagger42",
 "2026-11-29T16:47:28Z",
-"NOT_PLANNED"
-]
-},
-"7715": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:04:35Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T16:47:41Z",
 "NOT_PLANNED"
 ]
 },
@@ -2686,18 +2542,6 @@
 "closed": [
 "dudedagger42",
 "2026-11-28T12:11:59Z",
-"NOT_PLANNED"
-]
-},
-"7938": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:05:19Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T16:53:38Z",
 "NOT_PLANNED"
 ]
 },
@@ -3085,6 +2929,18 @@
 "NOT_PLANNED"
 ]
 },
+"8948": {
+"reopened": [
+"dudedagger42",
+"2026-12-16T15:34:15Z"
+],
+"why": "Reopened. Sketches attach to the flat faces on 0.66.0, but the attached design itself does not rebuild cleanly: five features fail, starting with Sketch3 (\"4 projected references are lost\") and Extrude4 on 0.66.0 and 0.53.0. They come befor",
+"closed": [
+"dudedagger42",
+"2026-12-16T15:04:16Z",
+"COMPLETED"
+]
+},
 "8951": {
 "reopened": [
 "bherbruck",
@@ -3118,18 +2974,6 @@
 "closed": [
 "dudedagger42",
 "2026-11-29T17:08:52Z",
-"NOT_PLANNED"
-]
-},
-"9030": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:07:37Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T17:09:20Z",
 "NOT_PLANNED"
 ]
 },
@@ -3202,18 +3046,6 @@
 "closed": [
 "dudedagger42",
 "2026-11-29T17:10:36Z",
-"NOT_PLANNED"
-]
-},
-"9320": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:08:05Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-28T12:16:23Z",
 "NOT_PLANNED"
 ]
 },
@@ -3361,42 +3193,6 @@
 "NOT_PLANNED"
 ]
 },
-"9618": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:08:58Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T17:15:47Z",
-"NOT_PLANNED"
-]
-},
-"9620": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:09:02Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T17:16:00Z",
-"NOT_PLANNED"
-]
-},
-"9677": {
-"reopened": [
-"karthil",
-"2026-10-31T20:05:31Z"
-],
-"why": "Ah, within filet, the alt/shift+mouse rotation/panning stops working only after you select an edge or face. Same with chamfer (I assume others).",
-"closed": [
-"karthil",
-"2026-10-30T21:32:00Z",
-"COMPLETED"
-]
-},
 "9749": {
 "reopened": [
 "bherbruck",
@@ -3505,18 +3301,6 @@
 "NOT_PLANNED"
 ]
 },
-"9982": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:09:45Z"
-],
-"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T17:19:59Z",
-"NOT_PLANNED"
-]
-},
 "10032": {
 "reopened": [
 "bherbruck",
@@ -3577,6 +3361,18 @@
 "NOT_PLANNED"
 ]
 },
+"10184": {
+"reopened": [
+"dudedagger42",
+"2026-12-16T15:34:47Z"
+],
+"why": "Reopened. The reported join builds on 0.66.0, but the attached design itself does not rebuild cleanly: Chamfer1 and Fillet1 fail with \"the reference no longer exists as it was picked\" on 0.66.0 and 0.53.0. The join was tested at the end of ",
+"closed": [
+"dudedagger42",
+"2026-12-16T15:05:57Z",
+"COMPLETED"
+]
+},
 "10193": {
 "reopened": [
 "bherbruck",
@@ -3611,18 +3407,6 @@
 "dudedagger42",
 "2026-11-29T17:24:38Z",
 "NOT_PLANNED"
-]
-},
-"10310": {
-"reopened": [
-"paezl467-a11y",
-"2026-10-31T21:44:11Z"
-],
-"why": "SERIA BUENO AUMENTARLE EL LIMITE",
-"closed": [
-"paezl467-a11y",
-"2026-10-31T21:44:00Z",
-"COMPLETED"
 ]
 },
 "10322": {
@@ -3694,18 +3478,6 @@
 "closed": [
 "dudedagger42",
 "2026-11-29T17:30:29Z",
-"NOT_PLANNED"
-]
-},
-"10666": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:10:42Z"
-],
-"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T17:30:42Z",
 "NOT_PLANNED"
 ]
 },
@@ -3838,18 +3610,6 @@
 "closed": [
 "dudedagger42",
 "2026-11-29T17:39:08Z",
-"NOT_PLANNED"
-]
-},
-"11224": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:11:21Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T17:39:21Z",
 "NOT_PLANNED"
 ]
 },
@@ -4129,18 +3889,6 @@
 "NOT_PLANNED"
 ]
 },
-"11901": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:12:52Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T17:59:30Z",
-"NOT_PLANNED"
-]
-},
 "11915": {
 "reopened": [
 "bherbruck",
@@ -4189,30 +3937,6 @@
 "NOT_PLANNED"
 ]
 },
-"12095": {
-"reopened": [
-"brenneisdaniel",
-"2026-11-04T20:55:55Z"
-],
-"why": "il n'y a pas de sortie aux extrémités après avoir fait la fonction pipe pouvez vous voir la coupe en détail Le mer. 4 nov. 2026 à 22:00, dudedagger42 ***@***.***> a écrit : > *dudedagger42* left a comment (tangency-labs/solidcraft#12095) > ",
-"closed": [
-"brenneisdaniel",
-"2026-11-04T20:55:47Z",
-"COMPLETED"
-]
-},
-"12129": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:13:15Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T18:06:11Z",
-"NOT_PLANNED"
-]
-},
 "13763": {
 "reopened": [
 "bherbruck",
@@ -4247,18 +3971,6 @@
 "dudedagger42",
 "2026-11-29T18:09:34Z",
 "NOT_PLANNED"
-]
-},
-"12268": {
-"reopened": [
-"moodRobotics",
-"2026-11-05T12:23:10Z"
-],
-"why": "",
-"closed": [
-"moodRobotics",
-"2026-11-05T12:23:05Z",
-"COMPLETED"
 ]
 },
 "12343": {
@@ -4311,13 +4023,13 @@
 },
 "12439": {
 "reopened": [
-"bherbruck",
-"2026-11-30T22:13:47Z"
+"dudedagger42",
+"2026-12-14T07:41:04Z"
 ],
-"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
+"why": "Reopening: a maintainer reopened this on 2026-11-30 as a feature request (fillet a corner of an offset without breaking the association), so it is not stale or missing info.",
 "closed": [
 "dudedagger42",
-"2026-11-29T18:13:48Z",
+"2026-12-14T05:01:04Z",
 "NOT_PLANNED"
 ]
 },
@@ -4414,18 +4126,6 @@
 "closed": [
 "dudedagger42",
 "2026-11-29T18:18:31Z",
-"NOT_PLANNED"
-]
-},
-"13713": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:15:42Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T18:32:30Z",
 "NOT_PLANNED"
 ]
 },
@@ -4561,30 +4261,6 @@
 "NOT_PLANNED"
 ]
 },
-"12993": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:15:00Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T18:23:14Z",
-"NOT_PLANNED"
-]
-},
-"13042": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:15:04Z"
-],
-"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T18:24:27Z",
-"NOT_PLANNED"
-]
-},
 "13103": {
 "reopened": [
 "bherbruck",
@@ -4594,18 +4270,6 @@
 "closed": [
 "dudedagger42",
 "2026-11-29T18:25:19Z",
-"NOT_PLANNED"
-]
-},
-"13109": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:15:11Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T18:26:10Z",
 "NOT_PLANNED"
 ]
 },
@@ -4690,18 +4354,6 @@
 "closed": [
 "dudedagger42",
 "2026-11-29T18:32:05Z",
-"NOT_PLANNED"
-]
-},
-"14002": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:15:54Z"
-],
-"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T18:33:56Z",
 "NOT_PLANNED"
 ]
 },
@@ -4801,18 +4453,6 @@
 "NOT_PLANNED"
 ]
 },
-"14376": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:16:27Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T18:40:14Z",
-"NOT_PLANNED"
-]
-},
 "14380": {
 "reopened": [
 "bherbruck",
@@ -4822,18 +4462,6 @@
 "closed": [
 "dudedagger42",
 "2026-11-29T18:40:26Z",
-"NOT_PLANNED"
-]
-},
-"14436": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:16:34Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T18:40:39Z",
 "NOT_PLANNED"
 ]
 },
@@ -4859,42 +4487,6 @@
 "dudedagger42",
 "2026-11-29T18:42:09Z",
 "NOT_PLANNED"
-]
-},
-"14570": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:16:45Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T18:42:21Z",
-"NOT_PLANNED"
-]
-},
-"14573": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:16:49Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T18:42:34Z",
-"NOT_PLANNED"
-]
-},
-"14577": {
-"reopened": [
-"DaniAlbe1987",
-"2026-11-10T12:04:55Z"
-],
-"why": "",
-"closed": [
-"DaniAlbe1987",
-"2026-11-10T12:04:50Z",
-"COMPLETED"
 ]
 },
 "14586": {
@@ -4993,18 +4585,6 @@
 "NOT_PLANNED"
 ]
 },
-"14854": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:17:18Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T18:45:29Z",
-"NOT_PLANNED"
-]
-},
 "14861": {
 "reopened": [
 "bherbruck",
@@ -5041,30 +4621,6 @@
 "NOT_PLANNED"
 ]
 },
-"14915": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:17:34Z"
-],
-"why": "Reopening: this is tracked work filed by the team, not a report waiting on a reporter's design.",
-"closed": [
-"dudedagger42",
-"2026-11-29T18:47:22Z",
-"NOT_PLANNED"
-]
-},
-"14965": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:17:38Z"
-],
-"why": "Reopening: a design file is attached to this report, so there is something to run.",
-"closed": [
-"dudedagger42",
-"2026-11-29T19:58:36Z",
-"NOT_PLANNED"
-]
-},
 "14979": {
 "reopened": [
 "bherbruck",
@@ -5077,18 +4633,6 @@
 "NOT_PLANNED"
 ]
 },
-"15084": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:17:50Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T18:51:01Z",
-"NOT_PLANNED"
-]
-},
 "15113": {
 "reopened": [
 "bherbruck",
@@ -5098,54 +4642,6 @@
 "closed": [
 "dudedagger42",
 "2026-11-29T18:51:26Z",
-"NOT_PLANNED"
-]
-},
-"15271": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:17:58Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T18:54:33Z",
-"NOT_PLANNED"
-]
-},
-"15319": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:18:01Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T18:54:58Z",
-"NOT_PLANNED"
-]
-},
-"15334": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:18:05Z"
-],
-"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T18:55:37Z",
-"NOT_PLANNED"
-]
-},
-"15337": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:18:09Z"
-],
-"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T18:55:50Z",
 "NOT_PLANNED"
 ]
 },
@@ -5209,18 +4705,6 @@
 "NOT_PLANNED"
 ]
 },
-"15517": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:18:31Z"
-],
-"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T18:59:22Z",
-"NOT_PLANNED"
-]
-},
 "15549": {
 "reopened": [
 "bherbruck",
@@ -5242,54 +4726,6 @@
 "closed": [
 "dudedagger42",
 "2026-11-29T19:00:51Z",
-"NOT_PLANNED"
-]
-},
-"15647": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:18:45Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T19:01:42Z",
-"NOT_PLANNED"
-]
-},
-"15679": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:18:49Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T19:02:18Z",
-"NOT_PLANNED"
-]
-},
-"15772": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:18:54Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T19:04:00Z",
-"NOT_PLANNED"
-]
-},
-"15881": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:18:57Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T19:04:51Z",
 "NOT_PLANNED"
 ]
 },
@@ -5317,30 +4753,6 @@
 "NOT_PLANNED"
 ]
 },
-"15925": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:19:09Z"
-],
-"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T19:05:44Z",
-"NOT_PLANNED"
-]
-},
-"15937": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:19:13Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T19:06:21Z",
-"NOT_PLANNED"
-]
-},
 "15975": {
 "reopened": [
 "bherbruck",
@@ -5350,18 +4762,6 @@
 "closed": [
 "dudedagger42",
 "2026-11-29T19:07:12Z",
-"NOT_PLANNED"
-]
-},
-"15984": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:19:21Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T19:07:37Z",
 "NOT_PLANNED"
 ]
 },
@@ -5401,18 +4801,6 @@
 "NOT_PLANNED"
 ]
 },
-"16140": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:19:37Z"
-],
-"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T19:09:48Z",
-"NOT_PLANNED"
-]
-},
 "16145": {
 "reopened": [
 "bherbruck",
@@ -5437,16 +4825,16 @@
 "NOT_PLANNED"
 ]
 },
-"16237": {
+"16449": {
 "reopened": [
-"bherbruck",
-"2026-11-30T22:19:48Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
 "dudedagger42",
-"2026-11-29T19:11:32Z",
-"NOT_PLANNED"
+"2026-12-09T12:40:03Z"
+],
+"why": "",
+"closed": [
+"bherbruck",
+"2026-11-14T16:17:58Z",
+"COMPLETED"
 ]
 },
 "16675": {
@@ -5473,30 +4861,6 @@
 "NOT_PLANNED"
 ]
 },
-"16819": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:20:09Z"
-],
-"why": "Reopening: the steps in the description are enough to try this without a design, so it doesn't need one to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-28T08:22:11Z",
-"NOT_PLANNED"
-]
-},
-"16940": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:20:12Z"
-],
-"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T19:19:00Z",
-"NOT_PLANNED"
-]
-},
 "16949": {
 "reopened": [
 "bherbruck",
@@ -5519,30 +4883,6 @@
 "dudedagger42",
 "2026-11-29T19:19:26Z",
 "NOT_PLANNED"
-]
-},
-"16995": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:20:24Z"
-],
-"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T19:19:52Z",
-"NOT_PLANNED"
-]
-},
-"17068": {
-"reopened": [
-"svr123456789",
-"2026-11-15T05:20:14Z"
-],
-"why": "Thanks for checking, and for the pointers to #5016 and #12427 — good to know neither part is a duplicate. To be precise about the failure mode, here is the actual error that ends the turn (SolidCraft's generic 429 message, with UnoRouter's ",
-"closed": [
-"svr123456789",
-"2026-11-15T05:20:10Z",
-"COMPLETED"
 ]
 },
 "17114": {
@@ -5737,18 +5077,6 @@
 "NOT_PLANNED"
 ]
 },
-"18476": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:21:25Z"
-],
-"why": "Reopening: I filed this one myself, so it isn't waiting on a design from a reporter.",
-"closed": [
-"dudedagger42",
-"2026-11-29T19:32:47Z",
-"NOT_PLANNED"
-]
-},
 "18482": {
 "reopened": [
 "bherbruck",
@@ -5797,6 +5125,18 @@
 "NOT_PLANNED"
 ]
 },
+"19251": {
+"reopened": [
+"megejas",
+"2026-12-13T22:37:15Z"
+],
+"why": "",
+"closed": [
+"megejas",
+"2026-12-13T22:36:52Z",
+"COMPLETED"
+]
+},
 "19333": {
 "reopened": [
 "bherbruck",
@@ -5809,6 +5149,18 @@
 "NOT_PLANNED"
 ]
 },
+"19526": {
+"reopened": [
+"dudedagger42",
+"2026-12-16T15:35:52Z"
+],
+"why": "Reopened for the STEP export case in the first comment. The booleans in the report are right on 0.66.0, but the export of a cap 0.0001 mm high still writes its flat rim as a B-spline curve instead of a circle, and still declares an uncertai",
+"closed": [
+"dudedagger42",
+"2026-12-16T12:54:28Z",
+"COMPLETED"
+]
+},
 "19848": {
 "reopened": [
 "brett19",
@@ -5819,30 +5171,6 @@
 "brett19",
 "2026-11-24T03:30:44Z",
 "COMPLETED"
-]
-},
-"20273": {
-"reopened": [
-"ags3d-prop",
-"2026-11-21T07:12:48Z"
-],
-"why": "",
-"closed": [
-"ags3d-prop",
-"2026-11-21T07:12:43Z",
-"COMPLETED"
-]
-},
-"20545": {
-"reopened": [
-"bherbruck",
-"2026-11-30T22:21:47Z"
-],
-"why": "Reopening: this is a feature request, not a bug report, so it doesn't need a design to reproduce.",
-"closed": [
-"dudedagger42",
-"2026-11-29T19:37:42Z",
-"NOT_PLANNED"
 ]
 },
 "20555": {
@@ -5941,15 +5269,27 @@
 "NOT_PLANNED"
 ]
 },
-"23594": {
+"23046": {
 "reopened": [
-"iuvi7",
-"2026-11-28T09:57:32Z"
+"dudedagger42",
+"2026-12-16T15:35:19Z"
 ],
-"why": "",
+"why": "Reopened. The Combine in the screenshot builds on 0.66.0, but the attached design itself does not rebuild cleanly: Sketch5 fails with \"projected face of Body3 is lost\" on 0.66.0 and 0.53.0.",
 "closed": [
-"iuvi7",
-"2026-11-28T09:45:24Z",
+"dudedagger42",
+"2026-12-16T12:15:57Z",
+"COMPLETED"
+]
+},
+"24279": {
+"reopened": [
+"gamerpaddy",
+"2026-12-07T07:25:28Z"
+],
+"why": "theres the option \"Automatic Size\", but it only sets the thread size to whatever fits the hole, not the hole to the thread size i want. <img width=\"1544\" height=\"1076\" alt=\"grafik\" src=\"https://github.com/user-attachments/assets/034d68f3-45",
+"closed": [
+"gamerpaddy",
+"2026-12-07T07:25:19Z",
 "COMPLETED"
 ]
 },
@@ -5963,6 +5303,18 @@
 "XavierProduct",
 "2026-12-02T16:39:26Z",
 "COMPLETED"
+]
+},
+"30826": {
+"reopened": [
+"rbousigues88",
+"2026-12-11T14:58:54Z"
+],
+"why": "To make the proposal concrete: the option could live in Preferences > Navigation, next to the touchpad and mouse presets, as a checkbox \"Drag parts outside Assemble mode\", off by default so the current behaviour does not change. When on, a ",
+"closed": [
+"rbousigues88",
+"2026-12-11T14:58:09Z",
+"NOT_PLANNED"
 ]
 }
 }

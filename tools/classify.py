@@ -53,8 +53,9 @@ NOT_DUPLICATE = re.compile(r"not a dup|isn't a dup|is not a dup|not the same|dif
 CLOSABLE = re.compile(r"can be closed|could be closed|safe to close|suggest closing|ready to close|should be closed|"
                       r"closable|close this (one|issue)", re.I)
 CONDITION = re.compile(r"\b(once|after|when|if|until|unless|as soon as|then this|otherwise|would|will|should it|might|whether)\b", re.I)
-# a build on the kernel that replaced the old one in 0.40, named beside a word that says something was run on it
-NEW_BUILD = re.compile(r"\b0\.(?:4\d|5\d)\.\d+")
+# a build on the kernel that replaced the old one in 0.40 (0.40 and every release since, 1.0 and later
+# included), named beside a word that says something was run on it
+NEW_BUILD = re.compile(r"(?<![\d.])(?:0\.(?:[4-9]\d|[1-9]\d{2,})|[1-9]\d*\.\d+)\.\d+")
 RAN = re.compile(r"reproduc|fails?\b|failed|builds?\b|built|\bran\b|\bruns?\b|refus|check|verif|works?\b|rebuild", re.I)
 NOT_RUN = re.compile(r"rc: not compared|not run\b|was not tried|not tried there|no design or file to run", re.I)
 HAS_FILE = re.compile(r"user-attachments/files|\.zip\b|\.solidcraft\b|\.sc\b|\.step\b|\.stp\b|\.json\b|gist\.github|"

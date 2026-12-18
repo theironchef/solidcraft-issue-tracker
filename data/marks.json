@@ -4,8 +4,8 @@
     "note": "The recheck asks the reporter to confirm; not a clear fixed."
   },
   "5683": {
-    "status": "open",
-    "note": "Reopened by a maintainer on 2026-11-30: the steps are enough to try it."
+    "status": "close",
+    "note": "Not reproduced on 0.66.0 by a recheck (2026-12-16), and the reporter answered (2026-12-17) that on 0.66 it no longer fails."
   },
   "6244": {
     "status": "open",
@@ -13,7 +13,7 @@
   },
   "8149": {
     "status": "open",
-    "note": "A maintainer added another report here after the duplicate note."
+    "note": "A maintainer added another report here after the duplicate note; the reporter posted a 0.66.0 update (2026-12-16)."
   },
   "5272": {
     "status": "open",
@@ -29,7 +29,7 @@
   },
   "5836": {
     "status": "rechecked",
-    "note": "Rerun on 0.54.1 (2026-12-04): the recorded cut runs, but four features of the design no longer rebuild, as on 0.52.0."
+    "note": "Rerun on 0.66.0 (2026-12-16): Fillet1, Chamfer2, Fillet4 and Combine3 of the attached design fail before the cut; the cut then builds, on a simpler part than the report's."
   },
   "6105": {
     "status": "rechecked",
@@ -41,23 +41,23 @@
   },
   "8473": {
     "status": "rechecked",
-    "note": "Rerun on 0.54.1 (2026-12-04): the face is found now; the kernel's check refuses the imported body. With the check off the Extrude builds."
+    "note": "Rerun on 0.66.0 (2026-12-16): the imported body itself fails the kernel's check (15 failed tests) before the join runs."
   },
   "11320": {
     "status": "rechecked",
-    "note": "Rerun on 0.54.1 (2026-12-04): unchanged; the check refuses the result (3 tests), and with the check off the cut is right."
+    "note": "Rerun on 0.66.0 (2026-12-16): the cut, join and intersect are still refused by the check; with the check off all three give the right volume."
   },
   "11652": {
     "status": "rechecked",
-    "note": "Rerun on 0.54.1 (2026-12-04): the kernel's check refuses the imported body. With the check off the cut gives exactly half the volume."
+    "note": "Rerun on 0.66.0 (2026-12-16): still refused by the check (a vertex tolerance 0.000832 against 0.0007625); with the check off the cut gives exactly half the volume."
   },
   "11675": {
     "status": "rechecked",
-    "note": "Rerun on 0.54.1 (2026-12-04): 36 features of the design no longer rebuild, so the recorded cut cannot be tried."
+    "note": "Rerun on 0.66.0 (2026-12-17): partly fixed: the cut from the face builds at 5, 8 and 10 mm with the right volume; 20 other features of the design fail when it opens."
   },
   "11995": {
     "status": "rechecked",
-    "note": "Rerun on 0.54.1 (2026-12-04): still refused, now naming the point where a face narrows to nothing beside each picked edge."
+    "note": "Rerun on 0.66.0 (2026-12-17): still refused at 2 and 0.05 mm (\"the face narrows to a point\"); Fillet1 of the attached design fails too."
   },
   "13947": {
     "status": "close",
@@ -69,15 +69,15 @@
   },
   "14782": {
     "status": "rechecked",
-    "note": "Rerun on 0.54.1 (2026-12-04): the recorded cut now runs; Fillet1 of the saved file no longer rebuilds."
+    "note": "Rerun on 0.66.0 (2026-12-17): partly fixed: the reported cut builds; Fillet1 fails when the design opens (lost reference)."
   },
   "11196": {
     "status": "rechecked",
-    "note": "Rerun on 0.54.1 (2026-12-04): the recorded cut now runs in both files; Chamfer1 of each no longer rebuilds."
+    "note": "Rerun on 0.66.0 (2026-12-16): the recorded cut builds and removes the right volume; Chamfer1 in the file still fails to rebuild."
   },
   "6278": {
     "status": "rechecked",
-    "note": "Rerun on 0.54.1 (2026-12-04): two features of the design no longer rebuild; the recorded fillet is refused with a message that gives the largest radius that fits."
+    "note": "Rerun on 0.66.0 (2026-12-16): still refused at 2 mm; the largest radius the message names, 1.6 mm, builds."
   },
   "6291": {
     "status": "rechecked",
@@ -105,7 +105,7 @@
   },
   "9871": {
     "status": "rechecked",
-    "note": "Rerun on 0.54.1 (2026-12-04): the attached design rebuilds; the recorded cut finds no face of Body2 at its point."
+    "note": "Rerun on 0.66.0 (2026-12-16): the attached design has 3 features instead of the report's 7, and Body2 has no face at the picked point, so the reported cut cannot be run on it."
   },
   "10564": {
     "status": "rechecked",
@@ -117,7 +117,7 @@
   },
   "11377": {
     "status": "rechecked",
-    "note": "Rerun on 0.54.1 (2026-12-04): the attached design rebuilds; the recorded offset still reports no face at its point, as in the report."
+    "note": "Rerun on 0.66.0 (2026-12-16): still refused on every helical face of the attached spring; a small case is filed as tangency-labs/scx#62."
   },
   "12560": {
     "status": "rechecked",
@@ -129,7 +129,7 @@
   },
   "14274": {
     "status": "rechecked",
-    "note": "Rerun on 0.54.1 (2026-12-04): the recorded chamfer runs, as on 0.40.0-rc.3, but three features of the design no longer rebuild."
+    "note": "Rerun on 0.66.0 (2026-12-17): the 5 mm chamfer builds; it removes 12,605 mm³ on the third edge against 10,262 mm³ on 0.53.0, and which is right is not settled (the picked point is not on an edge of the saved body)."
   },
   "18978": {
     "status": "rechecked",
@@ -137,7 +137,7 @@
   },
   "4027": {
     "status": "rechecked",
-    "note": "Rerun on 0.54.1 (2026-12-04): Chamfer1 no longer rebuilds; the recorded fillet finds no edge at its point (the nearest is 19 mm away)."
+    "note": "Rerun on 0.66.0 and 0.65.0 (2026-12-16): the attached design, from a comment, has no edge at the report's second point (the nearest is 19 mm away), so the reported fillet cannot be run on it."
   },
   "10084": {
     "status": "rechecked",
@@ -145,15 +145,15 @@
   },
   "13415": {
     "status": "rechecked",
-    "note": "Rerun on 0.54.1 (2026-12-04): both attached designs lose features (4 and 5); the recorded redefine fails because the face it sits on no longer exists."
+    "note": "Rerun on 0.66.0 (2026-12-17): the offset planes in both designs build; other features fail with lost references, and the face the report picked is not in the saved file."
   },
   "19104": {
     "status": "rechecked",
-    "note": "Rerun on 0.54.1 (2026-12-04): two features fail on an unknown body, and the design has no feature 12 to redefine."
+    "note": "Rerun on 0.66.0 and 0.65.0 (2026-12-16): OffsetFace1 and Combine2 still fail (\"unknown body `Body10 (2)`\"); the offset face redefined as in the comment builds; the report's extrude is not in the file."
   },
   "11917": {
     "status": "rechecked",
-    "note": "Rerun on 0.54.1 (2026-12-04): Fillet1 of the attached design no longer rebuilds; the report recorded no command."
+    "note": "Rerun on 0.66.0 (2026-12-17): Fillet1 of the attached design no longer finds its edge, so the extra faces could not be checked."
   },
   "14965": {
     "status": "rechecked",

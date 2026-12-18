@@ -56,7 +56,7 @@ GROUPS = [
      "Filed from the app's report form. The app recorded no command error, the Reproduction field was left empty and nothing is attached, so there is only a sentence and a screenshot.",
      "One comment asking for the steps or the design, with the needs-info label; the bot closes the unanswered ones."),
     ("app_old", "decide", "App reports filed on a build before 0.40",
-     "The report's own Environment line names a build older than 0.40. The kernel was replaced in 0.40 (#11351), so the error in the report comes from code that is gone. That does not mean the design works now: eight with a design attached were rerun on 0.54.1 and none completes cleanly (they are marked rechecked).",
+     "The report's own Environment line names a build older than 0.40. The kernel was replaced in 0.40 (#11351), so the error in the report comes from code that is gone. That does not mean the design works now: eight with a design attached were rerun on 0.54.1 on 2026-12-04 and none completed cleanly (they are marked rechecked, each with its latest rerun).",
      "One decision: ask the reporter to try the current release, with needs-info. Only a handful have a design attached; those are rerun one by one instead."),
     ("question", "decide", "Questions",
      "Labelled question: a how-to, not a defect.",
